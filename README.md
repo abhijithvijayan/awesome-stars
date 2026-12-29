@@ -71,7 +71,7 @@
 ## Adblock Filter List
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [AdGuardSDNSFilter](https://github.com/AdguardTeam/AdGuardSDNSFilter) | AdGuard DNS filter | AdguardTeam | 1481 |
+| 1 |  [AdGuardSDNSFilter](https://github.com/AdguardTeam/AdGuardSDNSFilter) | AdGuard DNS filter | AdguardTeam | 1482 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -87,16 +87,16 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [reedsolomon](https://github.com/klauspost/reedsolomon) | Reed-Solomon Erasure Coding in Go | klauspost | 2098 |
 | 2 |  [rav1e](https://github.com/xiph/rav1e) | The fastest and safest AV1 encoder. | xiph | 4181 |
-| 3 |  [Apollo-11](https://github.com/chrislgarry/Apollo-11) | Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. | chrislgarry | 77767 |
-| 4 |  [hello-world](https://github.com/leachim6/hello-world) | Hello world in every computer language.  Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions! | leachim6 | 12086 |
-| 5 |  [MS-DOS](https://github.com/microsoft/MS-DOS) | The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes | microsoft | 32258 |
+| 3 |  [Apollo-11](https://github.com/chrislgarry/Apollo-11) | Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. | chrislgarry | 77778 |
+| 4 |  [hello-world](https://github.com/leachim6/hello-world) | Hello world in every computer language.  Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions! | leachim6 | 12087 |
+| 5 |  [MS-DOS](https://github.com/microsoft/MS-DOS) | The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes | microsoft | 32257 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Astro
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [icons](https://github.com/twbs/icons) | Official open source SVG icon library for Bootstrap. | twbs | 8207 |
+| 1 |  [icons](https://github.com/twbs/icons) | Official open source SVG icon library for Bootstrap. | twbs | 8208 |
 | 2 |  [awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard) | ⌨️ A curated list of Open Source Mechanical Keyboard resources. | Keycapsss | 3351 |
 
 **[⬆ Back to Index](#-contents)**
@@ -104,7 +104,7 @@
 ## Batchfile
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. | massgravel | 204886 |
+| 1 |  [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. | massgravel | 204982 |
 | 2 |  [nodemcu-devkit-v1.0](https://github.com/nodemcu/nodemcu-devkit-v1.0) |  | nodemcu | 1404 |
 | 3 |  [Unified-Hosts-AutoUpdate](https://github.com/ScriptTiger/Unified-Hosts-AutoUpdate) | Quickly and easily install, uninstall, and set up automatic updates for any of Steven Black&#39;s unified hosts files. | ScriptTiger | 348 |
 
@@ -113,71 +113,71 @@
 ## C
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | Genymobile | 159489 |
-| 2 |  [ImageMagick](https://github.com/ImageMagick/ImageMagick) | ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms. | ImageMagick | 18174 |
+| 1 |  [scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | Genymobile | 159578 |
+| 2 |  [ImageMagick](https://github.com/ImageMagick/ImageMagick) | ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms. | ImageMagick | 18184 |
 | 3 |  [Adafruit_nRF52_Arduino](https://github.com/adafruit/Adafruit_nRF52_Arduino) | Adafruit code for the Nordic nRF52 BLE SoC on Arduino | adafruit | 702 |
-| 4 |  [lvgl_pro](https://github.com/lvgl/lvgl_pro) | Complete workflow for professional LVGL UI development. Import from Figma, build in XML with instant preview, test in CI, and export plain LVGL C. No extra runtime needed. | lvgl | 691 |
-| 5 |  [Arduino_GFX](https://github.com/moononournation/Arduino_GFX) | Arduino GFX developing for various color displays and various data bus interfaces | moononournation | 1174 |
+| 4 |  [lvgl_pro](https://github.com/lvgl/lvgl_pro) | Complete workflow for professional LVGL UI development. Import from Figma, build in XML with instant preview, test in CI, and export plain LVGL C. No extra runtime needed. | lvgl | 692 |
+| 5 |  [Arduino_GFX](https://github.com/moononournation/Arduino_GFX) | Arduino GFX developing for various color displays and various data bus interfaces | moononournation | 1173 |
 | 6 |  [OpenSplitDeck](https://github.com/tommybee456/OpenSplitDeck) | A steam deck-like controller made from a mix of off the shelf parts and 3d printed parts with custom hardware and firmware | tommybee456 | 1044 |
-| 7 |  [flowpilot](https://github.com/flowdriveai/flowpilot) | flow-pilot is an openpilot based driver assistance system that runs on linux, windows and android powered machines. | flowdriveai | 2089 |
+| 7 |  [flowpilot](https://github.com/flowdriveai/flowpilot) | flow-pilot is an openpilot based driver assistance system that runs on linux, windows and android powered machines. | flowdriveai | 2088 |
 | 8 |  [K1_Series_Klipper](https://github.com/CrealityOfficial/K1_Series_Klipper) | clone from https://github.com/Klipper3d/klipper/ | CrealityOfficial | 271 |
-| 9 |  [klipper](https://github.com/Klipper3d/klipper) | Klipper is a 3d-printer firmware | Klipper3d | 12229 |
-| 10 |  [tini](https://github.com/krallin/tini) | A tiny but valid `init` for containers | krallin | 11351 |
-| 11 |  [bubblewrap](https://github.com/containers/bubblewrap) | Low-level unprivileged sandboxing tool used by Flatpak and similar projects | containers | 10145 |
-| 12 |  [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | jarun | 22220 |
+| 9 |  [klipper](https://github.com/Klipper3d/klipper) | Klipper is a 3d-printer firmware | Klipper3d | 12231 |
+| 10 |  [tini](https://github.com/krallin/tini) | A tiny but valid `init` for containers | krallin | 11352 |
+| 11 |  [bubblewrap](https://github.com/containers/bubblewrap) | Low-level unprivileged sandboxing tool used by Flatpak and similar projects | containers | 10157 |
+| 12 |  [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | jarun | 22223 |
 | 13 |  [pngquant](https://github.com/kornelski/pngquant) | Lossy PNG compressor — pngquant command based on libimagequant library | kornelski | 5801 |
-| 14 |  [libuv](https://github.com/libuv/libuv) | Cross-platform asynchronous I/O | libuv | 27421 |
-| 15 |  [criu](https://github.com/checkpoint-restore/criu) | Checkpoint/Restore tool | checkpoint-restore | 4136 |
-| 16 |  [htop](https://github.com/htop-dev/htop) | htop - an interactive process viewer | htop-dev | 8539 |
+| 14 |  [libuv](https://github.com/libuv/libuv) | Cross-platform asynchronous I/O | libuv | 27426 |
+| 15 |  [criu](https://github.com/checkpoint-restore/criu) | Checkpoint/Restore tool | checkpoint-restore | 4139 |
+| 16 |  [htop](https://github.com/htop-dev/htop) | htop - an interactive process viewer | htop-dev | 8538 |
 | 17 |  [uvc-gadget](https://github.com/climberhunt/uvc-gadget) | enhance uvc-gadget test application | climberhunt | 51 |
 | 18 |  [iputils](https://github.com/iputils/iputils) | The iputils package is set of small old utilities for Linux networking. | iputils | 739 |
-| 19 |  [rufus](https://github.com/pbatard/rufus) | The Reliable USB Formatting Utility | pbatard | 38871 |
+| 19 |  [rufus](https://github.com/pbatard/rufus) | The Reliable USB Formatting Utility | pbatard | 38888 |
 | 20 |  [openconnect](https://github.com/openconnect/openconnect) | Mirror of the official openconnect repository | openconnect | 459 |
-| 21 |  [nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | nginx | 34737 |
-| 22 |  [jq](https://github.com/jqlang/jq) | Command-line JSON processor | jqlang | 36568 |
-| 23 |  [earlyoom](https://github.com/rfjakob/earlyoom) | earlyoom - Early OOM Daemon for Linux | rfjakob | 4478 |
-| 24 |  [rtw88](https://github.com/lwfinger/rtw88) | A backport of the Realtek Wifi 5 drivers from the wireless-next repo. | lwfinger | 1697 |
-| 25 |  [wireshark](https://github.com/wireshark/wireshark) | Read-only mirror of Wireshark&#39;s Git repository at https://gitlab.com/wireshark/wireshark. You&#39;re welcome to submit pull requests there. | wireshark | 10735 |
+| 21 |  [nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | nginx | 34746 |
+| 22 |  [jq](https://github.com/jqlang/jq) | Command-line JSON processor | jqlang | 36567 |
+| 23 |  [earlyoom](https://github.com/rfjakob/earlyoom) | earlyoom - Early OOM Daemon for Linux | rfjakob | 4479 |
+| 24 |  [rtw88](https://github.com/lwfinger/rtw88) | A backport of the Realtek Wifi 5 drivers from the wireless-next repo. | lwfinger | 1698 |
+| 25 |  [wireshark](https://github.com/wireshark/wireshark) | Read-only mirror of Wireshark&#39;s Git repository at https://gitlab.com/wireshark/wireshark. You&#39;re welcome to submit pull requests there. | wireshark | 10746 |
 | 26 |  [jpeg-archive](https://github.com/danielgtaylor/jpeg-archive) | Utilities for archiving JPEGs for long term storage. | danielgtaylor | 1185 |
 | 27 |  [feh](https://github.com/derf/feh) | a fast and light image viewer | derf | 1936 |
 | 28 |  [sxiv](https://github.com/xyb3rt/sxiv) | Simple X Image Viewer | xyb3rt | 1853 |
-| 29 |  [os-tutorial](https://github.com/cfenollosa/os-tutorial) | How to create an OS from scratch | cfenollosa | 30862 |
+| 29 |  [os-tutorial](https://github.com/cfenollosa/os-tutorial) | How to create an OS from scratch | cfenollosa | 30864 |
 | 30 |  [libqrencode](https://github.com/fukuchi/libqrencode) | A fast and compact QR Code encoding library | fukuchi | 3068 |
-| 31 |  [fluent-bit](https://github.com/fluent/fluent-bit) | Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and Windows | fluent | 8277 |
+| 31 |  [fluent-bit](https://github.com/fluent/fluent-bit) | Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and Windows | fluent | 8278 |
 | 32 |  [src](https://github.com/opnsense/src) | OPNsense operating system | opnsense | 542 |
-| 33 |  [unbound](https://github.com/NLnetLabs/unbound) | Unbound is a validating, recursive, and caching DNS resolver. | NLnetLabs | 5205 |
-| 34 |  [esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther) | Affordable WiFi hacking platform for testing and learning | SpacehuhnTech | 15204 |
+| 33 |  [unbound](https://github.com/NLnetLabs/unbound) | Unbound is a validating, recursive, and caching DNS resolver. | NLnetLabs | 5207 |
+| 34 |  [esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther) | Affordable WiFi hacking platform for testing and learning | SpacehuhnTech | 15205 |
 | 35 |  [Clover](https://github.com/RehabMan/Clover) | Fork of Clover UEFI bootloader | RehabMan | 184 |
-| 36 |  [git](https://github.com/git-for-windows/git) | A fork of Git containing Windows-specific patches. | git-for-windows | 9608 |
+| 36 |  [git](https://github.com/git-for-windows/git) | A fork of Git containing Windows-specific patches. | git-for-windows | 9609 |
 | 37 |  [undelete_jpg](https://github.com/saintmarina/undelete_jpg) | Recovers JPG images from SD cards and hard drives. | saintmarina | 639 |
 | 38 |  [mon](https://github.com/tj/mon) | mon(1) - Simple single-process process monitoring program written in C | tj | 1076 |
 | 39 |  [Firebase-ESP8266](https://github.com/mobizt/Firebase-ESP8266) | [DEPRECATED] 🔥 Firebase RTDB Arduino Library for ESP8266 and RP2040 Pico. The complete, fast, secured and reliable Firebase Arduino client library that supports CRUD (create, read, update, delete) and Stream operations. | mobizt | 421 |
-| 40 |  [mosquitto](https://github.com/eclipse-mosquitto/mosquitto) | Eclipse Mosquitto - An open source MQTT broker | eclipse-mosquitto | 11611 |
-| 41 |  [timescaledb](https://github.com/timescale/timescaledb) | A time-series database for high-performance real-time analytics packaged as a Postgres extension | timescale | 24019 |
+| 40 |  [mosquitto](https://github.com/eclipse-mosquitto/mosquitto) | Eclipse Mosquitto - An open source MQTT broker | eclipse-mosquitto | 11614 |
+| 41 |  [timescaledb](https://github.com/timescale/timescaledb) | A time-series database for high-performance real-time analytics packaged as a Postgres extension | timescale | 24026 |
 | 42 |  [pgsql-http](https://github.com/pramsey/pgsql-http) | HTTP client for PostgreSQL, retrieve a web page from inside the database. | pramsey | 1608 |
 | 43 |  [NTop](https://github.com/gsass1/NTop) | 💻 htop-like system-monitor for Windows with Vi-keybindings. | gsass1 | 1501 |
 | 44 |  [nodemcu-firmware](https://github.com/nodemcu/nodemcu-firmware) | Lua based interactive firmware for ESP8266, ESP8285 and ESP32 | nodemcu | 7966 |
-| 45 |  [PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | microsoft | 143181 |
+| 45 |  [PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | microsoft | 143229 |
 | 46 |  [mdp](https://github.com/visit1985/mdp) | A command-line based markdown presentation tool. | visit1985 | 5286 |
-| 47 |  [systemd](https://github.com/systemd/systemd) | The systemd System and Service Manager | systemd | 17186 |
+| 47 |  [systemd](https://github.com/systemd/systemd) | The systemd System and Service Manager | systemd | 17185 |
 | 48 |  [doh](https://github.com/curl/doh) | stand-alone application for DoH (DNS-over-HTTPS) name resolves and lookups | curl | 439 |
-| 49 |  [sudo](https://github.com/sudo-project/sudo) | Utility to execute a command as another user | sudo-project | 1770 |
+| 49 |  [sudo](https://github.com/sudo-project/sudo) | Utility to execute a command as another user | sudo-project | 1771 |
 | 50 |  [kernel_common](https://github.com/aosp-mirror/kernel_common) |  | aosp-mirror | 568 |
 | 51 |  [open-gpu-doc](https://github.com/NVIDIA/open-gpu-doc) | Documentation of NVIDIA chip/hardware interfaces | NVIDIA | 1386 |
 | 52 |  [ngx_brotli](https://github.com/eustas/ngx_brotli) | NGINX module for Brotli compression | eustas | 194 |
 | 53 |  [goaccess](https://github.com/allinurl/goaccess) | GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser. | allinurl | 21248 |
 | 54 |  [dsvpn](https://github.com/jedisct1/dsvpn) | A Dead Simple VPN. | jedisct1 | 5928 |
-| 55 |  [obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | obsproject | 81907 |
+| 55 |  [obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | obsproject | 81949 |
 | 56 |  [WSL2-Linux-Kernel](https://github.com/microsoft/WSL2-Linux-Kernel) | The source for the Linux kernel used in Windows Subsystem for Linux 2 (WSL2) | microsoft | 10644 |
-| 57 |  [httpd](https://github.com/apache/httpd) | Apache HTTP Server | apache | 4056 |
-| 58 |  [linux](https://github.com/torvalds/linux) | Linux kernel source tree | torvalds | 258243 |
-| 59 |  [git](https://github.com/git/git) | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | git | 65007 |
-| 60 |  [curl](https://github.com/curl/curl) | A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features | curl | 43916 |
-| 61 |  [VeraCrypt](https://github.com/veracrypt/VeraCrypt) | Disk encryption with strong security based on TrueCrypt | veracrypt | 12507 |
+| 57 |  [httpd](https://github.com/apache/httpd) | Apache HTTP Server | apache | 4057 |
+| 58 |  [linux](https://github.com/torvalds/linux) | Linux kernel source tree | torvalds | 258364 |
+| 59 |  [git](https://github.com/git/git) | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | git | 65024 |
+| 60 |  [curl](https://github.com/curl/curl) | A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features | curl | 43929 |
+| 61 |  [VeraCrypt](https://github.com/veracrypt/VeraCrypt) | Disk encryption with strong security based on TrueCrypt | veracrypt | 12511 |
 | 62 |  [bitmeteros](https://github.com/codebox/bitmeteros) | BitMeter OS - a cross-platform bandwidth monitor | codebox | 346 |
-| 63 |  [SoftEtherVPN](https://github.com/SoftEtherVPN/SoftEtherVPN) | Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. | SoftEtherVPN | 13950 |
-| 64 |  [linux](https://github.com/teslamotors/linux) | Linux sources | teslamotors | 1496 |
-| 65 |  [vlc](https://github.com/videolan/vlc) | VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc | videolan | 21000 |
+| 63 |  [SoftEtherVPN](https://github.com/SoftEtherVPN/SoftEtherVPN) | Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. | SoftEtherVPN | 13953 |
+| 64 |  [linux](https://github.com/teslamotors/linux) | Linux sources | teslamotors | 1497 |
+| 65 |  [vlc](https://github.com/videolan/vlc) | VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc | videolan | 21008 |
 | 66 |  [android_device_samsung_jfvelte](https://github.com/jfvelte-dev/android_device_samsung_jfvelte) | Device tree for Galaxy S4 Value Edition (I9515) | jfvelte-dev | 7 |
 
 **[⬆ Back to Index](#-contents)**
@@ -186,18 +186,18 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [Imgbot](https://github.com/imgbot/Imgbot) | An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will make the file size go down, but leave the dimensions and quality untouched. Once it&#39;s done, ImgBot will open a pull request for you to review and merge. help@imgbot.net | imgbot | 1364 |
-| 2 |  [Radarr](https://github.com/Radarr/Radarr) | Movie organizer/manager for usenet and torrent users. | Radarr | 15091 |
-| 3 |  [server](https://github.com/bitwarden/server) | Bitwarden infrastructure/backend (API, database, Docker, etc). | bitwarden | 20934 |
+| 2 |  [Radarr](https://github.com/Radarr/Radarr) | Movie organizer/manager for usenet and torrent users. | Radarr | 15099 |
+| 3 |  [server](https://github.com/bitwarden/server) | Bitwarden infrastructure/backend (API, database, Docker, etc). | bitwarden | 20932 |
 | 4 |  [AISchoolTutorials](https://github.com/microsoft/AISchoolTutorials) | This repository contains the developer tutorials and samples to demonstrate how to create the experiments contained on AI Lab. | microsoft | 54 |
 | 5 |  [nodejstools](https://github.com/microsoft/nodejstools) | Node.js Tools for Visual Studio | microsoft | 1788 |
 | 6 |  [FluentTerminal](https://github.com/felixse/FluentTerminal) | A Terminal Emulator based on UWP and web technologies. | felixse | 9597 |
-| 7 |  [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | A C# port of shadowsocks | shadowsocks | 59419 |
+| 7 |  [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | A C# port of shadowsocks | shadowsocks | 59417 |
 | 8 |  [HostsFileEditor](https://github.com/scottlerch/HostsFileEditor) | Easily edit and manage the hosts file for Windows | scottlerch | 1277 |
 | 9 |  [Total-Uninstaller](https://github.com/tsasioglu/Total-Uninstaller) | Windows software uninstaller | tsasioglu | 282 |
-| 10 |  [ShareX](https://github.com/ShareX/ShareX) | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations. | ShareX | 42794 |
-| 11 |  [Spotify-Ad-Blocker](https://github.com/Xeroday/Spotify-Ad-Blocker) | EZBlocker - A Spotify Ad Blocker for Windows | Xeroday | 1832 |
-| 12 |  [QuickLook](https://github.com/QL-Win/QuickLook) | Bring macOS “Quick Look” feature to Windows | QL-Win | 26533 |
-| 13 |  [SpotifyRecorder](https://github.com/thebitbrine/SpotifyRecorder) | High Quality Spotify Ripper [MP3 320Kbps, Auto Tag] | thebitbrine | 35 |
+| 10 |  [ShareX](https://github.com/ShareX/ShareX) | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations. | ShareX | 42827 |
+| 11 |  [Spotify-Ad-Blocker](https://github.com/Xeroday/Spotify-Ad-Blocker) | EZBlocker - A Spotify Ad Blocker for Windows | Xeroday | 1831 |
+| 12 |  [QuickLook](https://github.com/QL-Win/QuickLook) | Bring macOS “Quick Look” feature to Windows | QL-Win | 26547 |
+| 13 |  [SpotifyRecorder](https://github.com/thebitbrine/SpotifyRecorder) | High Quality Spotify Ripper [MP3 320Kbps, Auto Tag] | thebitbrine | 34 |
 | 14 |  [arcore-unity-sdk](https://github.com/google-ar/arcore-unity-sdk) | ARCore SDK for Unity | google-ar | 1392 |
 | 15 |  [ARCore-Shooting-Star](https://github.com/FusedVR/ARCore-Shooting-Star) | Unity ARCore implementation of shooting stars | FusedVR | 24 |
 | 16 |  [FIcontent.Gaming.Application.TreasureHunt](https://github.com/fi-content2-games-platform/FIcontent.Gaming.Application.TreasureHunt) | The Augmented Reality TreasureHunt game implementing the city-wide scavenger hunt game scenario | fi-content2-games-platform | 11 |
@@ -207,92 +207,92 @@
 ## C++
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [organicmaps](https://github.com/organicmaps/organicmaps) | 🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development! | organicmaps | 16494 |
-| 2 |  [KytyPS5](https://github.com/KytyPS5/KytyPS5) | PlayStation 5 translation layer for Windows, Linux and macOS | KytyPS5 | 13181 |
+| 1 |  [organicmaps](https://github.com/organicmaps/organicmaps) | 🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development! | organicmaps | 16503 |
+| 2 |  [KytyPS5](https://github.com/KytyPS5/KytyPS5) | PlayStation 5 translation layer for Windows, Linux and macOS | KytyPS5 | 13189 |
 | 3 |  [RotaryEncoder](https://github.com/mathertel/RotaryEncoder) | RotaryEncoder Arduino Library | mathertel | 396 |
 | 4 |  [HijelHID_BLEMouse](https://github.com/HijelHub/HijelHID_BLEMouse) | Turn your ESP32 into a Bluetooth Low Energy (BLE) HID Mouse Device. Built for the latest versions of arduino-esp32 and NimBLE-Arduino. Works with iOS, Android, macOS, Windows, and Linux | HijelHub | 20 |
 | 5 |  [cc_sfs](https://github.com/jrowny/cc_sfs) | Elegoo Centauri Carbon / BigTreeTech filament movement sensor | jrowny | 115 |
 | 6 |  [dancing-christmas-tree](https://github.com/abhijithvijayan/dancing-christmas-tree) | Christmas tree with lights reacting to music | abhijithvijayan | 1 |
 | 7 |  [FastLED](https://github.com/FastLED/FastLED) | The FastLED library for colored LED animation on Arduino.  Please direct questions/requests for help to the FastLED Reddit community: http://fastled.io/r   We&#39;d like to use github &#34;issues&#34; just for tracking library bugs / enhancements. | FastLED | 7559 |
 | 8 |  [CrealityPrint](https://github.com/CrealityOfficial/CrealityPrint) |  | CrealityOfficial | 620 |
-| 9 |  [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. | FreeCAD | 37108 |
-| 10 |  [envoy](https://github.com/envoyproxy/envoy) | Cloud-native high-performance edge/middle/service proxy | envoyproxy | 29479 |
+| 9 |  [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. | FreeCAD | 37145 |
+| 10 |  [envoy](https://github.com/envoyproxy/envoy) | Cloud-native high-performance edge/middle/service proxy | envoyproxy | 29480 |
 | 11 |  [flare](https://github.com/jobinrjohnson/flare) | A compiler for TypeScript | jobinrjohnson | 12 |
-| 12 |  [audacity](https://github.com/audacity/audacity) | Audio Editor | audacity | 19495 |
-| 13 |  [ccache](https://github.com/ccache/ccache) | ccache – a fast compiler cache | ccache | 3046 |
+| 12 |  [audacity](https://github.com/audacity/audacity) | Audio Editor | audacity | 19505 |
+| 13 |  [ccache](https://github.com/ccache/ccache) | ccache – a fast compiler cache | ccache | 3047 |
 | 14 |  [pixie](https://github.com/pixie-io/pixie) | Instant Kubernetes-Native Application Observability | pixie-io | 6572 |
 | 15 |  [ESP8266Scheduler](https://github.com/nrwiersma/ESP8266Scheduler) | ESP8266 Co-operative Multitasking | nrwiersma | 151 |
-| 16 |  [omim](https://github.com/mapsme/omim) | 🗺️ MAPS.ME — Offline OpenStreetMap maps for iOS and Android | mapsme | 4609 |
+| 16 |  [omim](https://github.com/mapsme/omim) | 🗺️ MAPS.ME — Offline OpenStreetMap maps for iOS and Android | mapsme | 4608 |
 | 17 |  [Tendis](https://github.com/Tencent/Tendis) | Tendis is a high-performance distributed storage system fully compatible with the Redis protocol. | Tencent | 3199 |
 | 18 |  [rtorrent](https://github.com/rakshasa/rtorrent) | rTorrent BitTorrent client | rakshasa | 4915 |
-| 19 |  [fprime](https://github.com/nasa/fprime) | F´ - A flight software and embedded systems framework | nasa | 11974 |
-| 20 |  [typesense](https://github.com/typesense/typesense) | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences | typesense | 27307 |
+| 19 |  [fprime](https://github.com/nasa/fprime) | F´ - A flight software and embedded systems framework | nasa | 11973 |
+| 20 |  [typesense](https://github.com/typesense/typesense) | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences | typesense | 27308 |
 | 21 |  [obs-virtual-cam](https://github.com/CatxFish/obs-virtual-cam) | obs-studio plugin to simulate a directshow webcam | CatxFish | 1826 |
-| 22 |  [ClickHouse](https://github.com/ClickHouse/ClickHouse) | ClickHouse® is a real-time analytics database management system | ClickHouse | 51818 |
-| 23 |  [protobuf](https://github.com/protocolbuffers/protobuf) | Protocol Buffers - Google&#39;s data interchange format | protocolbuffers | 72271 |
+| 22 |  [ClickHouse](https://github.com/ClickHouse/ClickHouse) | ClickHouse® is a real-time analytics database management system | ClickHouse | 51822 |
+| 23 |  [protobuf](https://github.com/protocolbuffers/protobuf) | Protocol Buffers - Google&#39;s data interchange format | protocolbuffers | 72270 |
 | 24 |  [FaceID](https://github.com/BotanAtomic/FaceID) | face recognition with deep learning | BotanAtomic | 14 |
 | 25 |  [cpp-fingerprint-generator](https://github.com/soundhive/cpp-fingerprint-generator) | Lib that takes the PCM  data of audio and create ginerprints corresponding to it. | soundhive | 6 |
-| 26 |  [libtorrent](https://github.com/arvidn/libtorrent) | an efficient feature complete C++ bittorrent implementation | arvidn | 6178 |
-| 27 |  [godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | godotengine | 123101 |
-| 28 |  [winget-cli](https://github.com/microsoft/winget-cli) | WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). | microsoft | 26793 |
+| 26 |  [libtorrent](https://github.com/arvidn/libtorrent) | an efficient feature complete C++ bittorrent implementation | arvidn | 6180 |
+| 27 |  [godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | godotengine | 123172 |
+| 28 |  [winget-cli](https://github.com/microsoft/winget-cli) | WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). | microsoft | 26784 |
 | 29 |  [MEGAsync](https://github.com/meganz/MEGAsync) | Easy automated syncing between your computers and your MEGA Cloud Drive | meganz | 1946 |
-| 30 |  [latte-dock](https://github.com/KDE/latte-dock) | Replacement dock for Plasma desktops, providing an elegant and intuitive experience for your tasks and plasmoids | KDE | 2037 |
+| 30 |  [latte-dock](https://github.com/KDE/latte-dock) | Replacement dock for Plasma desktops, providing an elegant and intuitive experience for your tasks and plasmoids | KDE | 2038 |
 | 31 |  [firebase-arduino](https://github.com/FirebaseExtended/firebase-arduino) | Arduino samples for Firebase. | FirebaseExtended | 948 |
 | 32 |  [IRCIS](https://github.com/batman-nair/IRCIS) | I Run Chars I See(IRCIS) - a 2d grid based esoteric programming language. | batman-nair | 111 |
 | 33 |  [esp8266-web-server](https://github.com/abhijithvijayan/esp8266-web-server) | Run a web server within a NodeMCU ESP8266 | abhijithvijayan | 1 |
-| 34 |  [simdjson](https://github.com/simdjson/simdjson) | Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks | simdjson | 24938 |
-| 35 |  [opencv](https://github.com/opencv/opencv) | Open Source Computer Vision Library | opencv | 92241 |
-| 36 |  [tensorflow](https://github.com/tensorflow/tensorflow) | An Open Source Machine Learning Framework for Everyone | tensorflow | 200420 |
+| 34 |  [simdjson](https://github.com/simdjson/simdjson) | Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks | simdjson | 24948 |
+| 35 |  [opencv](https://github.com/opencv/opencv) | Open Source Computer Vision Library | opencv | 92267 |
+| 36 |  [tensorflow](https://github.com/tensorflow/tensorflow) | An Open Source Machine Learning Framework for Everyone | tensorflow | 200437 |
 | 37 |  [MQ7-Library](https://github.com/swatish17/MQ7-Library) | MQ7 ppm of CO (Carbon Monoxide) concentration | swatish17 | 28 |
 | 38 |  [MQSensorsLib](https://github.com/miguel5612/MQSensorsLib) | We present a unified library for MQ sensors, this library allows to read MQ signals easily from Arduino, Genuino, ESP8266, ESP-32 boards whose references are MQ2, MQ3, MQ4, MQ5, MQ6, MQ7, MQ8, MQ9, MQ131, MQ135, MQ136, MQ303A, MQ309A. | miguel5612 | 225 |
 | 39 |  [R2D2-2017](https://github.com/R2D2-2017/R2D2-2017) | The main repository of the R2D2 project of 2017. | R2D2-2017 | 25 |
 | 40 |  [MQ-2-sensor-library](https://github.com/labay11/MQ-2-sensor-library) | A simple library to retrieve the information given from the MQ 2 sensor in arduino | labay11 | 51 |
-| 41 |  [Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail) | Sourcetrail - free and open-source interactive source explorer | CoatiSoftware | 16437 |
+| 41 |  [Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail) | Sourcetrail - free and open-source interactive source explorer | CoatiSoftware | 16438 |
 | 42 |  [settingsmanager](https://github.com/SergiuToporjinschi/settingsmanager) | Saving, reading and changing settings from Json file on SPIFFS | SergiuToporjinschi | 19 |
 | 43 |  [ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP) | Async TCP Library for ESP8266 | me-no-dev | 783 |
 | 44 |  [async-mqtt-client](https://github.com/marvinroger/async-mqtt-client) | 📶 An Arduino for ESP8266 asynchronous MQTT client implementation | marvinroger | 931 |
 | 45 |  [ArduinoJson](https://github.com/bblanchon/ArduinoJson) | 📟 JSON library for Arduino and embedded C++. Simple and efficient. | bblanchon | 7266 |
-| 46 |  [json](https://github.com/nlohmann/json) | JSON for Modern C++ | nlohmann | 51192 |
-| 47 |  [pubsubclient](https://github.com/knolleary/pubsubclient) | A client library for the Arduino Ethernet Shield that provides support for MQTT. | knolleary | 4015 |
-| 48 |  [osrm-backend](https://github.com/Project-OSRM/osrm-backend) | Open Source Routing Machine - C++ backend | Project-OSRM | 8329 |
+| 46 |  [json](https://github.com/nlohmann/json) | JSON for Modern C++ | nlohmann | 51198 |
+| 47 |  [pubsubclient](https://github.com/knolleary/pubsubclient) | A client library for the Arduino Ethernet Shield that provides support for MQTT. | knolleary | 4016 |
+| 48 |  [osrm-backend](https://github.com/Project-OSRM/osrm-backend) | Open Source Routing Machine - C++ backend | Project-OSRM | 8332 |
 | 49 |  [uWebSockets](https://github.com/uNetworking/uWebSockets) | Simple, secure &amp; standards compliant web server for the most demanding of applications | uNetworking | 19041 |
-| 50 |  [EternalTerminal](https://github.com/MisterTea/EternalTerminal) | Re-Connectable secure remote shell | MisterTea | 3985 |
+| 50 |  [EternalTerminal](https://github.com/MisterTea/EternalTerminal) | Re-Connectable secure remote shell | MisterTea | 3986 |
 | 51 |  [aREST](https://github.com/marcoschwartz/aREST) | A RESTful environment for Arduino | marcoschwartz | 1199 |
 | 52 |  [74HC4051_8-Channel_Mux_Breakout](https://github.com/sparkfun/74HC4051_8-Channel_Mux_Breakout) | Breakout board for the 74HC4051 8-channel analog multiplexer/demultiplexer | sparkfun | 13 |
-| 53 |  [Arduino](https://github.com/esp8266/Arduino) | ESP8266 core for Arduino | esp8266 | 16737 |
-| 54 |  [notepad-plus-plus](https://github.com/notepad-plus-plus/notepad-plus-plus) | Notepad++ official repository | notepad-plus-plus | 30288 |
-| 55 |  [boringssl](https://github.com/google/boringssl) | Mirror of BoringSSL | google | 2334 |
-| 56 |  [engine](https://github.com/flutter-team-archive/engine) | The Flutter engine | flutter-team-archive | 7549 |
+| 53 |  [Arduino](https://github.com/esp8266/Arduino) | ESP8266 core for Arduino | esp8266 | 16738 |
+| 54 |  [notepad-plus-plus](https://github.com/notepad-plus-plus/notepad-plus-plus) | Notepad++ official repository | notepad-plus-plus | 30303 |
+| 55 |  [boringssl](https://github.com/google/boringssl) | Mirror of BoringSSL | google | 2335 |
+| 56 |  [engine](https://github.com/flutter-team-archive/engine) | The Flutter engine | flutter-team-archive | 7550 |
 | 57 |  [stellar-core](https://github.com/stellar/stellar-core) | Reference implementation for the peer-to-peer agent that manages the Stellar network. | stellar | 3317 |
 | 58 |  [oomd](https://github.com/facebookincubator/oomd) | A userspace out-of-memory killer | facebookincubator | 2066 |
 | 59 |  [phantomjs](https://github.com/ariya/phantomjs) | Scriptable Headless Browser | ariya | 29387 |
-| 60 |  [filament](https://github.com/google/filament) | Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2 | google | 21401 |
+| 60 |  [filament](https://github.com/google/filament) | Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2 | google | 21463 |
 | 61 |  [CLRS](https://github.com/gzc/CLRS) | :notebook:Solutions to Introduction to Algorithms | gzc | 9587 |
 | 62 |  [nodegui](https://github.com/nodegui/nodegui) | A library for building cross-platform native desktop applications with Node.js and CSS  🚀.  React NodeGui : https://react.nodegui.org and Vue NodeGui: https://vue.nodegui.org | nodegui | 9229 |
-| 63 |  [server](https://github.com/MariaDB/server) | MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry. | MariaDB | 8876 |
+| 63 |  [server](https://github.com/MariaDB/server) | MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry. | MariaDB | 8864 |
 | 64 |  [watchman](https://github.com/meta/watchman) | Watches files and records, or triggers actions, when they change. | meta | 13794 |
 | 65 |  [clang](https://github.com/llvm-mirror/clang) | Mirror kept for legacy. Moved to https://github.com/llvm/llvm-project | llvm-mirror | 3040 |
 | 66 |  [vlc-bittorrent](https://github.com/johang/vlc-bittorrent) | A bittorrent plugin for VLC. | johang | 511 |
-| 67 |  [hermes](https://github.com/meta/hermes) | A JavaScript engine optimized for running React Native. | meta | 11504 |
+| 67 |  [hermes](https://github.com/meta/hermes) | A JavaScript engine optimized for running React Native. | meta | 11505 |
 | 68 |  [robotstxt](https://github.com/google/robotstxt) | The repository contains Google&#39;s robots.txt parser and matcher as a C++ library (compliant to C++11). | google | 3484 |
 | 69 |  [react-native-windows](https://github.com/microsoft/react-native-windows) | A framework for building native Windows apps with React. | microsoft | 17398 |
 | 70 |  [nitroshare-desktop](https://github.com/nitroshare/nitroshare-desktop) | Network file transfer application for Windows, OS X, &amp; Linux | nitroshare | 1661 |
 | 71 |  [Pinecone](https://github.com/wmww/Pinecone) | An unmaintained programming language | wmww | 893 |
-| 72 |  [react-native](https://github.com/react/react-native) | A framework for building native applications using React | react | 127260 |
-| 73 |  [terminal](https://github.com/microsoft/terminal) | The new Windows Terminal and the original Windows console host, all in the same place! | microsoft | 105803 |
+| 72 |  [react-native](https://github.com/react/react-native) | A framework for building native applications using React | react | 127264 |
+| 73 |  [terminal](https://github.com/microsoft/terminal) | The new Windows Terminal and the original Windows console host, all in the same place! | microsoft | 105789 |
 | 74 |  [QSim](https://github.com/jobinrjohnson/QSim) | An ideal, multi-qubit, Universal Gate Quantum computing Simulator written in C/C++ | jobinrjohnson | 6 |
-| 75 |  [rainmeter](https://github.com/rainmeter/rainmeter) | Desktop customization tool for Windows | rainmeter | 6290 |
-| 76 |  [bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | bitcoin | 92584 |
-| 77 |  [shotcut](https://github.com/mltframework/shotcut) | cross-platform (Qt), open-source (GPLv3) video editor | mltframework | 16082 |
-| 78 |  [xbmc](https://github.com/xbmc/xbmc) | Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it&#39;s available for Android, BSD, Linux, macOS, iOS, tvOS and Windows. | xbmc | 21695 |
-| 79 |  [apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) | APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps. | vaibhavpandeyvpz | 4780 |
+| 75 |  [rainmeter](https://github.com/rainmeter/rainmeter) | Desktop customization tool for Windows | rainmeter | 6296 |
+| 76 |  [bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | bitcoin | 92585 |
+| 77 |  [shotcut](https://github.com/mltframework/shotcut) | cross-platform (Qt), open-source (GPLv3) video editor | mltframework | 16098 |
+| 78 |  [xbmc](https://github.com/xbmc/xbmc) | Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it&#39;s available for Android, BSD, Linux, macOS, iOS, tvOS and Windows. | xbmc | 21703 |
+| 79 |  [apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) | APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps. | vaibhavpandeyvpz | 4782 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## CMake
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [vcpkg](https://github.com/microsoft/vcpkg) | C++ Library Manager for Windows, Linux, and MacOS | microsoft | 27696 |
+| 1 |  [vcpkg](https://github.com/microsoft/vcpkg) | C++ Library Manager for Windows, Linux, and MacOS | microsoft | 27698 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -302,36 +302,36 @@
 | 1 |  [stylestage](https://github.com/5t3ph/stylestage) | A modern CSS showcase styled by community contributions. Add your stylesheet! | 5t3ph | 2224 |
 | 2 |  [modern-css-reset](https://github.com/Andy-set-studio/modern-css-reset) | A bare-bones CSS reset for modern web development. | Andy-set-studio | 2949 |
 | 3 |  [animxyz](https://github.com/ingram-projects/animxyz) | The first truly composable CSS animation library. Built for Vue, React, SCSS, and CSS, AnimXYZ will bring your website to life. | ingram-projects | 2514 |
-| 4 |  [0.30000000000000004](https://github.com/erikwiffin/0.30000000000000004) | Floating Point Math Examples | erikwiffin | 1550 |
-| 5 |  [css-loader](https://github.com/vineethtrv/css-loader) | This is a library having a collection of different types of CSS loaders, spinners | vineethtrv | 1739 |
-| 6 |  [docker-curriculum](https://github.com/prakhar1989/docker-curriculum) | :dolphin: A comprehensive tutorial on getting started with Docker! | prakhar1989 | 6130 |
+| 4 |  [0.30000000000000004](https://github.com/erikwiffin/0.30000000000000004) | Floating Point Math Examples | erikwiffin | 1551 |
+| 5 |  [css-loader](https://github.com/vineethtrv/css-loader) | This is a library having a collection of different types of CSS loaders, spinners | vineethtrv | 1738 |
+| 6 |  [docker-curriculum](https://github.com/prakhar1989/docker-curriculum) | :dolphin: A comprehensive tutorial on getting started with Docker! | prakhar1989 | 6129 |
 | 7 |  [advanced-css-reset](https://github.com/abhijithvijayan/advanced-css-reset) | Simple and Clean CSS Reset for modern day web development | abhijithvijayan | 4 |
 | 8 |  [12factor](https://github.com/heroku/12factor) |  | heroku | 3782 |
-| 9 |  [whatthefuck.is](https://github.com/gaearon/whatthefuck.is) | An opinionated glossary of computer science terms for front-end developers. Written by Dan Abramov. | gaearon | 3029 |
-| 10 |  [oldschool-github-extension](https://github.com/daattali/oldschool-github-extension) | Revert GitHub&#39;s UI back to its classic look (before the June 23, 2020 update that has a flat, rounded and more whitespaced design). | daattali | 237 |
+| 9 |  [whatthefuck.is](https://github.com/gaearon/whatthefuck.is) | An opinionated glossary of computer science terms for front-end developers. Written by Dan Abramov. | gaearon | 3030 |
+| 10 |  [oldschool-github-extension](https://github.com/daattali/oldschool-github-extension) | Revert GitHub&#39;s UI back to its classic look (before the June 23, 2020 update that has a flat, rounded and more whitespaced design). | daattali | 236 |
 | 11 |  [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) | :octocat: Dark GitHub style with custom syntax themes for code, editors and notebooks | StylishThemes | 10032 |
-| 12 |  [98.css](https://github.com/jdan/98.css) | A design system for building faithful recreations of old UIs | jdan | 11690 |
+| 12 |  [98.css](https://github.com/jdan/98.css) | A design system for building faithful recreations of old UIs | jdan | 11691 |
 | 13 |  [webext-base-css](https://github.com/fregante/webext-base-css) | Extremely minimal stylesheet/setup for Web Extensions’ options pages (also dark mode) | fregante | 86 |
 | 14 |  [synthwave-vscode](https://github.com/robb0wen/synthwave-vscode) | Synthwave inspired colour theme for VS Code 🌅🕶 | robb0wen | 5297 |
 | 15 |  [typefaces](https://github.com/KyleAMathews/typefaces) | NPM packages for Open Source typefaces | KyleAMathews | 2585 |
-| 16 |  [You-need-to-know-css](https://github.com/l-hammer/You-need-to-know-css) | 💄CSS tricks for web developers~ | l-hammer | 5440 |
+| 16 |  [You-need-to-know-css](https://github.com/l-hammer/You-need-to-know-css) | 💄CSS tricks for web developers~ | l-hammer | 5439 |
 | 17 |  [hacktoberfest-swag-list](https://github.com/crweiner/hacktoberfest-swag-list) | Multiple companies go above and beyond for Hacktoberfest, and this repo tries to list them all. | crweiner | 1468 |
 | 18 |  [wtf-forms](https://github.com/mdo/wtf-forms) | Friendlier HTML form controls with a little CSS magic. | mdo | 2667 |
 | 19 |  [2019](https://github.com/Make-a-Ton/2019) | This repository contains all the projects done during Make-a-Ton 2.0 | Make-a-Ton | 1 |
 | 20 |  [rfs](https://github.com/twbs/rfs) | ✩ Automates responsive resizing ✩ | twbs | 3365 |
-| 21 |  [normalize.css](https://github.com/necolas/normalize.css) | A modern alternative to CSS resets | necolas | 53462 |
+| 21 |  [normalize.css](https://github.com/necolas/normalize.css) | A modern alternative to CSS resets | necolas | 53461 |
 | 22 |  [magic-of-css](https://github.com/adamschwartz/magic-of-css) | A CSS course to turn you into a magician. | adamschwartz | 6673 |
 | 23 |  [alltomp3-app](https://github.com/AllToMP3/alltomp3-app) | Download and Convert YouTube, SoundCloud &amp; Spotify in MP3 with full tags (title, artist, genre, cover, lyrics 🔥) | AllToMP3 | 1384 |
-| 24 |  [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more | ryanoasis | 65596 |
-| 25 |  [water.css](https://github.com/kognise/water.css) | A drop-in collection of CSS styles to make simple websites just a little nicer | kognise | 8657 |
-| 26 |  [animate.css](https://github.com/animate-css/animate.css) | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | animate-css | 83178 |
+| 24 |  [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more | ryanoasis | 65593 |
+| 25 |  [water.css](https://github.com/kognise/water.css) | A drop-in collection of CSS styles to make simple websites just a little nicer | kognise | 8658 |
+| 26 |  [animate.css](https://github.com/animate-css/animate.css) | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | animate-css | 83176 |
 | 27 |  [intentionjs](https://github.com/dowjones/intentionjs) | A library for intentionally dealing with responsive design | dowjones | 1114 |
 | 28 |  [protonmail-themes](https://github.com/csalmeida/protonmail-themes) | Customise ProtonMail with themes and enhance your encrypted email experience. | csalmeida | 415 |
-| 29 |  [30-seconds-of-css](https://github.com/Chalarangelo/30-seconds-of-css) | Short CSS code snippets for all your development needs | Chalarangelo | 15953 |
+| 29 |  [30-seconds-of-css](https://github.com/Chalarangelo/30-seconds-of-css) | Short CSS code snippets for all your development needs | Chalarangelo | 15955 |
 | 30 |  [ink-transition-effect](https://github.com/codyhouse/ink-transition-effect) | An ink bleed transition effect, powered by CSS animations. | codyhouse | 88 |
-| 31 |  [solved-by-flexbox](https://github.com/philipwalton/solved-by-flexbox) | A showcase of problems once hard or impossible to solve with CSS alone, now made trivially easy with Flexbox. | philipwalton | 12897 |
+| 31 |  [solved-by-flexbox](https://github.com/philipwalton/solved-by-flexbox) | A showcase of problems once hard or impossible to solve with CSS alone, now made trivially easy with Flexbox. | philipwalton | 12896 |
 | 32 |  [Casper-XYZ](https://github.com/angristan/Casper-XYZ) | Custom Ghost theme for my blog, based on Casper | angristan | 35 |
-| 33 |  [SpinKit](https://github.com/tobiasahlin/SpinKit) | A collection of loading indicators animated with CSS | tobiasahlin | 19326 |
+| 33 |  [SpinKit](https://github.com/tobiasahlin/SpinKit) | A collection of loading indicators animated with CSS | tobiasahlin | 19328 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -339,8 +339,8 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [pronoun.is](https://github.com/witch-house/pronoun.is) | Show people how to use pronouns! | witch-house | 924 |
-| 2 |  [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font with programming ligatures | tonsky | 82262 |
-| 3 |  [metabase](https://github.com/metabase/metabase) | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | metabase | 51172 |
+| 2 |  [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font with programming ligatures | tonsky | 82261 |
+| 3 |  [metabase](https://github.com/metabase/metabase) | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | metabase | 51183 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -349,8 +349,8 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [graph-api-webhooks-samples](https://github.com/fbsamples/graph-api-webhooks-samples) | These are sample clients for Facebook&#39;s Graph API Webhooks and Instagram&#39;s Real-time Photo Updates API. | fbsamples | 309 |
 | 2 |  [mongofb](https://github.com/lessthan3/mongofb) | MongoFirebase - MongoDB + Firebase security/updates | lessthan3 | 131 |
-| 3 |  [mojs](https://github.com/mojs/mojs) | The motion graphics toolbelt for the web | mojs | 19023 |
-| 4 |  [zxcvbn](https://github.com/dropbox/zxcvbn) | Low-Budget Password Strength Estimation | dropbox | 16107 |
+| 3 |  [mojs](https://github.com/mojs/mojs) | The motion graphics toolbelt for the web | mojs | 19025 |
+| 4 |  [zxcvbn](https://github.com/dropbox/zxcvbn) | Low-Budget Password Strength Estimation | dropbox | 16106 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -364,31 +364,31 @@
 | 5 |  [flutter_google_maps](https://github.com/marchdev-tk/flutter_google_maps) | A Flutter plugin for integrating Google Maps in iOS, Android and Web applications. It is a wrapper of google_maps_flutter for Mobile and google_maps for Web. | marchdev-tk | 87 |
 | 6 |  [json_to_dart](https://github.com/javiercbk/json_to_dart) | Library that generates dart classes from json strings | javiercbk | 1331 |
 | 7 |  [flutter_polyline_points](https://github.com/Dammyololade/flutter_polyline_points) | A flutter plugin that&#39;s decodes encoded google poly line string into list of geo-coordinates suitable for showing route/polyline on maps | Dammyololade | 128 |
-| 8 |  [Flutter-UI-Kit](https://github.com/iampawan/Flutter-UI-Kit) | Flutter app for collection of UI in a UIKit | iampawan | 6286 |
+| 8 |  [Flutter-UI-Kit](https://github.com/iampawan/Flutter-UI-Kit) | Flutter app for collection of UI in a UIKit | iampawan | 6285 |
 | 9 |  [app](https://github.com/WorldHealthOrganization/app) | COVID-19 App | WorldHealthOrganization | 2109 |
 | 10 |  [intl](https://github.com/dart-archive/intl) | Internationalization and localization support | dart-archive | 514 |
 | 11 |  [uber_clone_with_flutter](https://github.com/Santos-Enoque/uber_clone_with_flutter) |  | Santos-Enoque | 433 |
 | 12 |  [flutter_google_places](https://github.com/fluttercommunity/flutter_google_places) | Google Places - Google places autocomplete widgets for flutter. No wrapper, use https://pub.dev/packages/google_maps_webservice. Maintainer: @juliansteenbakker | fluttercommunity | 306 |
-| 13 |  [HistoryOfEverything](https://github.com/2d-inc/HistoryOfEverything) | Flutter Launch Timeline Demo | 2d-inc | 6573 |
+| 13 |  [HistoryOfEverything](https://github.com/2d-inc/HistoryOfEverything) | Flutter Launch Timeline Demo | 2d-inc | 6572 |
 | 14 |  [user_location_plugin](https://github.com/igaurab/user_location_plugin) | A plugin for FlutterMap to show user location and handle location permissions. | igaurab | 46 |
 | 15 |  [flutter_map_marker_cluster](https://github.com/lpongetti/flutter_map_marker_cluster) | Provides beautiful animated marker clustering functionality for flutter_map. Inspired by Leaflet.markercluster | lpongetti | 296 |
 | 16 |  [flutter_map](https://github.com/fleaflet/flutter_map) | Flutter&#39;s №1 non-commercially aimed map client: it&#39;s easy-to-use, versatile, vendor-free, fully cross-platform, and 100% pure-Flutter | fleaflet | 3028 |
-| 17 |  [plugins](https://github.com/flutter-team-archive/plugins) | Plugins for Flutter maintained by the Flutter team | flutter-team-archive | 17699 |
-| 18 |  [awesome-flutter](https://github.com/Solido/awesome-flutter) | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | Solido | 62368 |
-| 19 |  [FlutterExampleApps](https://github.com/iampawan/FlutterExampleApps) | [Example APPS] Basic Flutter apps, for flutter devs. | iampawan | 21482 |
+| 17 |  [plugins](https://github.com/flutter-team-archive/plugins) | Plugins for Flutter maintained by the Flutter team | flutter-team-archive | 17697 |
+| 18 |  [awesome-flutter](https://github.com/Solido/awesome-flutter) | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | Solido | 62372 |
+| 19 |  [FlutterExampleApps](https://github.com/iampawan/FlutterExampleApps) | [Example APPS] Basic Flutter apps, for flutter devs. | iampawan | 21480 |
 | 20 |  [flutter_built_redux](https://github.com/davidmarne/flutter_built_redux) | Built_redux provider for Flutter. | davidmarne | 76 |
 | 21 |  [HiBus](https://github.com/ashikmeerankutty/HiBus) | 🚌 HiBus - Reward based bus finding system | ashikmeerankutty | 1 |
 | 22 |  [Flutter-Todolist](https://github.com/LiveLikeCounter/Flutter-Todolist) | A Flutter based to do list app (yes, another to do list... but... this time based on a beautiful design) | LiveLikeCounter | 680 |
 | 23 |  [event-verifier-qr-app](https://github.com/ceadoor/event-verifier-qr-app) | App for Verifying QR Code of Event Registrations | ceadoor | 4 |
 | 24 |  [dart-pad](https://github.com/dart-lang/dart-pad) | An online Dart editor with support for console, web, and Flutter apps. | dart-lang | 1877 |
-| 25 |  [flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | flutter | 181906 |
+| 25 |  [flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | flutter | 181907 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Dockerfile
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | ✅ The Node.js best practices list (July 2026) | goldbergyoni | 105819 |
+| 1 |  [nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | ✅ The Node.js best practices list (July 2026) | goldbergyoni | 105823 |
 | 2 |  [centralperk](https://github.com/monicahq/centralperk) | A place to test Monica | monicahq | 2 |
 | 3 |  [docker-postgis](https://github.com/postgis/docker-postgis) | Docker image for PostGIS | postgis | 1606 |
 | 4 |  [dockerpi](https://github.com/lukechilds/dockerpi) | A Virtualised Raspberry Pi inside a Docker image | lukechilds | 2045 |
@@ -399,15 +399,15 @@
 ## Elixir
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [analytics](https://github.com/plausible/analytics) | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | plausible | 30258 |
-| 2 |  [realtime](https://github.com/supabase/realtime) | Broadcast, Presence, and Postgres Changes via WebSockets | supabase | 7713 |
+| 1 |  [analytics](https://github.com/plausible/analytics) | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | plausible | 30261 |
+| 2 |  [realtime](https://github.com/supabase/realtime) | Broadcast, Presence, and Postgres Changes via WebSockets | supabase | 7714 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Emacs Lisp
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [lux](https://github.com/LuxLang/lux) | The Lux Programming Language | LuxLang | 1752 |
+| 1 |  [lux](https://github.com/LuxLang/lux) | The Lux Programming Language | LuxLang | 1753 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -421,15 +421,15 @@
 ## Go
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [picoclaw](https://github.com/sipeed/picoclaw) | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity | sipeed | 30235 |
-| 2 |  [typescript-go](https://github.com/microsoft/typescript-go) | Staging repo for development of native port of TypeScript | microsoft | 25999 |
-| 3 |  [github-mcp-server](https://github.com/github/github-mcp-server) | GitHub&#39;s official MCP Server | github | 35624 |
-| 4 |  [gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks 🔑 | gitleaks | 32218 |
-| 5 |  [istio](https://github.com/istio/istio) | Connect, secure, control, and observe services. | istio | 38650 |
-| 6 |  [fider](https://github.com/getfider/fider) | Open platform to collect and prioritize feedback | getfider | 4696 |
-| 7 |  [sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | getsops | 24173 |
-| 8 |  [harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. | goharbor | 30287 |
-| 9 |  [terraform](https://github.com/hashicorp/terraform) | Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned. | hashicorp | 50669 |
+| 1 |  [picoclaw](https://github.com/sipeed/picoclaw) | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity | sipeed | 30238 |
+| 2 |  [typescript-go](https://github.com/microsoft/typescript-go) | Staging repo for development of native port of TypeScript | microsoft | 25996 |
+| 3 |  [github-mcp-server](https://github.com/github/github-mcp-server) | GitHub&#39;s official MCP Server | github | 35644 |
+| 4 |  [gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks 🔑 | gitleaks | 32246 |
+| 5 |  [istio](https://github.com/istio/istio) | Connect, secure, control, and observe services. | istio | 38646 |
+| 6 |  [fider](https://github.com/getfider/fider) | Open platform to collect and prioritize feedback | getfider | 4697 |
+| 7 |  [sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | getsops | 24180 |
+| 8 |  [harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. | goharbor | 30279 |
+| 9 |  [terraform](https://github.com/hashicorp/terraform) | Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned. | hashicorp | 50672 |
 | 10 |  [wireguard-go](https://github.com/WireGuard/wireguard-go) | Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go | WireGuard | 4669 |
 | 11 |  [automaxprocs](https://github.com/uber-go/automaxprocs) | Automatically set GOMAXPROCS to match Linux container CPU quota. | uber-go | 4857 |
 | 12 |  [ent](https://github.com/ent/ent) | An entity framework for Go | ent | 17261 |
@@ -440,106 +440,106 @@
 | 17 |  [faasd](https://github.com/openfaas/faasd) | Lightweight and portable version of OpenFaaS | openfaas | 3287 |
 | 18 |  [dnsbin2](https://github.com/thomas-maurice/dnsbin2) | I have literally no idea why I did that - Pastebin over DNS | thomas-maurice | 38 |
 | 19 |  [thdwb](https://github.com/danfragoso/thdwb) | 🌭 The hotdog web browser and browser engine 🌭 | danfragoso | 1144 |
-| 20 |  [velero](https://github.com/velero-io/velero) | Backup and migrate Kubernetes applications and their persistent volumes | velero-io | 10428 |
-| 21 |  [m3](https://github.com/m3db/m3) | M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform | m3db | 4907 |
+| 20 |  [velero](https://github.com/velero-io/velero) | Backup and migrate Kubernetes applications and their persistent volumes | velero-io | 10429 |
+| 21 |  [m3](https://github.com/m3db/m3) | M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform | m3db | 4908 |
 | 22 |  [redis_exporter](https://github.com/oliver006/redis_exporter) | Prometheus Exporter for Valkey &amp; Redis Metrics. Supports Valkey 9.x, 8.x, 7.x and various Redis versions | oliver006 | 3736 |
 | 23 |  [the-evolution-of-a-go-programmer](https://github.com/SuperPaintman/the-evolution-of-a-go-programmer) | The Evolution of a Go Programmer | SuperPaintman | 1320 |
-| 24 |  [fzf](https://github.com/junegunn/fzf) | :cherry_blossom: A command-line fuzzy finder | junegunn | 85104 |
+| 24 |  [fzf](https://github.com/junegunn/fzf) | :cherry_blossom: A command-line fuzzy finder | junegunn | 85120 |
 | 25 |  [titan](https://github.com/distributedio/titan) | A Distributed Redis Protocol Compatible NoSQL Database | distributedio | 1399 |
-| 26 |  [ticker](https://github.com/achannarasappa/ticker) | Track stocks, crypto, and derivatives prices and positions in real time from your terminal | achannarasappa | 6292 |
+| 26 |  [ticker](https://github.com/achannarasappa/ticker) | Track stocks, crypto, and derivatives prices and positions in real time from your terminal | achannarasappa | 6290 |
 | 27 |  [systray](https://github.com/getlantern/systray) | a cross platfrom Go library to place an icon and menu in the notification area | getlantern | 3733 |
-| 28 |  [air](https://github.com/air-verse/air) | ☁️ Live reload for Go apps | air-verse | 24216 |
-| 29 |  [tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | tailscale | 41913 |
-| 30 |  [act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | nektos | 73050 |
-| 31 |  [go-cmp](https://github.com/google/go-cmp) | Package for comparing Go values in tests | google | 4681 |
+| 28 |  [air](https://github.com/air-verse/air) | ☁️ Live reload for Go apps | air-verse | 24221 |
+| 29 |  [tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | tailscale | 42006 |
+| 30 |  [act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | nektos | 73061 |
+| 31 |  [go-cmp](https://github.com/google/go-cmp) | Package for comparing Go values in tests | google | 4682 |
 | 32 |  [fsnotify](https://github.com/fsnotify/fsnotify) | Cross-platform filesystem notifications for Go. | fsnotify | 10823 |
 | 33 |  [darwinkit](https://github.com/progrium/darwinkit) | Native Mac APIs for Go. Previously known as MacDriver | progrium | 5445 |
 | 34 |  [rain](https://github.com/cenkalti/rain) | 🌧 BitTorrent client and library in Go | cenkalti | 1157 |
-| 35 |  [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | VictoriaMetrics: fast, cost-effective monitoring solution and time series database | VictoriaMetrics | 18442 |
+| 35 |  [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | VictoriaMetrics: fast, cost-effective monitoring solution and time series database | VictoriaMetrics | 18445 |
 | 36 |  [minify](https://github.com/tdewolff/minify) | Go minifiers for web formats | tdewolff | 4164 |
-| 37 |  [golangci-lint](https://github.com/golangci/golangci-lint) | Fast linters runner for Go | golangci | 19617 |
-| 38 |  [learngo](https://github.com/inancgumus/learngo) | ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs. | inancgumus | 20213 |
-| 39 |  [netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | netdata | 82078 |
-| 40 |  [is](https://github.com/matryer/is) | Professional lightweight testing mini-framework for Go. | matryer | 1983 |
-| 41 |  [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | bufbuild | 11583 |
-| 42 |  [k6](https://github.com/grafana/k6) | A modern load testing tool, using Go and JavaScript | grafana | 32644 |
+| 37 |  [golangci-lint](https://github.com/golangci/golangci-lint) | Fast linters runner for Go | golangci | 19620 |
+| 38 |  [learngo](https://github.com/inancgumus/learngo) | ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs. | inancgumus | 20214 |
+| 39 |  [netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | netdata | 82082 |
+| 40 |  [is](https://github.com/matryer/is) | Professional lightweight testing mini-framework for Go. | matryer | 1984 |
+| 41 |  [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | bufbuild | 11582 |
+| 42 |  [k6](https://github.com/grafana/k6) | A modern load testing tool, using Go and JavaScript | grafana | 32648 |
 | 43 |  [xbar](https://github.com/matryer/xbar) | Put the output from any script or program into your macOS Menu Bar (the BitBar reboot) | matryer | 18089 |
 | 44 |  [golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | Examples of Golang compared to Node.js for learning 🤓 By @miguelmota | miguelmota | 4745 |
-| 45 |  [codesearch](https://github.com/google/codesearch) | Fast, indexed regexp search over large file trees | google | 4035 |
+| 45 |  [codesearch](https://github.com/google/codesearch) | Fast, indexed regexp search over large file trees | google | 4034 |
 | 46 |  [go-datastructures](https://github.com/Workiva/go-datastructures) | A collection of useful, performant, and threadsafe Go datastructures. | Workiva | 7987 |
-| 47 |  [gods](https://github.com/emirpasic/gods) | GoDS (Go Data Structures) - Sets, Lists, Stacks, Maps, Trees, Queues, and much more | emirpasic | 17452 |
+| 47 |  [gods](https://github.com/emirpasic/gods) | GoDS (Go Data Structures) - Sets, Lists, Stacks, Maps, Trees, Queues, and much more | emirpasic | 17453 |
 | 48 |  [kmeans](https://github.com/muesli/kmeans) | k-means clustering algorithm implementation written in Go | muesli | 475 |
-| 49 |  [moby](https://github.com/moby/moby) | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems | moby | 72537 |
+| 49 |  [moby](https://github.com/moby/moby) | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems | moby | 72552 |
 | 50 |  [battery](https://github.com/distatus/battery) | cross-platform, normalized battery information library | distatus | 276 |
-| 51 |  [cron](https://github.com/robfig/cron) | a cron library for go | robfig | 14196 |
+| 51 |  [cron](https://github.com/robfig/cron) | a cron library for go | robfig | 14197 |
 | 52 |  [tusd](https://github.com/tus/tusd) | Reference server implementation in Go of tus: the open protocol for resumable file uploads | tus | 3946 |
-| 53 |  [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better &#39;df&#39; alternative | muesli | 15442 |
-| 54 |  [ghz](https://github.com/bojand/ghz) | Simple gRPC benchmarking and load testing tool | bojand | 3362 |
-| 55 |  [tools](https://github.com/golang/tools) | [mirror] Go Tools | golang | 8041 |
+| 53 |  [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better &#39;df&#39; alternative | muesli | 15445 |
+| 54 |  [ghz](https://github.com/bojand/ghz) | Simple gRPC benchmarking and load testing tool | bojand | 3361 |
+| 55 |  [tools](https://github.com/golang/tools) | [mirror] Go Tools | golang | 8042 |
 | 56 |  [timeliner](https://github.com/mholt/timeliner) | All your digital life on a single timeline, stored locally -- DEPRECATED, SEE TIMELINIZE (link below) | mholt | 3553 |
 | 57 |  [otpgateway](https://github.com/knadh/otpgateway) | Standalone server for user address and OTP verification flows with pluggable providers (e-mail, SMS, bank penny drops etc.) | knadh | 561 |
-| 58 |  [grpcurl](https://github.com/fullstorydev/grpcurl) | Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers | fullstorydev | 12912 |
-| 59 |  [goleak](https://github.com/uber-go/goleak) | Goroutine leak detector | uber-go | 5319 |
+| 58 |  [grpcurl](https://github.com/fullstorydev/grpcurl) | Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers | fullstorydev | 12913 |
+| 59 |  [goleak](https://github.com/uber-go/goleak) | Goroutine leak detector | uber-go | 5321 |
 | 60 |  [yaegi](https://github.com/traefik/yaegi) | Yaegi is Another Elegant Go Interpreter | traefik | 8526 |
 | 61 |  [gops](https://github.com/google/gops) | A tool to list and diagnose Go processes currently running on your system | google | 7022 |
 | 62 |  [ultimate-go](https://github.com/betty200744/ultimate-go) | This repo contains my notes on working with Go and computer systems. | betty200744 | 1934 |
 | 63 |  [zerolog](https://github.com/rs/zerolog) | Zero Allocation JSON Logger | rs | 12552 |
-| 64 |  [croc](https://github.com/schollz/croc) | Easily and securely send things from one computer to another :crocodile: :package: | schollz | 41294 |
-| 65 |  [zap](https://github.com/uber-go/zap) | Blazing fast, structured, leveled logging in Go. | uber-go | 24740 |
-| 66 |  [git-sizer](https://github.com/github/git-sizer) | Compute various size metrics for a Git repository, flagging those that might cause problems | github | 4122 |
+| 64 |  [croc](https://github.com/schollz/croc) | Easily and securely send things from one computer to another :crocodile: :package: | schollz | 41295 |
+| 65 |  [zap](https://github.com/uber-go/zap) | Blazing fast, structured, leveled logging in Go. | uber-go | 24734 |
+| 66 |  [git-sizer](https://github.com/github/git-sizer) | Compute various size metrics for a Git repository, flagging those that might cause problems | github | 4123 |
 | 67 |  [null](https://github.com/guregu/null) | reasonable handling of nullable values | guregu | 2073 |
-| 68 |  [errors](https://github.com/pkg/errors) | Simple error handling primitives | pkg | 8262 |
+| 68 |  [errors](https://github.com/pkg/errors) | Simple error handling primitives | pkg | 8263 |
 | 69 |  [redcon](https://github.com/tidwall/redcon) | Redis compatible server framework for Go | tidwall | 2314 |
-| 70 |  [kraken](https://github.com/uber/kraken) | P2P Docker registry capable of distributing TBs of data in seconds | uber | 6791 |
+| 70 |  [kraken](https://github.com/uber/kraken) | P2P Docker registry capable of distributing TBs of data in seconds | uber | 6792 |
 | 71 |  [dokku](https://github.com/dokku/dokku) | A docker-powered PaaS that helps you build and manage the lifecycle of applications | dokku | 32290 |
-| 72 |  [remark42](https://github.com/umputun/remark42) | comment engine | umputun | 5670 |
-| 73 |  [awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and software | avelino | 202530 |
+| 72 |  [remark42](https://github.com/umputun/remark42) | comment engine | umputun | 5672 |
+| 73 |  [awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and software | avelino | 202737 |
 | 74 |  [compress](https://github.com/klauspost/compress) | Optimized Go Compression Packages | klauspost | 5760 |
 | 75 |  [enhancements](https://github.com/kubernetes/enhancements) | Enhancements tracking repo for Kubernetes | kubernetes | 3998 |
-| 76 |  [fyne](https://github.com/fyne-io/fyne) | Cross platform GUI toolkit in Go inspired by Material Design | fyne-io | 28940 |
+| 76 |  [fyne](https://github.com/fyne-io/fyne) | Cross platform GUI toolkit in Go inspired by Material Design | fyne-io | 28943 |
 | 77 |  [s3www](https://github.com/harshavardhana/s3www) | Serve static files from any S3 compatible object storage services (Let&#39;s Encrypt ready) | harshavardhana | 177 |
 | 78 |  [google-api-go-client](https://github.com/googleapis/google-api-go-client) | Auto-generated Google APIs for Go. | googleapis | 4501 |
-| 79 |  [age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | FiloSottile | 25134 |
+| 79 |  [age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | FiloSottile | 25160 |
 | 80 |  [docker-selenium](https://github.com/SeleniumHQ/docker-selenium) | Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale | SeleniumHQ | 8662 |
-| 81 |  [gobyexample](https://github.com/mmcgrana/gobyexample) | Go by Example | mmcgrana | 8250 |
+| 81 |  [gobyexample](https://github.com/mmcgrana/gobyexample) | Go by Example | mmcgrana | 8251 |
 | 82 |  [gocelery](https://github.com/gocelery/gocelery) | Celery Distributed Task Queue in Go | gocelery | 2490 |
-| 83 |  [go-whatsapp](https://github.com/Rhymen/go-whatsapp) | WhatsApp Web API | Rhymen | 2245 |
-| 84 |  [go-redis](https://github.com/redis/go-redis) | Redis Go client | redis | 22302 |
+| 83 |  [go-whatsapp](https://github.com/Rhymen/go-whatsapp) | WhatsApp Web API | Rhymen | 2246 |
+| 84 |  [go-redis](https://github.com/redis/go-redis) | Redis Go client | redis | 22300 |
 | 85 |  [github-actions-golang](https://github.com/mvdan/github-actions-golang) | GitHub Actions as CI for Go | mvdan | 1050 |
 | 86 |  [sftp](https://github.com/pkg/sftp) | SFTP support for the go.crypto/ssh package | pkg | 1673 |
 | 87 |  [whatsapp-media-decrypt](https://github.com/ddz/whatsapp-media-decrypt) | Decrypt WhatsApp encrypted media files | ddz | 1006 |
-| 88 |  [logrus](https://github.com/sirupsen/logrus) | Structured, pluggable logging for Go. | sirupsen | 25794 |
-| 89 |  [lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | jesseduffield | 84787 |
+| 88 |  [logrus](https://github.com/sirupsen/logrus) | Structured, pluggable logging for Go. | sirupsen | 25793 |
+| 89 |  [lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | jesseduffield | 84817 |
 | 90 |  [monitoror](https://github.com/monitoror/monitoror) | Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything. | monitoror | 4397 |
-| 91 |  [hey](https://github.com/rakyll/hey) | HTTP load generator, ApacheBench (ab) replacement | rakyll | 20850 |
-| 92 |  [AutoSpotting](https://github.com/LeanerCloud/AutoSpotting) | Saves up to 90% of AWS EC2 costs by automating the use of spot instances on existing AutoScaling groups. Installs in minutes using CloudFormation or Terraform. Convenient to deploy at scale using StackSets. Uses tagging to avoid launch configuration changes. Automated spot termination handling. Reliable fallback to on-demand instances. | LeanerCloud | 2370 |
-| 93 |  [nextdns](https://github.com/nextdns/nextdns) | NextDNS CLI client (DoH Proxy) | nextdns | 4343 |
-| 94 |  [esbuild](https://github.com/evanw/esbuild) | An extremely fast bundler for the web | evanw | 40414 |
-| 95 |  [yay](https://github.com/Jguer/yay) | Yet another Yogurt - An AUR Helper written in Go | Jguer | 13888 |
-| 96 |  [cli](https://github.com/cli/cli) | GitHub’s official command line tool | cli | 47880 |
+| 91 |  [hey](https://github.com/rakyll/hey) | HTTP load generator, ApacheBench (ab) replacement | rakyll | 20853 |
+| 92 |  [AutoSpotting](https://github.com/LeanerCloud/AutoSpotting) | Saves up to 90% of AWS EC2 costs by automating the use of spot instances on existing AutoScaling groups. Installs in minutes using CloudFormation or Terraform. Convenient to deploy at scale using StackSets. Uses tagging to avoid launch configuration changes. Automated spot termination handling. Reliable fallback to on-demand instances. | LeanerCloud | 2369 |
+| 93 |  [nextdns](https://github.com/nextdns/nextdns) | NextDNS CLI client (DoH Proxy) | nextdns | 4342 |
+| 94 |  [esbuild](https://github.com/evanw/esbuild) | An extremely fast bundler for the web | evanw | 40411 |
+| 95 |  [yay](https://github.com/Jguer/yay) | Yet another Yogurt - An AUR Helper written in Go | Jguer | 13891 |
+| 96 |  [cli](https://github.com/cli/cli) | GitHub’s official command line tool | cli | 47900 |
 | 97 |  [most-active-github-users-counter](https://github.com/lauripiispanen/most-active-github-users-counter) | CLI tool that queries the GitHub GraphQL API for users and ranks them according to number of contributions | lauripiispanen | 1267 |
 | 98 |  [shelby](https://github.com/athul/shelby) | Shelby is a fast ⚡️ , lightweight ☁️ , minimal✨,  shell prompt written in Go. | athul | 197 |
-| 99 |  [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Netflix | 17341 |
+| 99 |  [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Netflix | 17344 |
 | 100 |  [hub](https://github.com/mislav/hub) | A command-line tool that makes git easier to use with GitHub. | mislav | 22944 |
-| 101 |  [go](https://github.com/json-iterator/go) | A high-performance 100% compatible drop-in replacement of &#34;encoding/json&#34; | json-iterator | 13837 |
-| 102 |  [caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | caddyserver | 80573 |
-| 103 |  [wtf](https://github.com/wtfutil/wtf) | The personal information dashboard for your terminal | wtfutil | 17184 |
+| 101 |  [go](https://github.com/json-iterator/go) | A high-performance 100% compatible drop-in replacement of &#34;encoding/json&#34; | json-iterator | 13838 |
+| 102 |  [caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | caddyserver | 80603 |
+| 103 |  [wtf](https://github.com/wtfutil/wtf) | The personal information dashboard for your terminal | wtfutil | 17185 |
 | 104 |  [antibody](https://github.com/getantibody/antibody) | The fastest shell plugin manager. | getantibody | 1673 |
-| 105 |  [coredns](https://github.com/coredns/coredns) | CoreDNS is a DNS server that chains plugins | coredns | 14542 |
+| 105 |  [coredns](https://github.com/coredns/coredns) | CoreDNS is a DNS server that chains plugins | coredns | 14543 |
 | 106 |  [AdGuardDNS](https://github.com/AdguardTeam/AdGuardDNS) | Public DNS resolver that protects you from ad trackers | AdguardTeam | 978 |
-| 107 |  [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | Network-wide ads &amp; trackers blocking DNS server | AdguardTeam | 39631 |
-| 108 |  [concourse](https://github.com/concourse/concourse) | Concourse is a container-based automation system written in Go. It&#39;s mostly used for CI/CD. | concourse | 7952 |
-| 109 |  [go-ethereum](https://github.com/ethereum/go-ethereum) | Go implementation of the Ethereum protocol | ethereum | 51525 |
-| 110 |  [mkcert](https://github.com/FiloSottile/mkcert) | A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like. | FiloSottile | 60088 |
-| 111 |  [lazydocker](https://github.com/jesseduffield/lazydocker) | The lazier way to manage everything docker | jesseduffield | 53680 |
-| 112 |  [TypeScript](https://github.com/microsoft/TypeScript) | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | microsoft | 112254 |
-| 113 |  [rclone](https://github.com/rclone/rclone) | &#34;rsync for cloud storage&#34; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | rclone | 62020 |
+| 107 |  [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | Network-wide ads &amp; trackers blocking DNS server | AdguardTeam | 39655 |
+| 108 |  [concourse](https://github.com/concourse/concourse) | Concourse is a container-based automation system written in Go. It&#39;s mostly used for CI/CD. | concourse | 7953 |
+| 109 |  [go-ethereum](https://github.com/ethereum/go-ethereum) | Go implementation of the Ethereum protocol | ethereum | 51530 |
+| 110 |  [mkcert](https://github.com/FiloSottile/mkcert) | A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like. | FiloSottile | 60095 |
+| 111 |  [lazydocker](https://github.com/jesseduffield/lazydocker) | The lazier way to manage everything docker | jesseduffield | 53684 |
+| 112 |  [TypeScript](https://github.com/microsoft/TypeScript) | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | microsoft | 112268 |
+| 113 |  [rclone](https://github.com/rclone/rclone) | &#34;rsync for cloud storage&#34; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | rclone | 62039 |
 | 114 |  [sshcode](https://github.com/coder/sshcode) | Run VS Code on any server over SSH. | coder | 5687 |
 | 115 |  [countdown](https://github.com/antonmedv/countdown) | Terminal countdown timer | antonmedv | 1315 |
 | 116 |  [client](https://github.com/keybase/client) | Keybase Go Library, Client, Service, OS X, iOS, Android, Electron | keybase | 9274 |
-| 117 |  [transfer.sh](https://github.com/dutchcoders/transfer.sh) | Easy and fast file sharing from the command-line. | dutchcoders | 15912 |
-| 118 |  [syncthing](https://github.com/syncthing/syncthing) | Open Source Continuous File Synchronization | syncthing | 92283 |
-| 119 |  [gogs](https://github.com/gogs/gogs) | The painless way to host your own Git service | gogs | 48079 |
+| 117 |  [transfer.sh](https://github.com/dutchcoders/transfer.sh) | Easy and fast file sharing from the command-line. | dutchcoders | 15915 |
+| 118 |  [syncthing](https://github.com/syncthing/syncthing) | Open Source Continuous File Synchronization | syncthing | 92305 |
+| 119 |  [gogs](https://github.com/gogs/gogs) | The painless way to host your own Git service | gogs | 48085 |
 | 120 |  [thyme](https://github.com/sourcegraph/thyme) | Automatically track which applications you use and for how long. | sourcegraph | 2235 |
 | 121 |  [hardentools](https://github.com/hardentools/hardentools) | Hardentools simply reduces the attack surface on Microsoft Windows computers by disabling low-hanging fruit risky features. | hardentools | 3106 |
 
@@ -557,53 +557,53 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [cleanyourtv-WebOS](https://github.com/lasharor/cleanyourtv-WebOS) | A clean home screen for rooted LG webOS TVs, with an optional debloat of LG&#39;s ads and telemetry. | lasharor | 690 |
 | 2 |  [Elegoo-centaury-carbon-Filament-Movement-Sensor](https://github.com/Sohcahtoaii/Elegoo-centaury-carbon-Filament-Movement-Sensor) | An upgrade for elegoo centaury carbon a Filament Movement Sensor  base on the idea  from  Jonathan Rowny this project is just a pcb custom for the projetct of  Jonathan Rowny | Sohcahtoaii | 8 |
-| 3 |  [twemoji](https://github.com/twitter/twemoji) | Emoji for everyone. https://twemoji.twitter.com/ | twitter | 17853 |
-| 4 |  [top-pypi-packages](https://github.com/hugovk/top-pypi-packages) | A regular dump of the most-downloaded packages from PyPI | hugovk | 262 |
+| 3 |  [twemoji](https://github.com/twitter/twemoji) | Emoji for everyone. https://twemoji.twitter.com/ | twitter | 17852 |
+| 4 |  [top-pypi-packages](https://github.com/hugovk/top-pypi-packages) | A regular dump of the most-downloaded packages from PyPI | hugovk | 263 |
 | 5 |  [proposal-temporal](https://github.com/tc39/proposal-temporal) | Provides standard objects and functions for working with dates and times. | tc39 | 3704 |
 | 6 |  [resumake.io](https://github.com/saadq/resumake.io) | 📝 A website for automatically generating elegant LaTeX resumes. | saadq | 3599 |
 | 7 |  [volt-bootstrap-5-dashboard](https://github.com/themesberg/volt-bootstrap-5-dashboard) | Free and open source Bootstrap 5 Admin Dashboard Template with vanilla Javascript | themesberg | 2675 |
 | 8 |  [keyv](https://github.com/jaredwray/keyv) | Simple key-value storage with support for multiple backends | jaredwray | 3221 |
-| 9 |  [fancy-border-radius](https://github.com/9elements/fancy-border-radius) | When you use eight values specifying border-radius in CSS, you can build organic looking shapes. Simply use our Generator at | 9elements | 1646 |
+| 9 |  [fancy-border-radius](https://github.com/9elements/fancy-border-radius) | When you use eight values specifying border-radius in CSS, you can build organic looking shapes. Simply use our Generator at | 9elements | 1647 |
 | 10 |  [mvp](https://github.com/andybrewer/mvp) | MVP.css — Minimalist classless CSS stylesheet for HTML elements | andybrewer | 5128 |
 | 11 |  [minimal](https://github.com/ivandavidov/minimal) | Minimal Linux Live (MLL) is a tiny educational Linux distribution, which is designed to be built from scratch by using a collection of automated shell scripts. Minimal Linux Live offers a core environment with just the Linux kernel, GNU C library, and Busybox userland utilities. | ivandavidov | 1683 |
 | 12 |  [victory](https://github.com/FormidableLabs/victory) | A collection of composable React components for building interactive data visualizations | FormidableLabs | 11286 |
-| 13 |  [WebGazer](https://github.com/brownhci/WebGazer) | WebGazer.js: Scalable Webcam EyeTracking Using User Interactions | brownhci | 3942 |
+| 13 |  [WebGazer](https://github.com/brownhci/WebGazer) | WebGazer.js: Scalable Webcam EyeTracking Using User Interactions | brownhci | 3943 |
 | 14 |  [ui_components](https://github.com/bradtraversy/ui_components) | Collection of HTML &amp; CSS UI components | bradtraversy | 492 |
 | 15 |  [flask-patterns](https://github.com/eriktaubeneck/flask-patterns) | Flask Hacks and Best Practices | eriktaubeneck | 4 |
 | 16 |  [pup](https://github.com/ericchiang/pup) | Parsing HTML at the command line | ericchiang | 8422 |
-| 17 |  [text-to-handwriting](https://github.com/saurabhdaware/text-to-handwriting) | So your teacher asked you to upload written assignments? Hate writing assigments? This tool will help you convert your text to handwriting xD | saurabhdaware | 5045 |
+| 17 |  [text-to-handwriting](https://github.com/saurabhdaware/text-to-handwriting) | So your teacher asked you to upload written assignments? Hate writing assigments? This tool will help you convert your text to handwriting xD | saurabhdaware | 5044 |
 | 18 |  [latex-css](https://github.com/vincentdoerig/latex-css) | LaTeX.css is a CSS library that makes your website look like a LaTeX document | vincentdoerig | 3482 |
 | 19 |  [scrape-linkedin-selenium](https://github.com/austinoboyle/scrape-linkedin-selenium) | `scrape_linkedin` is a python package that allows you to scrape personal LinkedIn profiles &amp; company pages - turning the data into structured json. | austinoboyle | 541 |
-| 20 |  [alpine](https://github.com/alpinejs/alpine) | A rugged, minimal framework for composing JavaScript behavior in your markup. | alpinejs | 32121 |
+| 20 |  [alpine](https://github.com/alpinejs/alpine) | A rugged, minimal framework for composing JavaScript behavior in your markup. | alpinejs | 32116 |
 | 21 |  [heroku-nextjs](https://github.com/mars/heroku-nextjs) | ⏩ Deploy Next.js universal web apps to Heroku | mars | 365 |
-| 22 |  [pattern.css](https://github.com/bansal/pattern.css) | CSS only library to fill empty background with beautiful patterns. | bansal | 3921 |
+| 22 |  [pattern.css](https://github.com/bansal/pattern.css) | CSS only library to fill empty background with beautiful patterns. | bansal | 3920 |
 | 23 |  [lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) | A faster youtube embed. | paulirish | 6359 |
-| 24 |  [beginner-javascript](https://github.com/wesbos/beginner-javascript) | Slam Dunk JavaScript | wesbos | 6759 |
-| 25 |  [free-for-dev](https://github.com/ripienaar/free-for-dev) | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | ripienaar | 146666 |
+| 24 |  [beginner-javascript](https://github.com/wesbos/beginner-javascript) | Slam Dunk JavaScript | wesbos | 6760 |
+| 25 |  [free-for-dev](https://github.com/ripienaar/free-for-dev) | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | ripienaar | 146701 |
 | 26 |  [python-vs-javascript](https://github.com/sayazamurai/python-vs-javascript) |  | sayazamurai | 355 |
 | 27 |  [subspace](https://github.com/subspacecloud/subspace) | A simple WireGuard VPN server GUI | subspacecloud | 2587 |
 | 28 |  [d3-book](https://github.com/scotthmurray/d3-book) | Code examples for “Interactive Data Visualization for the Web” | scotthmurray | 2429 |
 | 29 |  [go-for-javascript-developers](https://github.com/pazams/go-for-javascript-developers) | A comparison between Go and Javascript | pazams | 1231 |
 | 30 |  [parcel-sass-bootstrap-boilerplate](https://github.com/abhijithvijayan/parcel-sass-bootstrap-boilerplate) | ⏰📌 Boilerplate with Parcel.js, Sass, Babel &amp; Bootstrap | abhijithvijayan | 14 |
 | 31 |  [kinetic](https://github.com/ariya/kinetic) | Kinetic Scrolling with JavaScript | ariya | 808 |
-| 32 |  [axe-core](https://github.com/dequelabs/axe-core) | Accessibility engine for automated Web UI testing | dequelabs | 8094 |
-| 33 |  [Publii](https://github.com/GetPublii/Publii) | The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites. | GetPublii | 7454 |
+| 32 |  [axe-core](https://github.com/dequelabs/axe-core) | Accessibility engine for automated Web UI testing | dequelabs | 8099 |
+| 33 |  [Publii](https://github.com/GetPublii/Publii) | The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites. | GetPublii | 7455 |
 | 34 |  [react-charts](https://github.com/TanStack/react-charts) | ⚛️ Simple, immersive &amp; interactive charts for React | TanStack | 3132 |
 | 35 |  [geolocationapi](https://github.com/apilayer/geolocationapi) | IP Geolocation API is a free service for locating your visitors in real-time with detailed country information. | apilayer | 511 |
 | 36 |  [cea.ac.in](https://github.com/ceadoor/cea.ac.in) | 🚀⛏Website for College of Engineering Adoor | ceadoor | 24 |
-| 37 |  [github-cards](https://github.com/lepture/github-cards) | The unofficial GitHub Cards. Card for your GitHub profile, card for your GitHub repositories. | lepture | 2146 |
+| 37 |  [github-cards](https://github.com/lepture/github-cards) | The unofficial GitHub Cards. Card for your GitHub profile, card for your GitHub repositories. | lepture | 2145 |
 | 38 |  [multi-download](https://github.com/sindresorhus/multi-download) | Download multiple files at once in the browser | sindresorhus | 577 |
 | 39 |  [polymer](https://github.com/Polymer/polymer) | Our original Web Component library. | Polymer | 21994 |
-| 40 |  [hacker-laws](https://github.com/dwmkerr/hacker-laws) | 🧠 Laws, Theories, Principles and Patterns for developers and technologists. | dwmkerr | 28010 |
+| 40 |  [hacker-laws](https://github.com/dwmkerr/hacker-laws) | 🧠 Laws, Theories, Principles and Patterns for developers and technologists. | dwmkerr | 28012 |
 | 41 |  [frontend-webpack-boilerplate](https://github.com/WeAreAthlon/frontend-webpack-boilerplate) | Simple starter webpack 5 project template supporting SASS/PostCSS, Babel ES7, browser syncing, code linting. Easy project setup having multiple features and developer friendly tools. | WeAreAthlon | 729 |
 | 42 |  [personal-website](https://github.com/github/personal-website) | Code that&#39;ll help you kickstart a personal website that showcases your work as a software developer. | github | 7610 |
-| 43 |  [isotope](https://github.com/metafizzy/isotope) | :revolving_hearts: Filter &amp; sort magical layouts | metafizzy | 11062 |
+| 43 |  [isotope](https://github.com/metafizzy/isotope) | :revolving_hearts: Filter &amp; sort magical layouts | metafizzy | 11061 |
 | 44 |  [website-in-2018](https://github.com/Bloomca/website-in-2018) | Websites in 2018 | Bloomca | 94 |
 | 45 |  [suit](https://github.com/suitcss/suit) | Style tools for UI components | suitcss | 3774 |
-| 46 |  [awesome-piracy](https://github.com/Igglybuff/awesome-piracy) | A curated list of awesome warez and piracy links | Igglybuff | 26908 |
+| 46 |  [awesome-piracy](https://github.com/Igglybuff/awesome-piracy) | A curated list of awesome warez and piracy links | Igglybuff | 26910 |
 | 47 |  [infinite-scroll](https://github.com/metafizzy/infinite-scroll) | 📜 Automatically add next page | metafizzy | 7465 |
 | 48 |  [electron-instaPy-GUI](https://github.com/ahmadudin/electron-instaPy-GUI) | Graphic user interface for https://github.com/timgrossmann/InstaPy | ahmadudin | 262 |
-| 49 |  [computer-science](https://github.com/ossu/computer-science) | 🎓 Path to a free self-taught education in Computer Science! | ossu | 214099 |
+| 49 |  [computer-science](https://github.com/ossu/computer-science) | 🎓 Path to a free self-taught education in Computer Science! | ossu | 214113 |
 | 50 |  [github-corners](https://github.com/tholman/github-corners) | A fresher &#34;Fork me on GitHub&#34; callout. | tholman | 5005 |
 | 51 |  [jasper2](https://github.com/jekyllt/jasper2) | Full-featured Jekyll port of Ghost&#39;s default theme Casper v2 👻 | jekyllt | 771 |
 
@@ -613,89 +613,89 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [unison](https://github.com/unisonweb/unison) | A friendly programming language from the future | unisonweb | 6856 |
-| 2 |  [shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | koalaman | 40624 |
+| 2 |  [shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | koalaman | 40643 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Inno Setup
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [nvm](https://github.com/nvm-windows/nvm) | The Node.js version manager for Windows. | nvm-windows | 48381 |
+| 1 |  [nvm](https://github.com/nvm-windows/nvm) | The Node.js version manager for Windows. | nvm-windows | 48389 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Java
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) |  | woheller69 | 4016 |
-| 2 |  [AAAD](https://github.com/shmykelsa/AAAD) | The original application for downloading and installing apps made specifically for Android Auto outside of Google Play Store. Active since 2021. | shmykelsa | 3420 |
-| 3 |  [termux-app](https://github.com/termux/termux-app) | Termux - a terminal emulator application for Android OS extendible by variety of packages. | termux | 68131 |
+| 1 |  [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) |  | woheller69 | 4023 |
+| 2 |  [AAAD](https://github.com/shmykelsa/AAAD) | The original application for downloading and installing apps made specifically for Android Auto outside of Google Play Store. Active since 2021. | shmykelsa | 3421 |
+| 3 |  [termux-app](https://github.com/termux/termux-app) | Termux - a terminal emulator application for Android OS extendible by variety of packages. | termux | 68197 |
 | 4 |  [ola-s1-rea](https://github.com/Ola-Reverse-Engineering-Community/ola-s1-rea) | Ola S1 / S1 Pro head unit reverse engineering: root over IPv6, CAN map, HMI notes, and a five-screen Android app. | Ola-Reverse-Engineering-Community | 4 |
 | 5 |  [ola-dash-sdk](https://github.com/abhi245y/ola-dash-sdk) | Unofficial open dash platform for the Ola S1 Pro Gen 1: Slint host app, runtime themes, plugins. Not affiliated with Ola Electric. | abhi245y | 18 |
-| 6 |  [QR-Code-generator](https://github.com/nayuki/QR-Code-generator) | High-quality QR Code generator library in Java, TypeScript/JavaScript, Python, Rust, C++, C. | nayuki | 6880 |
+| 6 |  [QR-Code-generator](https://github.com/nayuki/QR-Code-generator) | High-quality QR Code generator library in Java, TypeScript/JavaScript, Python, Rust, C++, C. | nayuki | 6882 |
 | 7 |  [OpenPods](https://github.com/adolfintel/OpenPods) | The Free and Open Source app for monitoring your AirPods on Android | adolfintel | 1274 |
 | 8 |  [arduino-esp8266fs-plugin](https://github.com/esp8266/arduino-esp8266fs-plugin) | Arduino plugin for uploading files to ESP8266 file system | esp8266 | 734 |
 | 9 |  [JetBrainsRuntime](https://github.com/JetBrains/JetBrainsRuntime) | Runtime environment based on OpenJDK for running IntelliJ Platform-based products on Windows, macOS, and Linux | JetBrains | 2031 |
 | 10 |  [react-native-default-preference](https://github.com/kevinresol/react-native-default-preference) | Use SharedPreference (Android) and UserDefaults (iOS) with React Native over a unified interface | kevinresol | 276 |
 | 11 |  [FakeImageDetection](https://github.com/afsalashyana/FakeImageDetection) | Fake Image Detection Using Machine Learning | afsalashyana | 232 |
-| 12 |  [retrofit](https://github.com/lysine-dev/retrofit) | A type-safe HTTP client for Android and the JVM | lysine-dev | 43934 |
+| 12 |  [retrofit](https://github.com/lysine-dev/retrofit) | A type-safe HTTP client for Android and the JVM | lysine-dev | 43935 |
 | 13 |  [react-native-android-activity](https://github.com/petterh/react-native-android-activity) | Sample: Start an Android activity or an iOS view controller from React Native JavaScript. | petterh | 277 |
 | 14 |  [react-native-notifications](https://github.com/wix/react-native-notifications) | React Native Notifications | wix | 3330 |
 | 15 |  [react-native-push-notification](https://github.com/zo0r/react-native-push-notification) | React Native Local and Remote Notifications | zo0r | 6783 |
 | 16 |  [rstudio](https://github.com/rstudio/rstudio) | RStudio is an integrated development environment (IDE) for R | rstudio | 5115 |
-| 17 |  [react-native-custom-tabs](https://github.com/droibit/react-native-custom-tabs) | Chrome Custom Tabs for React Native. | droibit | 190 |
+| 17 |  [react-native-custom-tabs](https://github.com/droibit/react-native-custom-tabs) | Chrome Custom Tabs for React Native. | droibit | 189 |
 | 18 |  [react-native-inappbrowser](https://github.com/proyecto26/react-native-inappbrowser) | 📱InAppBrowser for React Native (Android &amp; iOS) 🤘 | proyecto26 | 1414 |
-| 19 |  [Shelter](https://github.com/PeterCxy/Shelter) | This repository is a mirror of https://gitea.angry.im/PeterCxy/Shelter. For bug reports, use https://lists.sr.ht/~petercxy/shelter | PeterCxy | 3780 |
+| 19 |  [Shelter](https://github.com/PeterCxy/Shelter) | This repository is a mirror of https://gitea.angry.im/PeterCxy/Shelter. For bug reports, use https://lists.sr.ht/~petercxy/shelter | PeterCxy | 3782 |
 | 20 |  [jetbrains-wakatime](https://github.com/wakatime/jetbrains-wakatime) | IntelliJ IDEA, PyCharm, RubyMine, PhpStorm, AppCode, AndroidStudio, Goland, Rider, &amp; WebStorm plugin for quantifying your coding. | wakatime | 1235 |
 | 21 |  [AarogyaSetu_Android](https://github.com/nic-delhi/AarogyaSetu_Android) | Aarogya Setu Android app native code | nic-delhi | 2908 |
-| 22 |  [tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer) | 👶🏻 신입 개발자 전공 지식 &amp; 기술 면접 백과사전 📖 | gyoogle | 17729 |
+| 22 |  [tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer) | 👶🏻 신입 개발자 전공 지식 &amp; 기술 면접 백과사전 📖 | gyoogle | 17732 |
 | 23 |  [driver_assist](https://github.com/itzmeabrew/driver_assist) | Android app for Drive Assist project | itzmeabrew | 2 |
-| 24 |  [Signal-Server](https://github.com/signalapp/Signal-Server) | Server supporting the Signal Private Messenger applications on Android, Desktop, and iOS | signalapp | 10840 |
+| 24 |  [Signal-Server](https://github.com/signalapp/Signal-Server) | Server supporting the Signal Private Messenger applications on Android, Desktop, and iOS | signalapp | 10841 |
 | 25 |  [riot-android](https://github.com/element-hq/riot-android) | A glossy Matrix collaboration client for Android | element-hq | 1390 |
 | 26 |  [bitcoin-wallet](https://github.com/bitcoin-wallet/bitcoin-wallet) | Bitcoin Wallet app for your Android device. Standalone Bitcoin node, no centralized backend required. | bitcoin-wallet | 4184 |
-| 27 |  [KISS](https://github.com/Neamar/KISS) | Lightning fast, open-source, &amp;lt; 1Mb Android launcher | Neamar | 3611 |
-| 28 |  [shimmer-android](https://github.com/facebookarchive/shimmer-android) | An easy, flexible way to add a shimmering effect to any view in an Android app. | facebookarchive | 5332 |
-| 29 |  [graphhopper](https://github.com/graphhopper/graphhopper) | Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server. | graphhopper | 6872 |
+| 27 |  [KISS](https://github.com/Neamar/KISS) | Lightning fast, open-source, &amp;lt; 1Mb Android launcher | Neamar | 3613 |
+| 28 |  [shimmer-android](https://github.com/facebookarchive/shimmer-android) | An easy, flexible way to add a shimmering effect to any view in an Android app. | facebookarchive | 5333 |
+| 29 |  [graphhopper](https://github.com/graphhopper/graphhopper) | Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server. | graphhopper | 6874 |
 | 30 |  [algorithms](https://github.com/williamfiset/algorithms) | A collection of algorithms and data structures | williamfiset | 18924 |
 | 31 |  [kutt-desktop](https://github.com/itzmeabrew/kutt-desktop) | A desktop app for the Free Modern URL Shortener. https://kutt.it | itzmeabrew | 10 |
-| 32 |  [Arduino](https://github.com/arduino/Arduino) | Arduino IDE 1.x | arduino | 14733 |
+| 32 |  [Arduino](https://github.com/arduino/Arduino) | Arduino IDE 1.x | arduino | 14734 |
 | 33 |  [npm-stat.com](https://github.com/pvorb/npm-stat.com) | download statistics for npm packages | pvorb | 1338 |
 | 34 |  [chuck-api](https://github.com/chucknorris-io/chuck-api) | 👊 chucknorris.io is a free resource for hand curated Chuck Norris facts. | chucknorris-io | 268 |
-| 35 |  [interviews](https://github.com/kdn251/interviews) | Everything you need to know to get the job. | kdn251 | 65550 |
-| 36 |  [Infinity-For-Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) | A Reddit client for Android | Docile-Alligator | 5555 |
+| 35 |  [interviews](https://github.com/kdn251/interviews) | Everything you need to know to get the job. | kdn251 | 65548 |
+| 36 |  [Infinity-For-Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) | A Reddit client for Android | Docile-Alligator | 5556 |
 | 37 |  [Android-Terminal-Emulator](https://github.com/jackpal/Android-Terminal-Emulator) | A VT-100 terminal emulator for the Android OS | jackpal | 3192 |
 | 38 |  [Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture) | This is a sample app that is part of a series of blog posts I have written about how to architect an android application using Uncle Bob&#39;s clean architecture approach. | android10 | 15523 |
-| 39 |  [2048-android](https://github.com/uberspot/2048-android) | The android port of the 2048 game (for offline playing) | uberspot | 1091 |
-| 40 |  [selenium](https://github.com/SeleniumHQ/selenium) | A browser automation framework and ecosystem. | SeleniumHQ | 34686 |
-| 41 |  [OsmAnd](https://github.com/osmandapp/OsmAnd) | OsmAnd | osmandapp | 6216 |
+| 39 |  [2048-android](https://github.com/uberspot/2048-android) | The android port of the 2048 game (for offline playing) | uberspot | 1092 |
+| 40 |  [selenium](https://github.com/SeleniumHQ/selenium) | A browser automation framework and ecosystem. | SeleniumHQ | 34688 |
+| 41 |  [OsmAnd](https://github.com/osmandapp/OsmAnd) | OsmAnd | osmandapp | 6218 |
 | 42 |  [swiftp](https://github.com/ppareit/swiftp) | FTP server for your android device. | ppareit | 801 |
-| 43 |  [island](https://github.com/oasisfeng/island) | Island for Android | oasisfeng | 4065 |
+| 43 |  [island](https://github.com/oasisfeng/island) | Island for Android | oasisfeng | 4067 |
 | 44 |  [privacy-friendly-qr-scanner](https://github.com/SecUSo/privacy-friendly-qr-scanner) | Privacy Friendly QR Code Scanner for Android | SecUSo | 535 |
 | 45 |  [MaxLock](https://github.com/Maxr1998/MaxLock) | Powerful app locker for Android, with a root and no-root implementation | Maxr1998 | 233 |
 | 46 |  [neo4j-uuid](https://github.com/graphaware/neo4j-uuid) | GraphAware Runtime Module that assigns a UUID to all nodes (and relationships) in the graph transparently | graphaware | 106 |
 | 47 |  [react-native-dynamic-search-bar](https://github.com/kuraydev/react-native-dynamic-search-bar) | Medium Article: https://freakycoder.com/react-native-library-dynamic-search-bar-c03fea9fae36 | kuraydev | 479 |
 | 48 |  [manglish](https://github.com/subins2000/manglish) | A malayalam to manglish converter Android app | subins2000 | 35 |
-| 49 |  [AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) | Android on screen keyboard for multiple languages and NO internet access | AnySoftKeyboard | 3412 |
+| 49 |  [AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) | Android on screen keyboard for multiple languages and NO internet access | AnySoftKeyboard | 3413 |
 | 50 |  [Android](https://github.com/hmkcode/Android) | Android related examples | hmkcode | 3622 |
 | 51 |  [processing](https://github.com/processing/processing) | ⚠️ Processing moved to processing/processing4 ⚠️ | processing | 6465 |
 | 52 |  [MagiskManager](https://github.com/topjohnwu/MagiskManager) | Companion Android application for Magisk | topjohnwu | 1610 |
-| 53 |  [AndroidPdfViewer](https://github.com/DImuthuUpe/AndroidPdfViewer) | Android view for displaying PDFs rendered with PdfiumAndroid | DImuthuUpe | 8470 |
-| 54 |  [JCSprout](https://github.com/crossoverJie/JCSprout) | 👨‍🎓 Java Core Sprout : basic, concurrent, algorithm | crossoverJie | 26752 |
+| 53 |  [AndroidPdfViewer](https://github.com/DImuthuUpe/AndroidPdfViewer) | Android view for displaying PDFs rendered with PdfiumAndroid | DImuthuUpe | 8469 |
+| 54 |  [JCSprout](https://github.com/crossoverJie/JCSprout) | 👨‍🎓 Java Core Sprout : basic, concurrent, algorithm | crossoverJie | 26750 |
 | 55 |  [talon-for-twitter-android](https://github.com/klinker24/talon-for-twitter-android) | The most powerful and beautiful Twitter client available. | klinker24 | 1177 |
 | 56 |  [KTU-Java](https://github.com/yedhink/KTU-Java) | Learn Java easily. A collection of simple programs primarily focusing on the KTU syllabus for Java | yedhink | 14 |
-| 57 |  [ExoPlayer](https://github.com/google/ExoPlayer) | This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media | google | 21929 |
-| 58 |  [Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | Telegram for Android source | TelegramMessenger | 30837 |
+| 57 |  [ExoPlayer](https://github.com/google/ExoPlayer) | This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media | google | 21928 |
+| 58 |  [Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | Telegram for Android source | TelegramMessenger | 30856 |
 | 59 |  [Phonograph](https://github.com/karimknaebel/Phonograph) | A material designed music player for Android | karimknaebel | 2735 |
 | 60 |  [Omni-Notes](https://github.com/federicoiosue/Omni-Notes) | Open source note-taking application for Android | federicoiosue | 2816 |
 | 61 |  [Telecine](https://github.com/JakeWharton/Telecine) | Record full-resolution video on your Android devices. | JakeWharton | 2440 |
 | 62 |  [materialistic](https://github.com/hidroh/materialistic) | A material-design Hacker News Android reader | hidroh | 2327 |
-| 63 |  [NewPipe](https://github.com/TeamNewPipe/NewPipe) | A libre lightweight streaming front-end for Android. | TeamNewPipe | 41691 |
+| 63 |  [NewPipe](https://github.com/TeamNewPipe/NewPipe) | A libre lightweight streaming front-end for Android. | TeamNewPipe | 41705 |
 | 64 |  [simplenote-android](https://github.com/Automattic/simplenote-android) | Simplenote for Android | Automattic | 1922 |
 | 65 |  [chromiumUpdater](https://github.com/adolfintel/chromiumUpdater) | Downloads Chromium for Android and keeps it updated | adolfintel | 80 |
 | 66 |  [NoteBot](https://github.com/adolfintel/NoteBot) | A ripoff of Microsoft Sticky Notes | adolfintel | 109 |
-| 67 |  [FastHub](https://github.com/k0shk0sh/FastHub) | FastHub the ultimate GitHub client for Android. | k0shk0sh | 5746 |
+| 67 |  [FastHub](https://github.com/k0shk0sh/FastHub) | FastHub the ultimate GitHub client for Android. | k0shk0sh | 5745 |
 | 68 |  [prim-ftpd](https://github.com/wolpi/prim-ftpd) | FTP server app for android | wolpi | 931 |
-| 69 |  [libretorrent](https://github.com/proninyaroslav/libretorrent) | Free and Open Source, full-featured torrent client for Android. Mirrored from https://gitlab.com/proninyaroslav/libretorrent | proninyaroslav | 4253 |
+| 69 |  [libretorrent](https://github.com/proninyaroslav/libretorrent) | Free and Open Source, full-featured torrent client for Android. Mirrored from https://gitlab.com/proninyaroslav/libretorrent | proninyaroslav | 4259 |
 | 70 |  [GoogleTango_AR_VideoCapture](https://github.com/stevehenderson/GoogleTango_AR_VideoCapture) | An example of how to capture the backbuffer of a video see-through AR application running on Google Tango | stevehenderson | 9 |
 | 71 |  [arcore-for-all](https://github.com/tomthecarrot/arcore-for-all) | Google ARCore (dev preview 1) for &#34;unsupported&#34; Android devices | tomthecarrot | 1054 |
 | 72 |  [A_Guide_to_Running_Tensorflow_Models_on_Android](https://github.com/llSourcell/A_Guide_to_Running_Tensorflow_Models_on_Android) | This is the code for&#34;A Guide to Running Tensorflow Models on Android&#34; By SIraj Raval on Youtube | llSourcell | 346 |
@@ -705,37 +705,37 @@
 ## JavaScript
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | A self-hosted UPI &amp; COD payment gateway with zero per-transaction platform fees, universal JavaScript checkout integration, dynamic QR payments, WhatsApp OTP authentication, and automated payment verification. | youpi-pg | 3392 |
-| 2 |  [bentopdf](https://github.com/alam00000/bentopdf) | The Privacy First PDF Toolkit | alam00000 | 16880 |
-| 3 |  [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | God&#39;s Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai | bilawalsidhu | 70413 |
-| 4 |  [chrome-extensions-samples](https://github.com/GoogleChrome/chrome-extensions-samples) | Chrome Extensions Samples | GoogleChrome | 17945 |
-| 5 |  [daedalOS](https://github.com/DustinBrett/daedalOS) | Desktop environment in the browser | DustinBrett | 13141 |
+| 1 |  [YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | A self-hosted UPI &amp; COD payment gateway with zero per-transaction platform fees, universal JavaScript checkout integration, dynamic QR payments, WhatsApp OTP authentication, and automated payment verification. | youpi-pg | 3396 |
+| 2 |  [bentopdf](https://github.com/alam00000/bentopdf) | The Privacy First PDF Toolkit | alam00000 | 16911 |
+| 3 |  [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | God&#39;s Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai | bilawalsidhu | 70521 |
+| 4 |  [chrome-extensions-samples](https://github.com/GoogleChrome/chrome-extensions-samples) | Chrome Extensions Samples | GoogleChrome | 17948 |
+| 5 |  [daedalOS](https://github.com/DustinBrett/daedalOS) | Desktop environment in the browser | DustinBrett | 13140 |
 | 6 |  [kafkajs](https://github.com/tulios/kafkajs) | A modern Apache Kafka client for node.js | tulios | 3996 |
-| 7 |  [uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | louislam | 96025 |
+| 7 |  [uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | louislam | 96068 |
 | 8 |  [github-action-ssh](https://github.com/garygrossgarten/github-action-ssh) | 🔐 Simple GitHub Action to run commands on a remote server using SSH. | garygrossgarten | 244 |
 | 9 |  [js-polyfills](https://github.com/siddhigate/js-polyfills) | Polyfills for JS methods | siddhigate | 113 |
-| 10 |  [DOMPurify](https://github.com/cure53/DOMPurify) | DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configurability and hooks. Demo: | cure53 | 17617 |
+| 10 |  [DOMPurify](https://github.com/cure53/DOMPurify) | DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configurability and hooks. Demo: | cure53 | 17618 |
 | 11 |  [just](https://github.com/angus-c/just) | A library of dependency-free JavaScript utilities that do just one thing. | angus-c | 6182 |
 | 12 |  [javascript-interview-questions](https://github.com/sudheerj/javascript-interview-questions) | List of 1000 JavaScript Interview Questions | sudheerj | 27677 |
-| 13 |  [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | ⭐️  Companies that don&#39;t have a broken hiring process | poteto | 54705 |
-| 14 |  [tidi](https://github.com/Sanix-Darker/tidi) | The 2Kb smallest Chat component. | Sanix-Darker | 71 |
+| 13 |  [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | ⭐️  Companies that don&#39;t have a broken hiring process | poteto | 54812 |
+| 14 |  [tidi](https://github.com/Sanix-Darker/tidi) | The 2Kb smallest Chat component. | Sanix-Darker | 70 |
 | 15 |  [webpack-dev-server](https://github.com/webpack/webpack-dev-server) | Serves a webpack app. Updates the browser on changes. Documentation https://webpack.js.org/configuration/dev-server/. | webpack | 7850 |
-| 16 |  [peaks.js](https://github.com/bbc/peaks.js) | JavaScript UI component for interacting with audio waveforms | bbc | 3413 |
-| 17 |  [flowy](https://github.com/alyssaxuu/flowy) | The minimal javascript library to create flowcharts ✨ | alyssaxuu | 12161 |
-| 18 |  [screenity](https://github.com/alyssaxuu/screenity) | The free and privacy-friendly screen recorder with no limits 🎥 | alyssaxuu | 19128 |
+| 16 |  [peaks.js](https://github.com/bbc/peaks.js) | JavaScript UI component for interacting with audio waveforms | bbc | 3414 |
+| 17 |  [flowy](https://github.com/alyssaxuu/flowy) | The minimal javascript library to create flowcharts ✨ | alyssaxuu | 12160 |
+| 18 |  [screenity](https://github.com/alyssaxuu/screenity) | The free and privacy-friendly screen recorder with no limits 🎥 | alyssaxuu | 19130 |
 | 19 |  [jumpskip](https://github.com/alyssaxuu/jumpskip) | Skip jumpscares on Netflix 👻 | alyssaxuu | 229 |
 | 20 |  [dequal](https://github.com/lukeed/dequal) | A tiny (304B to 489B) utility to check for deep equality | lukeed | 1469 |
 | 21 |  [GhostText](https://github.com/fregante/GhostText) | 👻 Use your text editor to write in your browser. Everything you type in the editor will be instantly updated in the browser (and vice versa). | fregante | 3658 |
-| 22 |  [pdf.js](https://github.com/mozilla/pdf.js) | PDF Reader in JavaScript | mozilla | 54329 |
+| 22 |  [pdf.js](https://github.com/mozilla/pdf.js) | PDF Reader in JavaScript | mozilla | 54332 |
 | 23 |  [rmodal.js](https://github.com/zewish/rmodal.js) | A simple 1.2 KB modal dialog with no dependencies | zewish | 664 |
 | 24 |  [vaccine-notifier](https://github.com/abhijithvijayan/vaccine-notifier) | Vaccine Notifier | abhijithvijayan | 2 |
 | 25 |  [react-spotify](https://github.com/Pau1fitz/react-spotify) | Spotify React / Redux   🎤🎺🎸🎷 | Pau1fitz | 1290 |
 | 26 |  [ping.js](https://github.com/alfg/ping.js) | :bell: Ping the web with Javascript. | alfg | 415 |
-| 27 |  [nprogress](https://github.com/rstacruz/nprogress) | For slim progress bars like on YouTube, Medium, etc | rstacruz | 26292 |
+| 27 |  [nprogress](https://github.com/rstacruz/nprogress) | For slim progress bars like on YouTube, Medium, etc | rstacruz | 26291 |
 | 28 |  [react-loadable](https://github.com/jamiebuilds/react-loadable) | :hourglass_flowing_sand: A higher order component for loading components with promises. | jamiebuilds | 16485 |
 | 29 |  [react-google-recaptcha](https://github.com/dozoisch/react-google-recaptcha) | Component wrapper for Google reCAPTCHA | dozoisch | 1079 |
 | 30 |  [react-recaptcha](https://github.com/appleboy/react-recaptcha) | A react.js reCAPTCHA for Google | appleboy | 642 |
-| 31 |  [zx](https://github.com/google/zx) | A tool for writing better scripts | google | 45896 |
+| 31 |  [zx](https://github.com/google/zx) | A tool for writing better scripts | google | 45898 |
 | 32 |  [underscore](https://github.com/jashkenas/underscore) | JavaScript&#39;s utility _ belt | jashkenas | 27265 |
 | 33 |  [cowin-pinger](https://github.com/abhinavdc/cowin-pinger) | Get notified on your phone when there is a vaccine slot available at your location, by running a script on your computer. Uses Cowin portal&#39;s public API. | abhinavdc | 104 |
 | 34 |  [superagent](https://github.com/forwardemail/superagent) | Ajax for Node.js and browsers (JS HTTP client). Maintained for @forwardemail, @ladjs, @spamscanner, @breejs, @cabinjs, and @lassjs. | forwardemail | 16639 |
@@ -744,13 +744,13 @@
 | 37 |  [nextjs-multi-domain-locale](https://github.com/tomsoderlund/nextjs-multi-domain-locale) | Hosting multiple domains on the same Next.js site (while maintaining multiple languages and SSG) | tomsoderlund | 230 |
 | 38 |  [dirname-filename-esm](https://github.com/rhysd/dirname-filename-esm) | __dirname and __filename for ES Modules environment | rhysd | 68 |
 | 39 |  [use-item-list](https://github.com/souporserious/use-item-list) | A primitive React hook used to coordinate indexed collections effortlessly. | souporserious | 73 |
-| 40 |  [trix](https://github.com/basecamp/trix) | A rich text editor for everyday writing | basecamp | 20026 |
+| 40 |  [trix](https://github.com/basecamp/trix) | A rich text editor for everyday writing | basecamp | 20029 |
 | 41 |  [cross-platform-terminal-characters](https://github.com/ehmicky/cross-platform-terminal-characters) | All the characters that work on most terminals | ehmicky | 252 |
 | 42 |  [self-hosted-studio-example](https://github.com/sanity-io/self-hosted-studio-example) | Example of how to serve a built Sanity Studio using node.js | sanity-io | 15 |
 | 43 |  [twind](https://github.com/tw-in-js/twind) | The smallest, fastest, most feature complete Tailwind-in-JS solution in existence. | tw-in-js | 3942 |
 | 44 |  [tailwindcss-jit](https://github.com/tailwindlabs/tailwindcss-jit) |  | tailwindlabs | 2163 |
 | 45 |  [nodemailer-mailgun-transport](https://github.com/orliesaurus/nodemailer-mailgun-transport) | nodemailer is an amazing node module to send emails within any of your nodejs apps. This is the transport plugin that goes with nodemailer to send email using Mailgun 🔫 | orliesaurus | 881 |
-| 46 |  [rainbow](https://github.com/ccampbell/rainbow) | Simple syntax highlighting library written in javascript | ccampbell | 3290 |
+| 46 |  [rainbow](https://github.com/ccampbell/rainbow) | Simple syntax highlighting library written in javascript | ccampbell | 3289 |
 | 47 |  [esbuild-node-tsc](https://github.com/a7ul/esbuild-node-tsc) | Build your Typescript Node.js projects using blazing fast esbuild | a7ul | 696 |
 | 48 |  [create-react-app-esbuild](https://github.com/pradel/create-react-app-esbuild) | Use esbuild in your create-react-app for faster compilation, development and tests | pradel | 559 |
 | 49 |  [gscan](https://github.com/TryGhost/gscan) | Ghost theme scanner - checks for errors and feature support | TryGhost | 84 |
@@ -765,17 +765,17 @@
 | 58 |  [QB](https://github.com/QuickBox/QB) | QuickBox is much more than a ‘seedbox installer script’, it is a simplistic approach to achieving easy seedbox and services management from a beautifully designed dashboard. Allowing users the ability to interact with their seedbox and server on a professional grade level. | QuickBox | 733 |
 | 59 |  [react-native-storage](https://github.com/sunnylqm/react-native-storage) | local storage wrapper for both react-native and browser. Support size controlling, auto expiring, remote data auto syncing and getting batch data in one query. | sunnylqm | 3030 |
 | 60 |  [meow](https://github.com/sindresorhus/meow) | 🐈 CLI app helper | sindresorhus | 3722 |
-| 61 |  [joint](https://github.com/clientIO/joint) | A proven SVG-based JavaScript diagramming library powering exceptional UIs | clientIO | 5410 |
+| 61 |  [joint](https://github.com/clientIO/joint) | A proven SVG-based JavaScript diagramming library powering exceptional UIs | clientIO | 5411 |
 | 62 |  [lazysizes](https://github.com/aFarkas/lazysizes) | High performance and SEO friendly lazy loader for images (responsive and normal), iframes and more, that detects any visibility changes triggered through user interaction, CSS or JavaScript without configuration. | aFarkas | 17709 |
-| 63 |  [social-analyzer](https://github.com/qeeqbox/social-analyzer) | API, CLI, and Web App for analyzing and finding a person&#39;s profile in 1000 social media \ websites | qeeqbox | 24781 |
+| 63 |  [social-analyzer](https://github.com/qeeqbox/social-analyzer) | API, CLI, and Web App for analyzing and finding a person&#39;s profile in 1000 social media \ websites | qeeqbox | 24786 |
 | 64 |  [github-wrapped](https://github.com/ishandeveloper/github-wrapped) | Take a look back at all the contributions you as an individual made to the open-source community | ishandeveloper | 412 |
 | 65 |  [clsx](https://github.com/lukeed/clsx) | A tiny (239B) utility for constructing `className` strings conditionally. | lukeed | 9857 |
-| 66 |  [razzle](https://github.com/jaredpalmer/razzle) | ✨ Create server-rendered universal JavaScript applications with no configuration | jaredpalmer | 11017 |
+| 66 |  [razzle](https://github.com/jaredpalmer/razzle) | ✨ Create server-rendered universal JavaScript applications with no configuration | jaredpalmer | 11018 |
 | 67 |  [frontend-interviewing](https://github.com/young/frontend-interviewing) | Questions/Answers for the Frontend Masters course &#34;Interviewing for Frontend&#34; | young | 445 |
-| 68 |  [buildawesome](https://github.com/11ty/buildawesome) | A simpler site generator. Transforms a directory of templates (of varying types) into HTML. | 11ty | 20109 |
+| 68 |  [buildawesome](https://github.com/11ty/buildawesome) | A simpler site generator. Transforms a directory of templates (of varying types) into HTML. | 11ty | 20110 |
 | 69 |  [detect-es-version](https://github.com/GoogleChromeLabs/detect-es-version) |  | GoogleChromeLabs | 76 |
-| 70 |  [list.js](https://github.com/javve/list.js) | The perfect library for adding search, sort, filters and flexibility to tables, lists and various HTML elements. Built to be invisible and work on existing HTML. | javve | 11186 |
-| 71 |  [simple-peer](https://github.com/feross/simple-peer) | 📡 Simple WebRTC video, voice, and data channels | feross | 7790 |
+| 70 |  [list.js](https://github.com/javve/list.js) | The perfect library for adding search, sort, filters and flexibility to tables, lists and various HTML elements. Built to be invisible and work on existing HTML. | javve | 11185 |
+| 71 |  [simple-peer](https://github.com/feross/simple-peer) | 📡 Simple WebRTC video, voice, and data channels | feross | 7785 |
 | 72 |  [github-stories](https://github.com/chidiwilliams/github-stories) | View stories on your GitHub dashboard | chidiwilliams | 252 |
 | 73 |  [node-dev](https://github.com/fgnass/node-dev) | Zero-conf Node.js reloading | fgnass | 2230 |
 | 74 |  [stargazed](https://github.com/abhijithvijayan/stargazed) | 📋 Creating your own Awesome List of GitHub stars! | abhijithvijayan | 504 |
@@ -784,24 +784,24 @@
 | 77 |  [react-initials-avatar](https://github.com/abhijithvijayan/react-initials-avatar) | Minimal initials avatar component for React | abhijithvijayan | 9 |
 | 78 |  [ghost-on-heroku](https://github.com/SNathJr/ghost-on-heroku) | One-button Heroku deploy for the Ghost 3.2.0 blogging platform. | SNathJr | 229 |
 | 79 |  [react-native-scrollable-tab-view](https://github.com/ptomasroos/react-native-scrollable-tab-view) | Tabbed navigation that you can swipe between, each tab can have  its own ScrollView and maintain its own scroll position between swipes. Pleasantly animated. Customizable tab bar | ptomasroos | 6938 |
-| 80 |  [whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) | A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app | wwebjs | 23109 |
+| 80 |  [whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) | A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app | wwebjs | 23112 |
 | 81 |  [ep](https://github.com/jh3y/ep) | enhance your HTML5 progress bars with minimal effort! | jh3y | 642 |
 | 82 |  [vanilla-node-rest-api](https://github.com/bradtraversy/vanilla-node-rest-api) | REST API using Node.js without a framework | bradtraversy | 376 |
 | 83 |  [node-wkhtmltopdf](https://github.com/devongovett/node-wkhtmltopdf) | A wrapper for the wkhtmltopdf HTML to PDF converter using WebKit | devongovett | 612 |
 | 84 |  [Edit-This-Cookie](https://github.com/ETCExtensions/Edit-This-Cookie) | EditThisCookie is the famous Google Chrome/Chromium extension for editing cookies | ETCExtensions | 1998 |
-| 85 |  [passport](https://github.com/jaredhanson/passport) | Simple, unobtrusive authentication for Node.js. | jaredhanson | 23507 |
-| 86 |  [edex-ui](https://github.com/GitSquared/edex-ui) | A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support. | GitSquared | 45013 |
+| 85 |  [passport](https://github.com/jaredhanson/passport) | Simple, unobtrusive authentication for Node.js. | jaredhanson | 23506 |
+| 86 |  [edex-ui](https://github.com/GitSquared/edex-ui) | A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support. | GitSquared | 45012 |
 | 87 |  [minecraft-react](https://github.com/satansdeer/minecraft-react) | A simple blocky game implementation using React and ThreeJS | satansdeer | 499 |
 | 88 |  [react-scanner](https://github.com/moroshko/react-scanner) | Extract React components and props usage from code. | moroshko | 665 |
 | 89 |  [react-social-login](https://github.com/deepakaggarwal7/react-social-login) |  | deepakaggarwal7 | 368 |
 | 90 |  [node-dns](https://github.com/lsongdev/node-dns) | :globe_with_meridians:  DNS Server and Client Implementation in Pure JavaScript with no dependencies. | lsongdev | 589 |
-| 91 |  [eslint-plugin-security](https://github.com/eslint-community/eslint-plugin-security) | ESLint rules for Node Security | eslint-community | 2382 |
+| 91 |  [eslint-plugin-security](https://github.com/eslint-community/eslint-plugin-security) | ESLint rules for Node Security | eslint-community | 2383 |
 | 92 |  [log4js-node](https://github.com/log4js-node/log4js-node) | A port of log4js to node.js | log4js-node | 5819 |
 | 93 |  [node-config](https://github.com/node-config/node-config) | Node.js Application Configuration | node-config | 6435 |
 | 94 |  [rc](https://github.com/dominictarr/rc) | The non-configurable configuration loader for lazy people. | dominictarr | 1022 |
-| 95 |  [react-colorful](https://github.com/omgovich/react-colorful) | 🎨 A tiny (3,1 KB) color picker component for React and Preact apps | omgovich | 3577 |
+| 95 |  [react-colorful](https://github.com/omgovich/react-colorful) | 🎨 A tiny (3,1 KB) color picker component for React and Preact apps | omgovich | 3578 |
 | 96 |  [eslint-plugin-flowtype](https://github.com/gajus/eslint-plugin-flowtype) | Flow type linting rules for ESLint. | gajus | 1063 |
-| 97 |  [project-guidelines](https://github.com/elsewhencode/project-guidelines) | A set of best practices for JavaScript projects | elsewhencode | 29383 |
+| 97 |  [project-guidelines](https://github.com/elsewhencode/project-guidelines) | A set of best practices for JavaScript projects | elsewhencode | 29384 |
 | 98 |  [learningHub](https://github.com/neoito-hub/learningHub) | Style guides and learning materials for devs, to build lightning-fast web apps 🚀 \| HTML \| CSS \| JS \| REACT | neoito-hub | 21 |
 | 99 |  [facebook-nodejs-business-sdk](https://github.com/meta/facebook-nodejs-business-sdk) | Node.js SDK for Meta Marketing APIs | meta | 630 |
 | 100 |  [react-datasheet](https://github.com/nadbm/react-datasheet) | Excel-like data grid (table) component for React | nadbm | 5434 |
@@ -813,46 +813,46 @@
 | 106 |  [micromark](https://github.com/micromark/micromark) | small, safe, and great commonmark (optionally gfm, mdx) compliant markdown parser | micromark | 2252 |
 | 107 |  [macintosh.js](https://github.com/felixrieseberg/macintosh.js) | 🖥 A virtual Apple Macintosh with System 8, running in Electron. I&#39;m sorry. | felixrieseberg | 8533 |
 | 108 |  [bolt](https://github.com/boltpkg/bolt) | ⚡️ Super-powered JavaScript project management | boltpkg | 2429 |
-| 109 |  [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics. | OWASP | 34683 |
+| 109 |  [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics. | OWASP | 34701 |
 | 110 |  [fuzzyset.js](https://github.com/Glench/fuzzyset.js) | fuzzyset.js - A fuzzy string set for javascript | Glench | 1380 |
 | 111 |  [safe-space](https://github.com/charliegerard/safe-space) | Github action that checks the toxicity level of comments and PR reviews to help make repos safe spaces. | charliegerard | 475 |
 | 112 |  [graphql-pokemon](https://github.com/lucasbento/graphql-pokemon) | Get information of a Pokémon with GraphQL! | lucasbento | 497 |
-| 113 |  [schemastore](https://github.com/SchemaStore/schemastore) | A collection of JSON schema files including full API | SchemaStore | 3910 |
+| 113 |  [schemastore](https://github.com/SchemaStore/schemastore) | A collection of JSON schema files including full API | SchemaStore | 3911 |
 | 114 |  [eslint-plugin-prettierx](https://github.com/aMarCruz/eslint-plugin-prettierx) | Format your code with ESLint using Prettierx, with presets for Prettier and StandardJS | aMarCruz | 30 |
 | 115 |  [react-gradual-upgrade-demo](https://github.com/reactjs/react-gradual-upgrade-demo) | Demonstration of how to gradually upgrade an app to a new version of React | reactjs | 415 |
 | 116 |  [eslint-plugin-replyguy](https://github.com/jlengstorf/eslint-plugin-replyguy) | The ESLint plugin you definitely didn’t ask for. | jlengstorf | 417 |
-| 117 |  [heroicons](https://github.com/tailwindlabs/heroicons) | A set of free MIT-licensed high-quality SVG icons for UI development. | tailwindlabs | 23981 |
+| 117 |  [heroicons](https://github.com/tailwindlabs/heroicons) | A set of free MIT-licensed high-quality SVG icons for UI development. | tailwindlabs | 23987 |
 | 118 |  [rmwc](https://github.com/rmwc/rmwc) | A React wrapper for Material Design (Web) Components | rmwc | 1654 |
-| 119 |  [google-map-react](https://github.com/GoogleMapReact/google-map-react) | Google map library for react that allows rendering components as markers :tada: | GoogleMapReact | 6483 |
-| 120 |  [FileAPI](https://github.com/mailru/FileAPI) | FileAPI — a set of  javascript tools for working with files. Multiupload, drag&#39;n&#39;drop and chunked file upload. Images: crop, resize and auto orientation by EXIF. | mailru | 3539 |
-| 121 |  [highlight.js](https://github.com/highlightjs/highlight.js) | JavaScript syntax highlighter with language auto-detection and zero dependencies. | highlightjs | 25038 |
+| 119 |  [google-map-react](https://github.com/GoogleMapReact/google-map-react) | Google map library for react that allows rendering components as markers :tada: | GoogleMapReact | 6484 |
+| 120 |  [FileAPI](https://github.com/mailru/FileAPI) | FileAPI — a set of  javascript tools for working with files. Multiupload, drag&#39;n&#39;drop and chunked file upload. Images: crop, resize and auto orientation by EXIF. | mailru | 3538 |
+| 121 |  [highlight.js](https://github.com/highlightjs/highlight.js) | JavaScript syntax highlighter with language auto-detection and zero dependencies. | highlightjs | 25039 |
 | 122 |  [copy-to-clipboard](https://github.com/sudodoki/copy-to-clipboard) | Copy stuff into clipboard from your browser using JS | sudodoki | 1395 |
 | 123 |  [autoprefixer](https://github.com/postcss/autoprefixer) | Parse CSS and add vendor prefixes to rules by Can I Use | postcss | 22193 |
 | 124 |  [lint-staged](https://github.com/lint-staged/lint-staged) | 🚫💩 — Run tasks like formatters and linters against files staged in Git | lint-staged | 14763 |
 | 125 |  [browserslist](https://github.com/browserslist/browserslist) | 🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env | browserslist | 13598 |
-| 126 |  [emojilib](https://github.com/muan/emojilib) | Emoji keyword library. | muan | 1778 |
+| 126 |  [emojilib](https://github.com/muan/emojilib) | Emoji keyword library. | muan | 1779 |
 | 127 |  [color.js](https://github.com/color-js/color.js) | Color conversion &amp; manipulation library by the editors of the CSS Color specifications | color-js | 2340 |
 | 128 |  [passport-jwt](https://github.com/mikenicholson/passport-jwt) | Passport authentication using JSON Web Tokens | mikenicholson | 1979 |
 | 129 |  [express-async-handler](https://github.com/Abazhenov/express-async-handler) | Async Error Handling Middleware for Express | Abazhenov | 580 |
 | 130 |  [awesome-react-context](https://github.com/diegohaz/awesome-react-context) | 😎 A curated list of stuff related to the new React Context API | diegohaz | 929 |
 | 131 |  [wext-shipit](https://github.com/LinusU/wext-shipit) | Automate the process of shipping Web Extensions for Chrome, Firefox, Safari, Opera and Edge | LinusU | 134 |
 | 132 |  [chrome-webstore-upload-cli](https://github.com/fregante/chrome-webstore-upload-cli) | CLI tool to upload Chrome Extensions to the Chrome Web Store | fregante | 516 |
-| 133 |  [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | :zap: Dynamically generated stats for your github readmes | anuraghazra | 79843 |
+| 133 |  [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | :zap: Dynamically generated stats for your github readmes | anuraghazra | 79840 |
 | 134 |  [luxon](https://github.com/moment/luxon) | ⏱ A library for working with dates and times in JS | moment | 16459 |
 | 135 |  [Modernizr](https://github.com/Modernizr/Modernizr) | Modernizr is a JavaScript library that detects HTML5 and CSS3 features in the user’s browser. | Modernizr | 25671 |
-| 136 |  [impress.js](https://github.com/impress/impress.js) | It&#39;s a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com. | impress | 38151 |
+| 136 |  [impress.js](https://github.com/impress/impress.js) | It&#39;s a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com. | impress | 38148 |
 | 137 |  [bumblebee](https://github.com/jaxcore/bumblebee) | Jaxcore Bumblebee - a JavaScript voice application framework | jaxcore | 423 |
 | 138 |  [v6](https://github.com/abhijithvijayan/v6) | Source code for v6 of my personal website build with Next.js | abhijithvijayan | 20 |
-| 139 |  [monaco-editor](https://github.com/microsoft/monaco-editor) | A browser based code editor | microsoft | 47101 |
+| 139 |  [monaco-editor](https://github.com/microsoft/monaco-editor) | A browser based code editor | microsoft | 47102 |
 | 140 |  [bowser](https://github.com/bowser-js/bowser) | a browser detector | bowser-js | 5775 |
-| 141 |  [hyperapp](https://github.com/hyperapp/hyperapp) | 1kB-ish JavaScript framework for building hypertext applications | hyperapp | 19186 |
+| 141 |  [hyperapp](https://github.com/hyperapp/hyperapp) | 1kB-ish JavaScript framework for building hypertext applications | hyperapp | 19185 |
 | 142 |  [beautiful-react-hooks](https://github.com/antonioru/beautiful-react-hooks) | 🔥 A collection of beautiful and (hopefully) useful React hooks to speed-up your components and hooks development 🔥 | antonioru | 8335 |
 | 143 |  [npx](https://github.com/npm/npx) | npm package executor | npm | 757 |
-| 144 |  [javascript](https://github.com/airbnb/javascript) | JavaScript Style Guide | airbnb | 148030 |
+| 144 |  [javascript](https://github.com/airbnb/javascript) | JavaScript Style Guide | airbnb | 148014 |
 | 145 |  [notifier-for-github](https://github.com/sindresorhus/notifier-for-github) | Browser extension - Get notified about new GitHub notifications | sindresorhus | 2002 |
 | 146 |  [eslint-config-airbnb-typescript](https://github.com/iamturns/eslint-config-airbnb-typescript) | Airbnb&#39;s ESLint config with TypeScript support | iamturns | 1041 |
 | 147 |  [eslint-plugin-node](https://github.com/mysticatea/eslint-plugin-node) | Additional ESLint&#39;s rules for Node.js | mysticatea | 956 |
-| 148 |  [cnn-explainer](https://github.com/poloclub/cnn-explainer) | Learning Convolutional Neural Networks with Interactive Visualization. | poloclub | 9163 |
+| 148 |  [cnn-explainer](https://github.com/poloclub/cnn-explainer) | Learning Convolutional Neural Networks with Interactive Visualization. | poloclub | 9162 |
 | 149 |  [minimatch-cheat-sheet](https://github.com/motemen/minimatch-cheat-sheet) | A cheat sheet for minimatch | motemen | 108 |
 | 150 |  [tab-container-element](https://github.com/github/tab-container-element) | An accessible tab container element with keyboard support. | github | 382 |
 | 151 |  [clipboard-copy-element](https://github.com/github/clipboard-copy-element) | Copy element text content or input values to the clipboard. | github | 499 |
@@ -860,7 +860,7 @@
 | 153 |  [details-dialog-element](https://github.com/github/details-dialog-element) | A modal dialog that&#39;s opened with &amp;lt;details&amp;gt;. | github | 766 |
 | 154 |  [details-menu-element](https://github.com/github/details-menu-element) | A menu opened with &amp;lt;details&amp;gt;. | github | 610 |
 | 155 |  [relative-time-element](https://github.com/github/relative-time-element) | Web component extensions to the standard &amp;lt;time&amp;gt; element. | github | 4078 |
-| 156 |  [nw.js](https://github.com/nwjs/nw.js) | Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies. | nwjs | 41139 |
+| 156 |  [nw.js](https://github.com/nwjs/nw.js) | Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies. | nwjs | 41140 |
 | 157 |  [VirtualBackgroundsForWeb](https://github.com/Coderantine/VirtualBackgroundsForWeb) | Virtual backgrounds for Google Meet | Coderantine | 50 |
 | 158 |  [github-default-branch](https://github.com/mheap/github-default-branch) | Rename your default branch on GitHub | mheap | 135 |
 | 159 |  [kleur](https://github.com/lukeed/kleur) | The fastest Node.js library for formatting terminal text with ANSI colors~! | lukeed | 1773 |
@@ -868,24 +868,24 @@
 | 161 |  [react-server](https://github.com/redfin/react-server) | :rocket: Blazing fast page load and seamless navigation. | redfin | 3858 |
 | 162 |  [image-scrubber](https://github.com/everestpipkin/image-scrubber) | A friendly browser-based tool for anonymizing photographs taken at protests | everestpipkin | 1021 |
 | 163 |  [SpaceX-API](https://github.com/r-spacex/SpaceX-API) | :rocket: Open Source REST API for SpaceX launch, rocket, core, capsule, starlink, launchpad, and landing pad data. | r-spacex | 10911 |
-| 164 |  [Mind-Expanding-Books](https://github.com/hackerkid/Mind-Expanding-Books) | :books: Find your next book to read! | hackerkid | 14733 |
+| 164 |  [Mind-Expanding-Books](https://github.com/hackerkid/Mind-Expanding-Books) | :books: Find your next book to read! | hackerkid | 14738 |
 | 165 |  [node-celery](https://github.com/mher/node-celery) | Celery client for Node.js | mher | 656 |
 | 166 |  [didact](https://github.com/pomber/didact) | A DIY guide to build your own React | pomber | 6766 |
 | 167 |  [facepaint](https://github.com/emotion-js/facepaint) | Responsive style values for css-in-js. | emotion-js | 595 |
 | 168 |  [favicon-switcher](https://github.com/rumkin/favicon-switcher) | Make favicon react on media queries | rumkin | 80 |
-| 169 |  [scrapedin](https://github.com/linkedtales/scrapedin) | LinkedIn Scraper (currently working 2020) | linkedtales | 613 |
+| 169 |  [scrapedin](https://github.com/linkedtales/scrapedin) | LinkedIn Scraper (currently working 2020) | linkedtales | 612 |
 | 170 |  [Node-Media-Server](https://github.com/illuspas/Node-Media-Server) | A Node.js implementation of RTMP/HTTP-FLV Media Server | illuspas | 6244 |
-| 171 |  [loadCSS](https://github.com/filamentgroup/loadCSS) | Load CSS asynchronously | filamentgroup | 6611 |
+| 171 |  [loadCSS](https://github.com/filamentgroup/loadCSS) | Load CSS asynchronously | filamentgroup | 6610 |
 | 172 |  [creative-portfolios](https://github.com/iRaul/creative-portfolios) | 🌀  A curated list of Creative Portfolios | iRaul | 2885 |
 | 173 |  [git-draw](https://github.com/ben174/git-draw) | Allows you to draw in your github heatmap | ben174 | 2161 |
-| 174 |  [Recoil](https://github.com/facebookexperimental/Recoil) | Recoil is an experimental state management library for React apps. It provides several capabilities that are difficult to achieve with React alone, while being compatible with the newest features of React. | facebookexperimental | 19369 |
+| 174 |  [Recoil](https://github.com/facebookexperimental/Recoil) | Recoil is an experimental state management library for React apps. It provides several capabilities that are difficult to achieve with React alone, while being compatible with the newest features of React. | facebookexperimental | 19370 |
 | 175 |  [codegen.macro](https://github.com/kentcdodds/codegen.macro) |  | kentcdodds | 64 |
 | 176 |  [pose-animator](https://github.com/yemount/pose-animator) |  | yemount | 8850 |
 | 177 |  [why-did-you-render](https://github.com/welldone-software/why-did-you-render) | why-did-you-render by Welldone Software monkey patches React to notify you about potentially avoidable re-renders. (Works with React Native as well.) | welldone-software | 12519 |
 | 178 |  [kraken-js](https://github.com/krakenjs/kraken-js) | An express-based Node.js web application bootstrapping module. | krakenjs | 4908 |
 | 179 |  [p2pt](https://github.com/subins2000/p2pt) | Use free public WebTorrent trackers as signalling servers for WebRTC apps! 🔥 Make WebRTC apps fast &amp; easy ! 🚀⭐ | subins2000 | 653 |
 | 180 |  [github-vscode-theme](https://github.com/primer/github-vscode-theme) | GitHub&#39;s VS Code themes | primer | 2060 |
-| 181 |  [classnames](https://github.com/JedWatson/classnames) | A simple javascript utility for conditionally joining classNames together | JedWatson | 17757 |
+| 181 |  [classnames](https://github.com/JedWatson/classnames) | A simple javascript utility for conditionally joining classNames together | JedWatson | 17756 |
 | 182 |  [highcharts-react](https://github.com/highcharts/highcharts-react) | The official Highcharts React library | highcharts | 1170 |
 | 183 |  [bs-stepper](https://github.com/Johann-S/bs-stepper) | A stepper for Bootstrap 4.x | Johann-S | 459 |
 | 184 |  [doctocat](https://github.com/primer/doctocat) | A Gatsby theme for building Primer documentation sites | primer | 310 |
@@ -894,29 +894,29 @@
 | 187 |  [react-ui](https://github.com/siddharthkp/react-ui) | Customisable components and primitives based on design tokens | siddharthkp | 415 |
 | 188 |  [flexsearch](https://github.com/nextapps-de/flexsearch) | Next-generation full-text search library for Browser and Node.js | nextapps-de | 13828 |
 | 189 |  [vanilla-lazyload](https://github.com/verlok/vanilla-lazyload) | LazyLoad is a lightweight, flexible script that speeds up your website by deferring the loading of your below-the-fold images, backgrounds, videos, iframes and scripts to when they will enter the viewport. Written in plain &#34;vanilla&#34; JavaScript, it leverages IntersectionObserver, supports responsive images and enables native lazy loading. | verlok | 7847 |
-| 190 |  [gmail.js](https://github.com/KartikTalwar/gmail.js) | Gmail JavaScript API | KartikTalwar | 3843 |
+| 190 |  [gmail.js](https://github.com/KartikTalwar/gmail.js) | Gmail JavaScript API | KartikTalwar | 3844 |
 | 191 |  [dotenv-webpack](https://github.com/mrsteele/dotenv-webpack) | A secure webpack plugin that supports dotenv and other environment variables and only exposes what you choose and use. | mrsteele | 1293 |
-| 192 |  [yargs](https://github.com/yargs/yargs) | yargs the modern, pirate-themed successor to optimist. | yargs | 11509 |
+| 192 |  [yargs](https://github.com/yargs/yargs) | yargs the modern, pirate-themed successor to optimist. | yargs | 11510 |
 | 193 |  [critical](https://github.com/addyosmani/critical) | Extract &amp; Inline Critical-path CSS in HTML pages | addyosmani | 10324 |
 | 194 |  [use-dark-mode](https://github.com/donavon/use-dark-mode) | A custom React Hook to help you implement a &#34;dark mode&#34; component. | donavon | 1279 |
 | 195 |  [heroku-nextjs-custom-server-express](https://github.com/mars/heroku-nextjs-custom-server-express) | Deploy Next.js server-side React apps using a custom Express server to Heroku | mars | 93 |
 | 196 |  [evergreen](https://github.com/segmentio/evergreen) | 🌲 Evergreen React UI Framework by Segment | segmentio | 12428 |
-| 197 |  [lint-action](https://github.com/wearerequired/lint-action) | ✨ GitHub Action for detecting and auto-fixing lint errors | wearerequired | 613 |
+| 197 |  [lint-action](https://github.com/wearerequired/lint-action) | ✨ GitHub Action for detecting and auto-fixing lint errors | wearerequired | 614 |
 | 198 |  [draft-js](https://github.com/facebookarchive/draft-js) | A React framework for building text editors. | facebookarchive | 22524 |
 | 199 |  [react-snuggle](https://github.com/significa/react-snuggle) | An intimate and comfortable way to layout your components. (NOT MAINTAINED) | significa | 258 |
-| 200 |  [gen-env-types](https://github.com/benawad/gen-env-types) | Generate a .d.ts and .env.example file from your .env file | benawad | 287 |
+| 200 |  [gen-env-types](https://github.com/benawad/gen-env-types) | Generate a .d.ts and .env.example file from your .env file | benawad | 288 |
 | 201 |  [update-check](https://github.com/vercel/update-check) | Minimalistic update notifications for command line interfaces | vercel | 169 |
-| 202 |  [fastify](https://github.com/fastify/fastify) | Fast and low overhead web framework, for Node.js | fastify | 37580 |
+| 202 |  [fastify](https://github.com/fastify/fastify) | Fast and low overhead web framework, for Node.js | fastify | 37577 |
 | 203 |  [react-use-form-state](https://github.com/wsmd/react-use-form-state) | 📄 React hook for managing forms and inputs state | wsmd | 923 |
 | 204 |  [flux](https://github.com/facebookarchive/flux) | Application Architecture for Building User Interfaces | facebookarchive | 17431 |
-| 205 |  [clipboard.js](https://github.com/zenorocha/clipboard.js) | :scissors: Modern copy to clipboard. No Flash. Just 3kb gzipped :clipboard: | zenorocha | 34056 |
-| 206 |  [ace](https://github.com/ajaxorg/ace) | Ace (Ajax.org Cloud9 Editor) | ajaxorg | 27127 |
+| 205 |  [clipboard.js](https://github.com/zenorocha/clipboard.js) | :scissors: Modern copy to clipboard. No Flash. Just 3kb gzipped :clipboard: | zenorocha | 34055 |
+| 206 |  [ace](https://github.com/ajaxorg/ace) | Ace (Ajax.org Cloud9 Editor) | ajaxorg | 27126 |
 | 207 |  [flip](https://github.com/pqina/flip) | ⏳ The online version of the classic flip clock | pqina | 1032 |
-| 208 |  [husky](https://github.com/typicode/husky) | Git hooks made easy 🐶 woof! | typicode | 35423 |
+| 208 |  [husky](https://github.com/typicode/husky) | Git hooks made easy 🐶 woof! | typicode | 35425 |
 | 209 |  [twitter-lite](https://github.com/draftbit/twitter-lite) | A tiny, full-featured, flexible client / server library for the Twitter API | draftbit | 775 |
-| 210 |  [figlet.js](https://github.com/patorjk/figlet.js) | A FIG Driver written in JavaScript which aims to fully implement the FIGfont spec. | patorjk | 3058 |
+| 210 |  [figlet.js](https://github.com/patorjk/figlet.js) | A FIG Driver written in JavaScript which aims to fully implement the FIGfont spec. | patorjk | 3059 |
 | 211 |  [node-clear](https://github.com/bahamas10/node-clear) | Clear the terminal screen if possible | bahamas10 | 114 |
-| 212 |  [redaxios](https://github.com/developit/redaxios) | The Axios API, as an 800 byte Fetch wrapper. | developit | 4856 |
+| 212 |  [redaxios](https://github.com/developit/redaxios) | The Axios API, as an 800 byte Fetch wrapper. | developit | 4857 |
 | 213 |  [flask-twilio-video](https://github.com/miguelgrinberg/flask-twilio-video) | A small video conference application using Flask and Twilio Programmable Video | miguelgrinberg | 124 |
 | 214 |  [thwack](https://github.com/donavon/thwack) | A tiny modern data fetching solution | donavon | 268 |
 | 215 |  [query-string](https://github.com/sindresorhus/query-string) | Parse and stringify URL query strings | sindresorhus | 6907 |
@@ -925,10 +925,10 @@
 | 218 |  [emoji-regex](https://github.com/mathiasbynens/emoji-regex) | A regular expression to match all Emoji-only symbols as per the Unicode Standard. | mathiasbynens | 1912 |
 | 219 |  [franc](https://github.com/wooorm/franc) | Natural language detection | wooorm | 4429 |
 | 220 |  [portfolio-cli](https://github.com/abhijithvijayan/portfolio-cli) | CLI to use my portfolio site template to build yours! | abhijithvijayan | 9 |
-| 221 |  [web-skills](https://github.com/andreasbm/web-skills) | A visual overview of useful skills to learn as a web developer | andreasbm | 7698 |
+| 221 |  [web-skills](https://github.com/andreasbm/web-skills) | A visual overview of useful skills to learn as a web developer | andreasbm | 7699 |
 | 222 |  [webpack-boilerplate](https://github.com/taniarascia/webpack-boilerplate) | 📦 ‎ A sensible webpack 5 boilerplate. | taniarascia | 2346 |
 | 223 |  [update-notifier](https://github.com/sindresorhus/update-notifier) | Update notifications for your CLI app | sindresorhus | 1815 |
-| 224 |  [cli](https://github.com/npm/cli) | the package manager for JavaScript | npm | 10327 |
+| 224 |  [cli](https://github.com/npm/cli) | the package manager for JavaScript | npm | 10330 |
 | 225 |  [fullPage.js](https://github.com/alvarotrigo/fullPage.js) | fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple | alvarotrigo | 35331 |
 | 226 |  [schema-utils](https://github.com/webpack/schema-utils) | Options Validation | webpack | 254 |
 | 227 |  [loader-utils](https://github.com/webpack/loader-utils) | utils for webpack loaders | webpack | 769 |
@@ -942,16 +942,16 @@
 | 235 |  [easy-peasy](https://github.com/ctrlplusb/easy-peasy) | Vegetarian friendly state for React | ctrlplusb | 5039 |
 | 236 |  [covidAPI](https://github.com/javieraviles/covidAPI) | Coronavirus API for Current cases by country COVID-19 | javieraviles | 587 |
 | 237 |  [auto-changelog](https://github.com/cookpete/auto-changelog) | Command line tool for generating a changelog from git tags and commit history | cookpete | 1406 |
-| 238 |  [emotion](https://github.com/emotion-js/emotion) | 👩‍🎤 CSS-in-JS library designed for high performance style composition | emotion-js | 18068 |
+| 238 |  [emotion](https://github.com/emotion-js/emotion) | 👩‍🎤 CSS-in-JS library designed for high performance style composition | emotion-js | 18062 |
 | 239 |  [cli-table3](https://github.com/cli-table/cli-table3) | Pretty unicode tables for the command line | cli-table | 641 |
-| 240 |  [tabler-icons](https://github.com/tabler/tabler-icons) | A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. | tabler | 23150 |
-| 241 |  [API](https://github.com/disease-sh/API) | API for Current cases and more stuff about COVID-19 and Influenza | disease-sh | 2503 |
+| 240 |  [tabler-icons](https://github.com/tabler/tabler-icons) | A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. | tabler | 23166 |
+| 241 |  [API](https://github.com/disease-sh/API) | API for Current cases and more stuff about COVID-19 and Influenza | disease-sh | 2505 |
 | 242 |  [neutrino](https://github.com/neutrinojs/neutrino) | Create and build modern JavaScript projects with zero initial configuration. | neutrinojs | 3901 |
-| 243 |  [commander.js](https://github.com/tj/commander.js) | node.js command-line interfaces made easy | tj | 28474 |
+| 243 |  [commander.js](https://github.com/tj/commander.js) | node.js command-line interfaces made easy | tj | 28477 |
 | 244 |  [node-twitter](https://github.com/desmondmorris/node-twitter) | Client library for the Twitter REST and Streaming API&#39;s. | desmondmorris | 1249 |
 | 245 |  [hyper-atlantic-night-owl](https://github.com/abhijithvijayan/hyper-atlantic-night-owl) | hyper-atlantic-night-owl is a beautiful and elegant theme for the Hyper terminal | abhijithvijayan | 1 |
 | 246 |  [corona-screening-portal](https://github.com/abhijithvijayan/corona-screening-portal) | COVID&#39;19 Screening Portal for Pathanamthitta | abhijithvijayan | 1 |
-| 247 |  [howler.js](https://github.com/goldfire/howler.js) | Javascript audio library for the modern web. | goldfire | 25527 |
+| 247 |  [howler.js](https://github.com/goldfire/howler.js) | Javascript audio library for the modern web. | goldfire | 25530 |
 | 248 |  [octotree](https://github.com/ovity/octotree) | GitHub on steroids | ovity | 23357 |
 | 249 |  [screenshot-website](https://github.com/swinton/screenshot-website) | :camera_flash: A GitHub Action to capture screenshots of a website, across Windows, Mac, and Linux | swinton | 199 |
 | 250 |  [gnome-shell-extension-hide-frequent-view](https://github.com/birros/gnome-shell-extension-hide-frequent-view) | A GNOME Shell extension to hide frequent view in overview | birros | 7 |
@@ -977,10 +977,10 @@
 | 270 |  [fastest-validator](https://github.com/icebob/fastest-validator) | :zap: The fastest JS validator library for NodeJS | icebob | 1459 |
 | 271 |  [colorette](https://github.com/jorgebucaran/colorette) | 🌈Easily set your terminal text color &amp; styles | jorgebucaran | 1623 |
 | 272 |  [clean-set](https://github.com/fwilkerson/clean-set) | A deep assignment alternative to the object spread operator and Object.assign | fwilkerson | 178 |
-| 273 |  [openpgpjs](https://github.com/openpgpjs/openpgpjs) | OpenPGP implementation for JavaScript | openpgpjs | 5994 |
-| 274 |  [unstated](https://github.com/jamiebuilds/unstated) | State so simple, it goes without saying | jamiebuilds | 7706 |
+| 273 |  [openpgpjs](https://github.com/openpgpjs/openpgpjs) | OpenPGP implementation for JavaScript | openpgpjs | 5993 |
+| 274 |  [unstated](https://github.com/jamiebuilds/unstated) | State so simple, it goes without saying | jamiebuilds | 7705 |
 | 275 |  [ngraph.graph](https://github.com/anvaka/ngraph.graph) | Graph data structure in JavaScript | anvaka | 581 |
-| 276 |  [sayit](https://github.com/anvaka/sayit) | Visualization of related subreddits | anvaka | 1439 |
+| 276 |  [sayit](https://github.com/anvaka/sayit) | Visualization of related subreddits | anvaka | 1440 |
 | 277 |  [Functional-Light-JS](https://github.com/getify/Functional-Light-JS) | Pragmatic, balanced FP in JavaScript. @FLJSBook on twitter. | getify | 16716 |
 | 278 |  [informed](https://github.com/teslamotors/informed) | A lightweight framework and utility for building powerful forms in React applications | teslamotors | 985 |
 | 279 |  [react-final-form](https://github.com/final-form/react-final-form) | 🏁 High performance subscription-based form state management for React | final-form | 7430 |
@@ -998,10 +998,10 @@
 | 291 |  [create-remote-repo-cli](https://github.com/abhijithvijayan/create-remote-repo-cli) | Create GitHub repo from Command-line | abhijithvijayan | 9 |
 | 292 |  [open](https://github.com/sindresorhus/open) | Open stuff like URLs, files, executables. Cross-platform. | sindresorhus | 3532 |
 | 293 |  [get-port](https://github.com/sindresorhus/get-port) | Get an available TCP port | sindresorhus | 931 |
-| 294 |  [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | Clean Code concepts adapted for JavaScript | ryanmcdermott | 94642 |
-| 295 |  [TypeScript-Handbook](https://github.com/microsoft/TypeScript-Handbook) | Deprecated, please use the TypeScript-Website repo instead | microsoft | 4842 |
+| 294 |  [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | Clean Code concepts adapted for JavaScript | ryanmcdermott | 94638 |
+| 295 |  [TypeScript-Handbook](https://github.com/microsoft/TypeScript-Handbook) | Deprecated, please use the TypeScript-Website repo instead | microsoft | 4840 |
 | 296 |  [complete-intro-to-react-v5](https://github.com/btholt/complete-intro-to-react-v5) | The Complete Intro to React, the fifth version | btholt | 3569 |
-| 297 |  [TypeScript-React-Conversion-Guide](https://github.com/microsoft/TypeScript-React-Conversion-Guide) | A guide for converting a simple JavaScript/React project to TypeScript. Contains both before an after code with the step-by-step process in the README below. | microsoft | 1425 |
+| 297 |  [TypeScript-React-Conversion-Guide](https://github.com/microsoft/TypeScript-React-Conversion-Guide) | A guide for converting a simple JavaScript/React project to TypeScript. Contains both before an after code with the step-by-step process in the README below. | microsoft | 1424 |
 | 298 |  [awesome-uses](https://github.com/wesbos/awesome-uses) | A list of /uses pages detailing developer setups, gear, software and configs. | wesbos | 5321 |
 | 299 |  [graphqurl](https://github.com/hasura/graphqurl) | curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client. | hasura | 3375 |
 | 300 |  [post-robot](https://github.com/krakenjs/post-robot) | Cross domain post-messaging on the client side using a simple listener/client pattern. | krakenjs | 787 |
@@ -1011,44 +1011,44 @@
 | 304 |  [TravisCI-Telegam-Bot](https://github.com/artemgurzhii/TravisCI-Telegam-Bot) | Telegram bot, which will notify you each time, when your travis ci build is done. | artemgurzhii | 31 |
 | 305 |  [wwwsqldesigner](https://github.com/ondras/wwwsqldesigner) | WWW SQL Designer, your online SQL diagramming tool | ondras | 2931 |
 | 306 |  [react-burger-menu](https://github.com/negomi/react-burger-menu) | :hamburger: An off-canvas sidebar component with a collection of effects and styles using CSS transitions and SVG path animations | negomi | 5082 |
-| 307 |  [Leaflet](https://github.com/Leaflet/Leaflet) | 🍃 number one JavaScript library for interactive maps 🇺🇦 | Leaflet | 46145 |
+| 307 |  [Leaflet](https://github.com/Leaflet/Leaflet) | 🍃 number one JavaScript library for interactive maps 🇺🇦 | Leaflet | 46158 |
 | 308 |  [insomnia-plugin-night-owl-theme](https://github.com/yoannfleurydev/insomnia-plugin-night-owl-theme) | 🦉 Night Owl VS Code theme for Insomnia | yoannfleurydev | 21 |
 | 309 |  [hyper-night-owl](https://github.com/pbomb/hyper-night-owl) | A Hyper theme based on night-owl-vscode-theme. | pbomb | 99 |
 | 310 |  [geneticalgorithm](https://github.com/panchishin/geneticalgorithm) | A fully generalized implementation of the Genetic Algorithm usable on any json based Phenotype | panchishin | 99 |
 | 311 |  [netlify-shortener](https://github.com/kentcdodds/netlify-shortener) | Your own free URL shortener with Netlify | kentcdodds | 804 |
-| 312 |  [ws](https://github.com/websockets/ws) | Simple to use, fast and thoroughly tested WebSocket client and server for Node.js | websockets | 22865 |
-| 313 |  [aedes](https://github.com/moscajs/aedes) | Barebone MQTT broker that can run on any stream server, the node way | moscajs | 1985 |
+| 312 |  [ws](https://github.com/websockets/ws) | Simple to use, fast and thoroughly tested WebSocket client and server for Node.js | websockets | 22867 |
+| 313 |  [aedes](https://github.com/moscajs/aedes) | Barebone MQTT broker that can run on any stream server, the node way | moscajs | 1984 |
 | 314 |  [mosca](https://github.com/moscajs/mosca) | MQTT broker as a module | moscajs | 3171 |
 | 315 |  [paho.mqtt.javascript](https://github.com/eclipse-paho/paho.mqtt.javascript) | paho.mqtt.javascript | eclipse-paho | 1180 |
 | 316 |  [iTunes-Sniper](https://github.com/wesbos/iTunes-Sniper) | Kill iTunes, open Spotify | wesbos | 60 |
 | 317 |  [claudia](https://github.com/claudiajs/claudia) | Deploy Node.js projects to AWS Lambda and API Gateway easily | claudiajs | 3879 |
 | 318 |  [quiet-js](https://github.com/quiet/quiet-js) | Transmit data with sound using Web Audio -- Javascript binding for libquiet | quiet | 2274 |
 | 319 |  [cross-storage](https://github.com/zendesk/cross-storage) | Cross domain local storage, with permissions | zendesk | 2217 |
-| 320 |  [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) | Automate running Lighthouse for every commit, viewing the changes, and preventing regressions | GoogleChrome | 7207 |
+| 320 |  [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) | Automate running Lighthouse for every commit, viewing the changes, and preventing regressions | GoogleChrome | 7209 |
 | 321 |  [waka-box](https://github.com/matchai/waka-box) | 📊 Update a pinned gist to contain your weekly WakaTime stats | matchai | 1433 |
 | 322 |  [nano-neuron](https://github.com/trekhleb/nano-neuron) | 🤖 NanoNeuron is 7 simple JavaScript functions that will give you a feeling of how machines can actually &#34;learn&#34; | trekhleb | 2266 |
 | 323 |  [advanced-react-rerecord](https://github.com/wesbos/advanced-react-rerecord) | Trying things out. Feel free to follow along | wesbos | 244 |
 | 324 |  [boomerang](https://github.com/akamai/boomerang) | End user oriented web performance testing and beaconing | akamai | 1926 |
 | 325 |  [duktape](https://github.com/svaarala/duktape) | Duktape - embeddable Javascript engine with a focus on portability and compact footprint | svaarala | 6220 |
-| 326 |  [node-qrcode](https://github.com/soldair/node-qrcode) | qr code generator | soldair | 8197 |
+| 326 |  [node-qrcode](https://github.com/soldair/node-qrcode) | qr code generator | soldair | 8198 |
 | 327 |  [webglstudio.js](https://github.com/jagenjo/webglstudio.js) | A full open source 3D graphics editor in the browser, with scene editor, coding pad, graph editor, virtual file system, and many features more. | jagenjo | 5333 |
 | 328 |  [ScrollTrigger](https://github.com/terwanerik/ScrollTrigger) | Let your page react to scroll changes. | terwanerik | 3962 |
 | 329 |  [geolib](https://github.com/manuelbieh/geolib) | Zero dependency library to provide some basic geo functions | manuelbieh | 4278 |
 | 330 |  [progress-estimator](https://github.com/bvaughn/progress-estimator) | Logs a progress bar and estimation for how long a Promise will take to complete | bvaughn | 2116 |
 | 331 |  [node-oracledb](https://github.com/oracle/node-oracledb) | Oracle Database driver for Node.js maintained by Oracle Corporation. Connect your JavaScript and TypeScript applications instantly to Oracle Database. | oracle | 2380 |
-| 332 |  [node-mssql](https://github.com/tediousjs/node-mssql) | Microsoft SQL Server client for Node.js | tediousjs | 2271 |
+| 332 |  [node-mssql](https://github.com/tediousjs/node-mssql) | Microsoft SQL Server client for Node.js | tediousjs | 2272 |
 | 333 |  [Proton](https://github.com/drawcall/Proton) | Javascript particle animation library | drawcall | 2611 |
-| 334 |  [litegraph.js](https://github.com/jagenjo/litegraph.js) | A graph node engine and editor written in Javascript similar to PD or UDK Blueprints, comes with its own editor in HTML5 Canvas2D. The engine can run client side or server side using Node. It allows to export graphs as JSONs to be included in applications independently. | jagenjo | 8202 |
+| 334 |  [litegraph.js](https://github.com/jagenjo/litegraph.js) | A graph node engine and editor written in Javascript similar to PD or UDK Blueprints, comes with its own editor in HTML5 Canvas2D. The engine can run client side or server side using Node. It allows to export graphs as JSONs to be included in applications independently. | jagenjo | 8203 |
 | 335 |  [Ackee](https://github.com/electerious/Ackee) | Self-hosted, Node.js based analytics tool for those who care about privacy. | electerious | 4740 |
 | 336 |  [siriwave](https://github.com/kopiro/siriwave) | The Apple® Siri wave-form replicated in a JS library. | kopiro | 1731 |
 | 337 |  [elm-live](https://github.com/wking-io/elm-live) | ⚡ A flexible dev server for Elm. Live reload included. | wking-io | 1067 |
 | 338 |  [downshift](https://github.com/downshift-js/downshift) | 🏎 A set of primitives to build simple, flexible, WAI-ARIA compliant React autocomplete, combobox or select dropdown components. | downshift-js | 12299 |
-| 339 |  [react-testing-library](https://github.com/testing-library/react-testing-library) | 🐐 Simple and complete React DOM testing utilities that encourage good testing practices. | testing-library | 19718 |
-| 340 |  [sharp](https://github.com/lovell/sharp) | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library. | lovell | 32970 |
+| 339 |  [react-testing-library](https://github.com/testing-library/react-testing-library) | 🐐 Simple and complete React DOM testing utilities that encourage good testing practices. | testing-library | 19717 |
+| 340 |  [sharp](https://github.com/lovell/sharp) | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library. | lovell | 32971 |
 | 341 |  [pkglink](https://github.com/jeffbski/pkglink) | Space saving Node.js package hard linker. pkglink locates common JavaScript/Node.js packages from your node_modules directories and hard links the package files so they share disk space. | jeffbski | 212 |
 | 342 |  [radium](https://github.com/FormidableLabs/radium) | A toolchain for React component styling. | FormidableLabs | 7323 |
-| 343 |  [BoostNote-Legacy](https://github.com/BoostIO/BoostNote-Legacy) | This repository is outdated and new Boost Note app is available! We&#39;ve launched a new Boost Note app which supports real-time collaborative writing. https://github.com/BoostIO/BoostNote-App | BoostIO | 16845 |
-| 344 |  [fuzzysearch](https://github.com/bevacqua/fuzzysearch) | :crystal_ball: Tiny and blazing-fast fuzzy search in JavaScript | bevacqua | 2734 |
+| 343 |  [BoostNote-Legacy](https://github.com/BoostIO/BoostNote-Legacy) | This repository is outdated and new Boost Note app is available! We&#39;ve launched a new Boost Note app which supports real-time collaborative writing. https://github.com/BoostIO/BoostNote-App | BoostIO | 16844 |
+| 344 |  [fuzzysearch](https://github.com/bevacqua/fuzzysearch) | :crystal_ball: Tiny and blazing-fast fuzzy search in JavaScript | bevacqua | 2733 |
 | 345 |  [color-namer](https://github.com/colorjs/color-namer) | :art: Give me a color and I&#39;ll name it. | colorjs | 472 |
 | 346 |  [saasify](https://github.com/saasify-sh/saasify) | The easiest way to monetize your API. 🚀 | saasify-sh | 1176 |
 | 347 |  [roughViz](https://github.com/jwilber/roughViz) | Reusable JavaScript library for creating sketchy/hand-drawn styled charts in the browser. | jwilber | 7180 |
@@ -1057,16 +1057,16 @@
 | 350 |  [paint-github](https://github.com/muan/paint-github) | [WebExtension] Draw your GitHub comment. | muan | 413 |
 | 351 |  [redux-saga-thunk](https://github.com/diegohaz/redux-saga-thunk) | Dispatching an action handled by redux-saga returns promise | diegohaz | 221 |
 | 352 |  [MQTTBox](https://github.com/workswithweb/MQTTBox) | MQTT Apps for Chrome, Linux, MAC, Web and Windows | workswithweb | 380 |
-| 353 |  [privacybadger](https://github.com/EFForg/privacybadger) | Privacy Badger is a browser extension made by EFF to stop companies from spying on you online | EFForg | 3922 |
+| 353 |  [privacybadger](https://github.com/EFForg/privacybadger) | Privacy Badger is a browser extension made by EFF to stop companies from spying on you online | EFForg | 3923 |
 | 354 |  [react-interactive-paycard](https://github.com/jasminmif/react-interactive-paycard) | Interactive React Paycard | jasminmif | 2198 |
 | 355 |  [react-adaptive-hooks](https://github.com/GoogleChromeLabs/react-adaptive-hooks) | Deliver experiences best suited to a user&#39;s device and network constraints | GoogleChromeLabs | 5149 |
-| 356 |  [simple-icons](https://github.com/simple-icons/simple-icons) | SVG icons for popular brands | simple-icons | 26437 |
-| 357 |  [node-red](https://github.com/node-red/node-red) | Low-code programming for event-driven applications | node-red | 24044 |
+| 356 |  [simple-icons](https://github.com/simple-icons/simple-icons) | SVG icons for popular brands | simple-icons | 26440 |
+| 357 |  [node-red](https://github.com/node-red/node-red) | Low-code programming for event-driven applications | node-red | 24046 |
 | 358 |  [proxyquire](https://github.com/thlorenz/proxyquire) | 🔮 Proxies nodejs require in order to allow overriding dependencies during testing. | thlorenz | 2740 |
-| 359 |  [nodemon](https://github.com/remy/nodemon) | Monitor for any changes in your node.js application and automatically restart the server - perfect for development | remy | 26653 |
+| 359 |  [nodemon](https://github.com/remy/nodemon) | Monitor for any changes in your node.js application and automatically restart the server - perfect for development | remy | 26652 |
 | 360 |  [uptime](https://github.com/srt32/uptime) | GitHub Action to check the status of endpoints | srt32 | 34 |
-| 361 |  [rollup](https://github.com/rollup/rollup) | Next-generation ES module bundler | rollup | 26348 |
-| 362 |  [metro](https://github.com/react/metro) | 🚇 The JavaScript bundler for React Native | react | 5669 |
+| 361 |  [rollup](https://github.com/rollup/rollup) | Next-generation ES module bundler | rollup | 26336 |
+| 362 |  [metro](https://github.com/react/metro) | 🚇 The JavaScript bundler for React Native | react | 5670 |
 | 363 |  [styled-system](https://github.com/styled-system/styled-system) | ⬢ Style props for rapid UI development | styled-system | 7853 |
 | 364 |  [blingblingjs](https://github.com/argyleink/blingblingjs) | 💲 Micro-library of shorthands for DOM selection, events, and attribute manipulation | argyleink | 236 |
 | 365 |  [Instagram](https://github.com/EvanBacon/Instagram) | A universal instagram clone built with Expo | EvanBacon | 302 |
@@ -1074,15 +1074,15 @@
 | 367 |  [generator-web-extension](https://github.com/webextension-toolbox/generator-web-extension) | Advanced WebExtension generator that creates everything you need to get started with cross-browser web-extension development. | webextension-toolbox | 318 |
 | 368 |  [intergram](https://github.com/idoco/intergram) | Free live chat widget linked to your Telegram messenger | idoco | 1415 |
 | 369 |  [cannon.js](https://github.com/schteppe/cannon.js) | A lightweight 3D physics engine written in JavaScript. | schteppe | 5015 |
-| 370 |  [folio-2019](https://github.com/brunosimon/folio-2019) |  | brunosimon | 4749 |
-| 371 |  [dotenv](https://github.com/motdotla/dotenv) | Loads environment variables from .env for nodejs projects. | motdotla | 20588 |
-| 372 |  [hackathon-starter](https://github.com/sahat/hackathon-starter) | A boilerplate for Node.js web applications | sahat | 35265 |
+| 370 |  [folio-2019](https://github.com/brunosimon/folio-2019) |  | brunosimon | 4750 |
+| 371 |  [dotenv](https://github.com/motdotla/dotenv) | Loads environment variables from .env for nodejs projects. | motdotla | 20589 |
+| 372 |  [hackathon-starter](https://github.com/sahat/hackathon-starter) | A boilerplate for Node.js web applications | sahat | 35268 |
 | 373 |  [slackin](https://github.com/rauchg/slackin) | Public Slack organizations made easy | rauchg | 6486 |
 | 374 |  [pify](https://github.com/sindresorhus/pify) | Promisify a callback-style function | sindresorhus | 1503 |
 | 375 |  [friendly-words](https://github.com/glitchdotcom/friendly-words) | The Glitch word list, packaged into an NPM module for easy use. | glitchdotcom | 340 |
-| 376 |  [prompts](https://github.com/terkelg/prompts) | ❯ Lightweight, beautiful and user-friendly interactive prompts | terkelg | 9309 |
-| 377 |  [react-color](https://github.com/casesandberg/react-color) | :art: Color Pickers from Sketch, Photoshop, Chrome, Github, Twitter &amp; more | casesandberg | 12329 |
-| 378 |  [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | The best design tools and plugins for everything 👉 | goabstract | 42358 |
+| 376 |  [prompts](https://github.com/terkelg/prompts) | ❯ Lightweight, beautiful and user-friendly interactive prompts | terkelg | 9308 |
+| 377 |  [react-color](https://github.com/casesandberg/react-color) | :art: Color Pickers from Sketch, Photoshop, Chrome, Github, Twitter &amp; more | casesandberg | 12328 |
+| 378 |  [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | The best design tools and plugins for everything 👉 | goabstract | 42368 |
 | 379 |  [web-ext](https://github.com/mozilla/web-ext) | A command line tool to help build, run, and test web extensions | mozilla | 3163 |
 | 380 |  [wext-manifest](https://github.com/LinusU/wext-manifest) | Web Extensions polyfill for the `manifest.json` API | LinusU | 4 |
 | 381 |  [mobile-first-animation](https://github.com/aholachek/mobile-first-animation) | Gesture-driven animation on the mobile web (React Conf 2019) | aholachek | 2064 |
@@ -1091,15 +1091,15 @@
 | 384 |  [terminal-image](https://github.com/sindresorhus/terminal-image) | Display images in the terminal | sindresorhus | 1133 |
 | 385 |  [fastdom](https://github.com/wilsonpage/fastdom) | Eliminates layout thrashing by batching DOM measurement and mutation tasks | wilsonpage | 6911 |
 | 386 |  [react-typical](https://github.com/catalinmiron/react-typical) | React typing animation in ~400 bytes 🐡 of JavaScript. | catalinmiron | 988 |
-| 387 |  [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings | trekhleb | 196800 |
-| 388 |  [chrome-extension-boilerplate-react](https://github.com/lxieyang/chrome-extension-boilerplate-react) | A Chrome Extensions boilerplate using React 18 and Webpack 5. | lxieyang | 3913 |
+| 387 |  [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings | trekhleb | 196790 |
+| 388 |  [chrome-extension-boilerplate-react](https://github.com/lxieyang/chrome-extension-boilerplate-react) | A Chrome Extensions boilerplate using React 18 and Webpack 5. | lxieyang | 3911 |
 | 389 |  [keystone-handlebars-starter](https://github.com/abhijithvijayan/keystone-handlebars-starter) | Keystone Handlebars Express Starter | abhijithvijayan | 3 |
 | 390 |  [objection.js](https://github.com/Vincit/objection.js) | An SQL-friendly ORM for Node.js | Vincit | 7333 |
 | 391 |  [waterline](https://github.com/balderdashy/waterline) | An adapter-based ORM for Node.js  with support for mysql, mongo, postgres, mssql (SQL Server), and more | balderdashy | 5376 |
 | 392 |  [bookshelf](https://github.com/bookshelf/bookshelf) | A simple Node.js ORM for PostgreSQL, MySQL and SQLite3 built on top of Knex.js | bookshelf | 6338 |
-| 393 |  [mysql](https://github.com/mysqljs/mysql) | A pure node.js JavaScript Client implementing the MySQL protocol. | mysqljs | 18598 |
-| 394 |  [node-postgres](https://github.com/brianc/node-postgres) | PostgreSQL client for node.js. | brianc | 13266 |
-| 395 |  [knex](https://github.com/knex/knex) | A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use. | knex | 20323 |
+| 393 |  [mysql](https://github.com/mysqljs/mysql) | A pure node.js JavaScript Client implementing the MySQL protocol. | mysqljs | 18597 |
+| 394 |  [node-postgres](https://github.com/brianc/node-postgres) | PostgreSQL client for node.js. | brianc | 13267 |
+| 395 |  [knex](https://github.com/knex/knex) | A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use. | knex | 20324 |
 | 396 |  [inferno](https://github.com/infernojs/inferno) | :fire: An extremely fast, React-like JavaScript library for building modern user interfaces | infernojs | 16457 |
 | 397 |  [scrollbounce](https://github.com/aholachek/scrollbounce) | Add a subtle bounce effect on mobile when the user scrolls (WIP) | aholachek | 18 |
 | 398 |  [dailyhack](https://github.com/mddanishyusuf/dailyhack) | 🐱‍💻 Tiny Tiny Hacks we use in our daily life. | mddanishyusuf | 150 |
@@ -1109,17 +1109,17 @@
 | 402 |  [nothing-private](https://github.com/gautamkrishnar/nothing-private) | Do you think you are safe using private browsing or incognito mode?. :smile: :imp: This will prove that you&#39;re wrong.   Previously hosted at nothingprivate.ml | gautamkrishnar | 2287 |
 | 403 |  [relative-time-format](https://github.com/catamphetamine/relative-time-format) | A convenient `Intl.RelativeTimeFormat` polyfill | catamphetamine | 62 |
 | 404 |  [node-heapdump](https://github.com/bnoordhuis/node-heapdump) | Make a dump of the V8 heap for later inspection. | bnoordhuis | 2542 |
-| 405 |  [rest-api-nodejs-mongodb](https://github.com/maitraysuthar/rest-api-nodejs-mongodb) | A boilerplate for REST API Development with  Node.js, Express, and MongoDB | maitraysuthar | 1181 |
+| 405 |  [rest-api-nodejs-mongodb](https://github.com/maitraysuthar/rest-api-nodejs-mongodb) | A boilerplate for REST API Development with  Node.js, Express, and MongoDB | maitraysuthar | 1180 |
 | 406 |  [tinydate](https://github.com/lukeed/tinydate) | A tiny (349B) reusable date formatter. Extremely fast! | lukeed | 1067 |
 | 407 |  [Resemble.js](https://github.com/rsmbl/Resemble.js) | Image analysis and comparison | rsmbl | 4607 |
-| 408 |  [standard](https://github.com/standard/standard) | 🌟 JavaScript Style Guide, with linter &amp; automatic code fixer | standard | 29432 |
+| 408 |  [standard](https://github.com/standard/standard) | 🌟 JavaScript Style Guide, with linter &amp; automatic code fixer | standard | 29433 |
 | 409 |  [moon](https://github.com/kbrsh/moon) | 🌙 The minimal &amp; fast library for functional user interfaces | kbrsh | 5939 |
 | 410 |  [lozad.js](https://github.com/ApoorvSaxena/lozad.js) | 🔥  Highly performant, light ~1kb and configurable lazy loader in pure JS with no dependencies for responsive images, iframes and more | ApoorvSaxena | 7479 |
 | 411 |  [react-testing-examples](https://github.com/ovidiuch/react-testing-examples) | Searchable library of React testing examples | ovidiuch | 381 |
-| 412 |  [codimd](https://github.com/hackmdio/codimd) | CodiMD - Realtime collaborative markdown notes on all platforms. | hackmdio | 10164 |
+| 412 |  [codimd](https://github.com/hackmdio/codimd) | CodiMD - Realtime collaborative markdown notes on all platforms. | hackmdio | 10166 |
 | 413 |  [shipjs](https://github.com/algolia/shipjs) | Take control of what is going to be your next release. | algolia | 774 |
 | 414 |  [capture-website-cli](https://github.com/sindresorhus/capture-website-cli) | Capture screenshots of websites from the command-line | sindresorhus | 856 |
-| 415 |  [localForage](https://github.com/localForage/localForage) | 💾 Offline storage, improved. Wraps IndexedDB, WebSQL, or localStorage using a simple but powerful API. | localForage | 25786 |
+| 415 |  [localForage](https://github.com/localForage/localForage) | 💾 Offline storage, improved. Wraps IndexedDB, WebSQL, or localStorage using a simple but powerful API. | localForage | 25787 |
 | 416 |  [next-images](https://github.com/twopluszero/next-images) | Import images in Next.js (supports jpg, jpeg, svg, png and gif images) | twopluszero | 947 |
 | 417 |  [eslint-plugin-unicorn](https://github.com/sindresorhus/eslint-plugin-unicorn) | More than 300 powerful ESLint rules | sindresorhus | 5309 |
 | 418 |  [style-dictionary](https://github.com/style-dictionary/style-dictionary) | A build system for creating cross-platform styles. | style-dictionary | 4967 |
@@ -1130,28 +1130,28 @@
 | 423 |  [hacktoberfest-website-2019](https://github.com/ceadoor/hacktoberfest-website-2019) | Website for Hacktoberfest event of 2019 powered by TRACE | ceadoor | 8 |
 | 424 |  [spotivy](https://github.com/danguilherme/spotivy) | :musical_score: Download music videos from Spotify playlists | danguilherme | 83 |
 | 425 |  [winston](https://github.com/winstonjs/winston) | A logger for just about everything. | winstonjs | 24520 |
-| 426 |  [semantic-release](https://github.com/semantic-release/semantic-release) | 📦🚀 Fully automated version management and package publishing | semantic-release | 24254 |
+| 426 |  [semantic-release](https://github.com/semantic-release/semantic-release) | 📦🚀 Fully automated version management and package publishing | semantic-release | 24258 |
 | 427 |  [NetSpeed](https://github.com/hedayaty/NetSpeed) | An extension for gnome 3 to show internet speed | hedayaty | 269 |
 | 428 |  [gnome-shell-extension-blyr](https://github.com/yozoon/gnome-shell-extension-blyr) | Apply a Blur Effect to GNOME Shell UI elements | yozoon | 222 |
 | 429 |  [app](https://github.com/all-contributors/app) | 🤖 A GitHub App to automate acknowledging contributors to your open source projects | all-contributors | 645 |
 | 430 |  [terser](https://github.com/terser/terser) | 🗜 JavaScript parser, mangler and compressor toolkit for ES6+ | terser | 9379 |
-| 431 |  [svgo](https://github.com/svg/svgo) | SVG Optimizer for Node.js and CLI. ⚙️ | svg | 22899 |
+| 431 |  [svgo](https://github.com/svg/svgo) | SVG Optimizer for Node.js and CLI. ⚙️ | svg | 22900 |
 | 432 |  [figures](https://github.com/sindresorhus/figures) | Unicode symbols with fallbacks for older terminals | sindresorhus | 633 |
 | 433 |  [csswand](https://github.com/oliver-gomes/csswand) | 🎨✨ Hover your wand and use your magic spell to copy beautiful css | oliver-gomes | 1165 |
-| 434 |  [html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | A professional front-end template for building fast, robust, and adaptable web apps or sites. | h5bp | 57733 |
+| 434 |  [html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | A professional front-end template for building fast, robust, and adaptable web apps or sites. | h5bp | 57735 |
 | 435 |  [dot-object](https://github.com/rhalff/dot-object) | Transform json objects using dot notation | rhalff | 476 |
-| 436 |  [jsonata](https://github.com/jsonata-js/jsonata) | JSONata query and transformation language - http://jsonata.org | jsonata-js | 2716 |
-| 437 |  [reveal.js](https://github.com/hakimel/reveal.js) | The HTML Presentation Framework | hakimel | 72833 |
+| 436 |  [jsonata](https://github.com/jsonata-js/jsonata) | JSONata query and transformation language - http://jsonata.org | jsonata-js | 2718 |
+| 437 |  [reveal.js](https://github.com/hakimel/reveal.js) | The HTML Presentation Framework | hakimel | 72836 |
 | 438 |  [eslint-template-visitor](https://github.com/futpib/eslint-template-visitor) | Simplify eslint rules by visiting templates | futpib | 19 |
 | 439 |  [remix](https://github.com/remix-project-org/remix) | This has been moved to https://github.com/ethereum/remix-project | remix-project-org | 1164 |
 | 440 |  [trash-cli](https://github.com/sindresorhus/trash-cli) | Move files and folders to the trash | sindresorhus | 1421 |
-| 441 |  [automerge-classic](https://github.com/automerge/automerge-classic) | A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically. | automerge | 14679 |
+| 441 |  [automerge-classic](https://github.com/automerge/automerge-classic) | A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically. | automerge | 14680 |
 | 442 |  [fallback-image](https://github.com/binance-academy/fallback-image) | Display a fallback while an image is loading | binance-academy | 6 |
 | 443 |  [rehype-react](https://github.com/rehypejs/rehype-react) | plugin to transform to preact, react, vue, etc | rehypejs | 437 |
 | 444 |  [action-tmate](https://github.com/mxschmitt/action-tmate) | Debug your GitHub Actions via SSH by using tmate to get access to the runner system itself. | mxschmitt | 3598 |
-| 445 |  [lottie-web](https://github.com/airbnb/lottie-web) | Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ | airbnb | 33524 |
+| 445 |  [lottie-web](https://github.com/airbnb/lottie-web) | Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ | airbnb | 33541 |
 | 446 |  [scrollreveal](https://github.com/jlmakes/scrollreveal) | Animate elements as they scroll into view. | jlmakes | 22472 |
-| 447 |  [GSAP](https://github.com/greensock/GSAP) | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin. | greensock | 33275 |
+| 447 |  [GSAP](https://github.com/greensock/GSAP) | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin. | greensock | 33367 |
 | 448 |  [fullstackopen-2019.github.io](https://github.com/fullstackopen-2019/fullstackopen-2019.github.io) |  | fullstackopen-2019 | 341 |
 | 449 |  [expense-app-frontend](https://github.com/prvnbist/expense-app-frontend) | An Expense Management App made with React, GraphQL, MongoDB etc. | prvnbist | 17 |
 | 450 |  [prepack](https://github.com/facebookarchive/prepack) | A JavaScript bundle optimizer. | facebookarchive | 14085 |
@@ -1159,7 +1159,7 @@
 | 452 |  [pookalam](https://github.com/devpranoy/pookalam) | pookalam.ai | devpranoy | 4 |
 | 453 |  [react-infinite-calendar](https://github.com/clauderic/react-infinite-calendar) | ✨ Infinite scrolling date-picker built with React, with localization, range selection, themes, keyboard support, and more. | clauderic | 4014 |
 | 454 |  [react-sortable-hoc](https://github.com/clauderic/react-sortable-hoc) | A set of higher-order components to turn any list into an animated, accessible and touch-friendly sortable list✌️ | clauderic | 10872 |
-| 455 |  [serverless](https://github.com/serverless/serverless) | ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services. | serverless | 46931 |
+| 455 |  [serverless](https://github.com/serverless/serverless) | ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services. | serverless | 46929 |
 | 456 |  [js-cookie](https://github.com/js-cookie/js-cookie) | A simple, lightweight JavaScript API for handling cookies, client-side. | js-cookie | 22550 |
 | 457 |  [css-colours-sorted](https://github.com/wesbos/css-colours-sorted) | CSS Colours Sorted By | wesbos | 133 |
 | 458 |  [react-flippy](https://github.com/sbayd/react-flippy) | Flipping Cards for your React Projects. React-Flippy allows you to create flipper event with your content. | sbayd | 305 |
@@ -1169,25 +1169,25 @@
 | 462 |  [gh-got](https://github.com/sindresorhus/gh-got) | Convenience wrapper for Got to interact with the GitHub API | sindresorhus | 177 |
 | 463 |  [doctoc](https://github.com/thlorenz/doctoc) | 📜 Generates table of contents for markdown files inside local git repository. Links are compatible with anchors generated by github or other sites. | thlorenz | 4476 |
 | 464 |  [github-selfies](https://github.com/thieman/github-selfies) | Everything is better with selfies. Yes, even pull requests. Trust me. | thieman | 1205 |
-| 465 |  [yarn](https://github.com/yarnpkg/yarn) | The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm | yarnpkg | 41446 |
+| 465 |  [yarn](https://github.com/yarnpkg/yarn) | The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm | yarnpkg | 41444 |
 | 466 |  [http-errors](https://github.com/jshttp/http-errors) | Create HTTP Errors | jshttp | 1562 |
 | 467 |  [redux-search](https://github.com/bvaughn/redux-search) | Redux bindings for client-side search | bvaughn | 1390 |
 | 468 |  [instagram-api](https://github.com/tanuj101/instagram-api) | Instagram API for public profiles. | tanuj101 | 20 |
 | 469 |  [node-ytdl-core](https://github.com/fent/node-ytdl-core) | YouTube video downloader in javascript. | fent | 4730 |
 | 470 |  [react-vis](https://github.com/uber/react-vis) | Data Visualization Components | uber | 8774 |
-| 471 |  [tippyjs](https://github.com/atomiks/tippyjs) | Tooltip, popover, dropdown, and menu library | atomiks | 12214 |
-| 472 |  [cli](https://github.com/spicetify/cli) | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. | spicetify | 26049 |
+| 471 |  [tippyjs](https://github.com/atomiks/tippyjs) | Tooltip, popover, dropdown, and menu library | atomiks | 12213 |
+| 472 |  [cli](https://github.com/spicetify/cli) | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. | spicetify | 26057 |
 | 473 |  [react-fullstack-graphql](https://github.com/graphql-boilerplates/react-fullstack-graphql) | Starter projects for fullstack applications based on React &amp; GraphQL. | graphql-boilerplates | 1432 |
 | 474 |  [node-graphql-server](https://github.com/graphql-boilerplates/node-graphql-server) | Boilerplate code for scalable, production-ready GraphQL servers | graphql-boilerplates | 778 |
 | 475 |  [git-copy-history](https://github.com/pfrankov/git-copy-history) | Copy commit history from another repository | pfrankov | 166 |
 | 476 |  [pollyjs](https://github.com/Netflix/pollyjs) | Record, Replay, and Stub HTTP Interactions. | Netflix | 10248 |
-| 477 |  [git-history](https://github.com/pomber/git-history) | Quickly browse the history of a file from any git repository | pomber | 13674 |
+| 477 |  [git-history](https://github.com/pomber/git-history) | Quickly browse the history of a file from any git repository | pomber | 13673 |
 | 478 |  [node-cli-boilerplate](https://github.com/sindresorhus/node-cli-boilerplate) | Boilerplate to kickstart creating a Node.js command-line tool | sindresorhus | 256 |
 | 479 |  [node-module-boilerplate](https://github.com/sindresorhus/node-module-boilerplate) | Boilerplate to kickstart creating a Node.js module | sindresorhus | 744 |
 | 480 |  [keystone-next-example](https://github.com/victor36max/keystone-next-example) | Example app of integrating KeystoneJS &amp; Next.js | victor36max | 33 |
 | 481 |  [ava](https://github.com/avajs/ava) | Node.js test runner that lets you develop with confidence 🚀 | avajs | 20821 |
 | 482 |  [pickr](https://github.com/simonwep/pickr) | 🎨 Pickr - A simple, multi-themed, responsive and hackable Color-Picker library. No dependencies, no jQuery. Compatible with all CSS Frameworks e.g. Bootstrap, Materialize. Supports alpha channel, rgba, hsla, hsva and more! | simonwep | 4495 |
-| 483 |  [search-by-image](https://github.com/dessant/search-by-image) | Browser extension for reverse image search, available for Chrome, Edge and Safari | dessant | 3885 |
+| 483 |  [search-by-image](https://github.com/dessant/search-by-image) | Browser extension for reverse image search, available for Chrome, Edge and Safari | dessant | 3887 |
 | 484 |  [NoCoin](https://github.com/keraf/NoCoin) | No Coin is a tiny browser extension aiming to block coin miners such as Coinhive. | keraf | 1569 |
 | 485 |  [netflix-1080p](https://github.com/truedread/netflix-1080p) | Chrome extension to play Netflix in 1080p and 5.1 | truedread | 2734 |
 | 486 |  [react-lifecycle-visualizer](https://github.com/Oblosys/react-lifecycle-visualizer) | Real-time visualizer for React lifecycle methods | Oblosys | 1321 |
@@ -1196,32 +1196,32 @@
 | 489 |  [react-feather](https://github.com/feathericons/react-feather) | React component for Feather icons | feathericons | 1944 |
 | 490 |  [reactivesearch](https://github.com/appbaseio/reactivesearch) | Search UI components for React and Vue | appbaseio | 4922 |
 | 491 |  [react-transition-group](https://github.com/reactjs/react-transition-group) | An easy way to perform animations when a React component enters or leaves the DOM | reactjs | 10206 |
-| 492 |  [anime](https://github.com/juliangarnier/anime) | JavaScript animation engine | juliangarnier | 76653 |
+| 492 |  [anime](https://github.com/juliangarnier/anime) | JavaScript animation engine | juliangarnier | 76712 |
 | 493 |  [dsa.js-data-structures-algorithms-javascript](https://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript) | 🥞Data Structures and Algorithms explained and implemented in JavaScript + eBook | amejiarosario | 7770 |
 | 494 |  [bird-box](https://github.com/matchai/bird-box) | 🐦💬 Update a gist to contain your latest tweet | matchai | 188 |
-| 495 |  [showdown](https://github.com/showdownjs/showdown) | A bidirectional Markdown to HTML to Markdown converter written in Javascript | showdownjs | 14884 |
+| 495 |  [showdown](https://github.com/showdownjs/showdown) | A bidirectional Markdown to HTML to Markdown converter written in Javascript | showdownjs | 14883 |
 | 496 |  [react-devtools-tutorial](https://github.com/bvaughn/react-devtools-tutorial) | Interactive tutorial featuring the React DevTools v4 | bvaughn | 57 |
 | 497 |  [browsersl.ist](https://github.com/browserslist/browsersl.ist) | This website uses Browserslist and Can I Use to display the compatible browsers for a browsers query. | browserslist | 346 |
-| 498 |  [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd) | Beautiful and accessible drag and drop for lists with React | atlassian | 33851 |
+| 498 |  [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd) | Beautiful and accessible drag and drop for lists with React | atlassian | 33848 |
 | 499 |  [lighthousebot](https://github.com/GoogleChromeLabs/lighthousebot) | Run Lighthouse in CI, as a web service, using Docker. Pass/Fail GH pull requests. | GoogleChromeLabs | 2214 |
 | 500 |  [Vara](https://github.com/akzhy/Vara) | Vara is a javascript library that can create text drawing animations | akzhy | 294 |
-| 501 |  [eslint](https://github.com/eslint/eslint) | Find and fix problems in your JavaScript code. | eslint | 27839 |
+| 501 |  [eslint](https://github.com/eslint/eslint) | Find and fix problems in your JavaScript code. | eslint | 27826 |
 | 502 |  [cessie](https://github.com/bjarneo/cessie) | Transpile your CSS bundle to support CSS variables, calc, and future CSS for legacy browsers. | bjarneo | 79 |
 | 503 |  [remark-lint-no-dead-urls](https://github.com/remarkjs/remark-lint-no-dead-urls) | lint rule to warn when URLs are dead | remarkjs | 83 |
 | 504 |  [bundlesize](https://github.com/siddharthkp/bundlesize) | Keep your bundle size in check | siddharthkp | 4459 |
-| 505 |  [up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net) | This is a list of projects which have curated tasks specifically for new contributors. These issues are a great way to get started with a project, or to help share the load of working on open source projects. Jump in! | up-for-grabs | 6050 |
+| 505 |  [up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net) | This is a list of projects which have curated tasks specifically for new contributors. These issues are a great way to get started with a project, or to help share the load of working on open source projects. Jump in! | up-for-grabs | 6053 |
 | 506 |  [node-gh-polyglot](https://github.com/IonicaBizau/node-gh-polyglot) | 🗣️ Get language stats about GitHub users and repos. | IonicaBizau | 79 |
-| 507 |  [Chart.js](https://github.com/chartjs/Chart.js) | Simple HTML5 Charts using the &amp;lt;canvas&amp;gt; tag | chartjs | 67929 |
-| 508 |  [react-flip-move](https://github.com/joshwcomeau/react-flip-move) | Effortless animation between DOM changes (eg. list reordering) using the FLIP technique. | joshwcomeau | 4136 |
+| 507 |  [Chart.js](https://github.com/chartjs/Chart.js) | Simple HTML5 Charts using the &amp;lt;canvas&amp;gt; tag | chartjs | 67925 |
+| 508 |  [react-flip-move](https://github.com/joshwcomeau/react-flip-move) | Effortless animation between DOM changes (eg. list reordering) using the FLIP technique. | joshwcomeau | 4137 |
 | 509 |  [feathers-localstorage](https://github.com/feathersjs-ecosystem/feathers-localstorage) | A client side service based on feathers-memory that persists to LocalStorage | feathersjs-ecosystem | 38 |
 | 510 |  [feathers-mongoose](https://github.com/feathersjs-ecosystem/feathers-mongoose) | Easily create a Mongoose Service for Feathersjs. | feathersjs-ecosystem | 190 |
 | 511 |  [react-native-loader](https://github.com/mohebifar/react-native-loader) | A collection of animated spinners for React Native | mohebifar | 391 |
 | 512 |  [grafgiti](https://github.com/mohebifar/grafgiti) | Vandalize your github contributions wall. | mohebifar | 415 |
-| 513 |  [lebab](https://github.com/lebab/lebab) | Turn your ES5 code into readable ES6. Lebab does the opposite of what Babel does. | lebab | 5625 |
+| 513 |  [lebab](https://github.com/lebab/lebab) | Turn your ES5 code into readable ES6. Lebab does the opposite of what Babel does. | lebab | 5626 |
 | 514 |  [connected-react-router](https://github.com/supasate/connected-react-router) | A Redux binding for React Router v4 | supasate | 4675 |
 | 515 |  [racket](https://github.com/mohebifar/racket) | A complete starting app for developing universal React/Redux web apps with generators, best practices and more | mohebifar | 290 |
 | 516 |  [styled-media-query](https://github.com/morajabi/styled-media-query) | 💅💍  Better media queries for styled-component | morajabi | 1306 |
-| 517 |  [github-do-not-ban-us](https://github.com/1995parham/github-do-not-ban-us) | GitHub do not ban us from open source world :iran: | 1995parham | 11735 |
+| 517 |  [github-do-not-ban-us](https://github.com/1995parham/github-do-not-ban-us) | GitHub do not ban us from open source world :iran: | 1995parham | 11736 |
 | 518 |  [node-icmp](https://github.com/quantumsheep/node-icmp) | Internet Control Message Protocol in Node | quantumsheep | 39 |
 | 519 |  [history](https://github.com/remix-run/history) | Manage session history with JavaScript | remix-run | 8282 |
 | 520 |  [webext-redux](https://github.com/tshaddix/webext-redux) | A set of utilities for building Redux applications in Web Extensions. | tshaddix | 1232 |
@@ -1232,21 +1232,21 @@
 | 525 |  [react-rendering-strategies](https://github.com/midudev/react-rendering-strategies) | Improve your React ⚛️ app performance by using Dynamic Rendering, Progressive Rendering or Static Rendering | midudev | 330 |
 | 526 |  [node-authy](https://github.com/evilpacket/node-authy) | authy.com api client for node.js | evilpacket | 97 |
 | 527 |  [2fa](https://github.com/simontabor/2fa) | Node.js TOTP + HOTP library, with nice utilities for handing 2FA | simontabor | 169 |
-| 528 |  [jsPDF](https://github.com/parallax/jsPDF) | Client-side JavaScript PDF generation for everyone. | parallax | 31313 |
+| 528 |  [jsPDF](https://github.com/parallax/jsPDF) | Client-side JavaScript PDF generation for everyone. | parallax | 31312 |
 | 529 |  [forever](https://github.com/foreversd/forever) | A simple CLI tool for ensuring that a given script runs continuously (i.e. forever) | foreversd | 13808 |
 | 530 |  [react-ink](https://github.com/vigetlabs/react-ink) | A React component for adding material design style ink | vigetlabs | 321 |
-| 531 |  [marked](https://github.com/markedjs/marked) | A markdown parser and compiler. Built for speed. | markedjs | 37387 |
+| 531 |  [marked](https://github.com/markedjs/marked) | A markdown parser and compiler. Built for speed. | markedjs | 37393 |
 | 532 |  [beaker](https://github.com/beakerbrowser/beaker) | An experimental peer-to-peer Web browser | beakerbrowser | 6724 |
-| 533 |  [the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | :snowman: Possibly the smallest compiler ever | jamiebuilds | 28542 |
+| 533 |  [the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | :snowman: Possibly the smallest compiler ever | jamiebuilds | 28543 |
 | 534 |  [microbundle](https://github.com/developit/microbundle) | 📦 Zero-configuration bundler for tiny modules. | developit | 8213 |
 | 535 |  [rebass](https://github.com/rebassjs/rebass) | :atom_symbol: React primitive UI components built with styled-system. | rebassjs | 7901 |
-| 536 |  [swag-for-dev](https://github.com/swapagarwal/swag-for-dev) | 😎 swag opportunities for developers | swapagarwal | 4411 |
+| 536 |  [swag-for-dev](https://github.com/swapagarwal/swag-for-dev) | 😎 swag opportunities for developers | swapagarwal | 4412 |
 | 537 |  [randombytes](https://github.com/browserify/randombytes) | random bytes from browserify stand alone | browserify | 103 |
 | 538 |  [neo4j-graphql-js](https://github.com/neo4j-graphql/neo4j-graphql-js) | NOTE: This project is no longer actively maintained. Please consider using the official Neo4j GraphQL Library (linked in README). | neo4j-graphql | 602 |
 | 539 |  [Advanced-React](https://github.com/wesbos/Advanced-React) | Starter Files and Solutions for Full Stack Advanced React and GraphQL | wesbos | 3551 |
 | 540 |  [testcafe](https://github.com/DevExpress/testcafe) | A Node.js tool to automate end-to-end web testing. | DevExpress | 9891 |
-| 541 |  [svelte](https://github.com/sveltejs/svelte) | web development for the rest of us | sveltejs | 90523 |
-| 542 |  [terminalizer](https://github.com/faressoft/terminalizer) | 🦄 Record your terminal and generate animated gif images or share a web player | faressoft | 16172 |
+| 541 |  [svelte](https://github.com/sveltejs/svelte) | web development for the rest of us | sveltejs | 90550 |
+| 542 |  [terminalizer](https://github.com/faressoft/terminalizer) | 🦄 Record your terminal and generate animated gif images or share a web player | faressoft | 16173 |
 | 543 |  [react-markdown](https://github.com/remarkjs/react-markdown) | Markdown component for React | remarkjs | 15959 |
 | 544 |  [create-react-library](https://github.com/transitive-bullshit/create-react-library) | CLI for creating reusable react libraries. | transitive-bullshit | 4742 |
 | 545 |  [LaneChange](https://github.com/xaphod/LaneChange) | An Android &amp; iOS app that reports mobility issues to your city | xaphod | 59 |
@@ -1258,17 +1258,17 @@
 | 551 |  [thinbus-srp-npm](https://github.com/simbo1905/thinbus-srp-npm) | This package provides a Javascript Secure Remote Password SRP SRP6a implementation for web browsers to perform a zero-knowledge proof-of-password to a web server. | simbo1905 | 106 |
 | 552 |  [fast-srp](https://github.com/zarmack/fast-srp) | Pure NodeJS SRP implementation | zarmack | 8 |
 | 553 |  [jsencrypt](https://github.com/travist/jsencrypt) | A tiny (18.5 kB gzip), zero-dependency, Javascript library to perform OpenSSL RSA Encryption, Decryption, and Key Generation. | travist | 6802 |
-| 554 |  [v4](https://github.com/bchiang7/v4) | Fourth iteration of my personal website built with Gatsby | bchiang7 | 8296 |
+| 554 |  [v4](https://github.com/bchiang7/v4) | Fourth iteration of my personal website built with Gatsby | bchiang7 | 8295 |
 | 555 |  [fast-sha256-js](https://github.com/dchest/fast-sha256-js) | SHA-256, HMAC, HKDF and PBKDF2 implementation for JavaScript/TypeScript with typed arrays for modern browsers and Node.js | dchest | 138 |
 | 556 |  [webext-storage-cache](https://github.com/fregante/webext-storage-cache) | Cache values in your Web Extension and clear them on expiration. Also includes a memoize-like API to cache any function results automatically | fregante | 84 |
-| 557 |  [crypto-js](https://github.com/brix/crypto-js) | JavaScript library of crypto standards. | brix | 16386 |
+| 557 |  [crypto-js](https://github.com/brix/crypto-js) | JavaScript library of crypto standards. | brix | 16385 |
 | 558 |  [readme-md-generator](https://github.com/kefranabg/readme-md-generator) | 📄 CLI that generates beautiful README.md files | kefranabg | 11134 |
-| 559 |  [immer](https://github.com/immerjs/immer) | Create the next immutable state by mutating the current one | immerjs | 28994 |
+| 559 |  [immer](https://github.com/immerjs/immer) | Create the next immutable state by mutating the current one | immerjs | 28995 |
 | 560 |  [hash.js](https://github.com/indutny/hash.js) | Hash functions in pure javascript | indutny | 322 |
 | 561 |  [bcrypt.js](https://github.com/dcodeIO/bcrypt.js) | Optimized bcrypt in JavaScript with zero dependencies, with TypeScript support. | dcodeIO | 3796 |
-| 562 |  [forge](https://github.com/digitalbazaar/forge) | A native implementation of TLS in Javascript and tools to write crypto-based and network-heavy webapps | digitalbazaar | 5363 |
+| 562 |  [forge](https://github.com/digitalbazaar/forge) | A native implementation of TLS in Javascript and tools to write crypto-based and network-heavy webapps | digitalbazaar | 5365 |
 | 563 |  [eventemitter3](https://github.com/primus/eventemitter3) | EventEmitter3 - Because there&#39;s also a number 2. And we&#39;re faster. | primus | 3533 |
-| 564 |  [Fuse](https://github.com/krisk/Fuse) | Lightweight fuzzy-search, in JavaScript | krisk | 20570 |
+| 564 |  [Fuse](https://github.com/krisk/Fuse) | Lightweight fuzzy-search, in JavaScript | krisk | 20572 |
 | 565 |  [node-verror](https://github.com/TritonDataCenter/node-verror) | Rich JavaScript errors | TritonDataCenter | 1189 |
 | 566 |  [url-join](https://github.com/jfromaniello/url-join) | Join all arguments together and normalize the resulting url. | jfromaniello | 370 |
 | 567 |  [string-hash](https://github.com/darkskyapp/string-hash) | Fast string hashing function for Node.JS. | darkskyapp | 306 |
@@ -1281,7 +1281,7 @@
 | 574 |  [react-infinite-scroller](https://github.com/danbovey/react-infinite-scroller) | ⏬ Infinite scroll component for React in ES6 | danbovey | 3286 |
 | 575 |  [good-first-issue](https://github.com/cutenode/good-first-issue) | 🖥 CLI for finding good first issues | cutenode | 846 |
 | 576 |  [react-dates](https://github.com/react-dates/react-dates) | An easily internationalizable, mobile-friendly datepicker library for the web | react-dates | 12152 |
-| 577 |  [form](https://github.com/react-component/form) | React High Order Form Component(web &amp; react-native) | react-component | 1805 |
+| 577 |  [form](https://github.com/react-component/form) | React High Order Form Component(web &amp; react-native) | react-component | 1804 |
 | 578 |  [rich-text-to-jsx](https://github.com/connor-baer/rich-text-to-jsx) | 📄 Opinionated JSX renderer for the Contentful rich text field type. | connor-baer | 53 |
 | 579 |  [crop-github-images-cli](https://github.com/mathdroid/crop-github-images-cli) | Crop image/gif into swag for your Github profile | mathdroid | 458 |
 | 580 |  [react-detect-offline](https://github.com/cwise89/react-detect-offline) | Offline and Online components for React | cwise89 | 1274 |
@@ -1294,20 +1294,20 @@
 | 587 |  [twit](https://github.com/ttezel/twit) | Twitter API Client for node (REST &amp; Streaming API) | ttezel | 4276 |
 | 588 |  [mustache.js](https://github.com/janl/mustache.js) | Minimal templating with {{mustaches}} in JavaScript | janl | 16720 |
 | 589 |  [node-csv](https://github.com/adaltas/node-csv) | Full featured CSV parser with simple api and tested against large datasets. | adaltas | 4293 |
-| 590 |  [generate-password](https://github.com/brendanashworth/generate-password) | NodeJS library for generating cryptographically-secure passwords. | brendanashworth | 358 |
+| 590 |  [generate-password](https://github.com/brendanashworth/generate-password) | NodeJS library for generating cryptographically-secure passwords. | brendanashworth | 359 |
 | 591 |  [react-hooks-by-example](https://github.com/Lemoncode/react-hooks-by-example) | The goal of this project is to provide a set of react hooks step by step guided examples, coverting from starter scenarios to advanced topics. | Lemoncode | 364 |
 | 592 |  [react-snap](https://github.com/stereobooster/react-snap) | 👻 Zero-configuration framework-agnostic static prerendering for SPAs | stereobooster | 5118 |
 | 593 |  [react-redux-universal-hot-example](https://github.com/bertho-zero/react-redux-universal-hot-example) | A starter boilerplate for a universal webapp using react, redux, express and feathers | bertho-zero | 626 |
-| 594 |  [react-helmet](https://github.com/nfl/react-helmet) | A document head manager for React | nfl | 17421 |
+| 594 |  [react-helmet](https://github.com/nfl/react-helmet) | A document head manager for React | nfl | 17420 |
 | 595 |  [ducks-modular-redux](https://github.com/erikras/ducks-modular-redux) | A proposal for bundling reducers, action types and actions when using Redux | erikras | 9519 |
-| 596 |  [create-react-app](https://github.com/react/create-react-app) | Set up a modern web app by running one command. | react | 103176 |
+| 596 |  [create-react-app](https://github.com/react/create-react-app) | Set up a modern web app by running one command. | react | 103171 |
 | 597 |  [redux-saga](https://github.com/redux-saga/redux-saga) | An alternative side effect model for Redux apps | redux-saga | 22390 |
 | 598 |  [mongodb-driver-examples](https://github.com/mongolab/mongodb-driver-examples) | A repository of MongoDB examples in several languages. | mongolab | 271 |
 | 599 |  [envinfo](https://github.com/tabrindle/envinfo) | Generate a report about your development environment for debugging and issue reporting | tabrindle | 797 |
 | 600 |  [brackets](https://github.com/adobe/brackets) | An open source code editor for the web, written in JavaScript, HTML and CSS. | adobe | 32939 |
 | 601 |  [cors](https://github.com/expressjs/cors) | Node.js CORS middleware | expressjs | 6200 |
 | 602 |  [glicky](https://github.com/alex-saunders/glicky) | 🐭 An In-browser User Interface For JavaScript Development Workflows | alex-saunders | 818 |
-| 603 |  [express](https://github.com/expressjs/express) | Fast, unopinionated, minimalist web framework for node. | expressjs | 69956 |
+| 603 |  [express](https://github.com/expressjs/express) | Fast, unopinionated, minimalist web framework for node. | expressjs | 69957 |
 | 604 |  [hyper-site](https://github.com/vercel/hyper-site) | The official website for the Hyper terminal | vercel | 463 |
 | 605 |  [medium-to-own-blog](https://github.com/mathieudutour/medium-to-own-blog) | Switch from Medium to your own blog in a few minutes | mathieudutour | 2995 |
 | 606 |  [elix](https://github.com/elix/elix) | High-quality, customizable web components for common user interface patterns | elix | 836 |
@@ -1317,26 +1317,26 @@
 | 610 |  [react-native-loading-placeholder](https://github.com/zeljkoX/react-native-loading-placeholder) | React Native Loading Placeholder | zeljkoX | 176 |
 | 611 |  [react-native-slideshow](https://github.com/haqiqiw/react-native-slideshow) | A quick and easy slideshow for react native. | haqiqiw | 80 |
 | 612 |  [rn-fetch-blob](https://github.com/joltup/rn-fetch-blob) | A project committed to making file access and data transfer easier, efficient for React Native developers. | joltup | 2844 |
-| 613 |  [react-native-swiper](https://github.com/leecade/react-native-swiper) | The best Swiper component for React Native. | leecade | 10471 |
-| 614 |  [localtunnel](https://github.com/localtunnel/localtunnel) | expose yourself | localtunnel | 22508 |
+| 613 |  [react-native-swiper](https://github.com/leecade/react-native-swiper) | The best Swiper component for React Native. | leecade | 10472 |
+| 614 |  [localtunnel](https://github.com/localtunnel/localtunnel) | expose yourself | localtunnel | 22506 |
 | 615 |  [react-redux-firebase](https://github.com/prescottprue/react-redux-firebase) | Redux bindings for Firebase. Includes React Hooks and Higher Order Components. | prescottprue | 2525 |
 | 616 |  [re-base](https://github.com/tylermcginnis/re-base) | :fire: A Relay inspired library for building React.js + Firebase applications. :fire: | tylermcginnis | 2096 |
-| 617 |  [core-js](https://github.com/zloirock/core-js) | Standard Library | zloirock | 25509 |
+| 617 |  [core-js](https://github.com/zloirock/core-js) | Standard Library | zloirock | 25508 |
 | 618 |  [instant.page](https://github.com/instantpage/instant.page) | Make your site’s pages instant in 1 minute and improve your conversion rate by 1% | instantpage | 6222 |
 | 619 |  [clipboard-cli](https://github.com/sindresorhus/clipboard-cli) | Access the system clipboard (copy/paste) | sindresorhus | 511 |
-| 620 |  [2048](https://github.com/gabrielecirulli/2048) | The source code for 2048 | gabrielecirulli | 13557 |
+| 620 |  [2048](https://github.com/gabrielecirulli/2048) | The source code for 2048 | gabrielecirulli | 13559 |
 | 621 |  [Unblur-Scribd](https://github.com/kush789/Unblur-Scribd) | Unblur blurred content on Scribd | kush789 | 69 |
 | 622 |  [alltomp3](https://github.com/AllToMP3/alltomp3) | Node module to download and convert in MP3 with tags an online video | AllToMP3 | 147 |
 | 623 |  [is.js](https://github.com/arasatasaygin/is.js) | Micro check library | arasatasaygin | 9053 |
 | 624 |  [code-surfer](https://github.com/pomber/code-surfer) | Rad code slides &amp;lt;🏄/&amp;gt; | pomber | 6363 |
 | 625 |  [node-touch](https://github.com/isaacs/node-touch) | touch(1) for node | isaacs | 124 |
-| 626 |  [lodash](https://github.com/lodash/lodash) | A modern JavaScript utility library delivering modularity, performance, &amp; extras. | lodash | 61556 |
+| 626 |  [lodash](https://github.com/lodash/lodash) | A modern JavaScript utility library delivering modularity, performance, &amp; extras. | lodash | 61546 |
 | 627 |  [configstore](https://github.com/sindresorhus/configstore) | Easily load and persist config without having to think about where and how | sindresorhus | 895 |
-| 628 |  [chalk](https://github.com/chalk/chalk) | 🖍 Terminal string styling done right | chalk | 23343 |
-| 629 |  [bluebird](https://github.com/petkaantonov/bluebird) | :bird: :zap: Bluebird is a full featured promise library with unmatched performance. | petkaantonov | 20445 |
-| 630 |  [preact](https://github.com/preactjs/preact) | ⚛️ Fast 3kB React alternative with the same modern API. Components &amp; Virtual DOM. | preactjs | 39106 |
+| 628 |  [chalk](https://github.com/chalk/chalk) | 🖍 Terminal string styling done right | chalk | 23342 |
+| 629 |  [bluebird](https://github.com/petkaantonov/bluebird) | :bird: :zap: Bluebird is a full featured promise library with unmatched performance. | petkaantonov | 20444 |
+| 630 |  [preact](https://github.com/preactjs/preact) | ⚛️ Fast 3kB React alternative with the same modern API. Components &amp; Virtual DOM. | preactjs | 39100 |
 | 631 |  [react-redux-boilerplate](https://github.com/flexdinesh/react-redux-boilerplate) | A minimal React-Redux boilerplate with all the best practices | flexdinesh | 772 |
-| 632 |  [react-developer-roadmap](https://github.com/adam-golab/react-developer-roadmap) | Roadmap to becoming a React developer | adam-golab | 18887 |
+| 632 |  [react-developer-roadmap](https://github.com/adam-golab/react-developer-roadmap) | Roadmap to becoming a React developer | adam-golab | 18888 |
 | 633 |  [nyc](https://github.com/istanbuljs/nyc) | the Istanbul command line interface | istanbuljs | 5757 |
 | 634 |  [flexboxfroggy](https://github.com/thomaspark/flexboxfroggy) | A game for learning CSS flexbox 🐸 | thomaspark | 7386 |
 | 635 |  [react-native-side-menu](https://github.com/Kureev/react-native-side-menu) | Side menu component for React Native | Kureev | 2197 |
@@ -1344,55 +1344,55 @@
 | 637 |  [themer.js](https://github.com/krestaino/themer.js) | 🌗 Automatically switch between dark and light themes at sunset and sunrise using the user&#39;s location. | krestaino | 28 |
 | 638 |  [decap-cms](https://github.com/decaporg/decap-cms) | A Git-based CMS for static site generators (formerly Netlify CMS) | decaporg | 19518 |
 | 639 |  [password-alert](https://github.com/google/password-alert) | A Chrome Extension to help protect against phishing attacks. | google | 325 |
-| 640 |  [dash-to-dock](https://github.com/ubuntu/dash-to-dock) | A dock for the Gnome Shell. This extension   moves the dash out of the overview transforming it in a dock for an easier   launching of applications and a faster switching between windows and desktops. | ubuntu | 4434 |
-| 641 |  [github-repo-size](https://github.com/harshjv/github-repo-size) | 🚀 Chrome extension to display repository size on GitHub | harshjv | 1313 |
+| 640 |  [dash-to-dock](https://github.com/ubuntu/dash-to-dock) | A dock for the Gnome Shell. This extension   moves the dash out of the overview transforming it in a dock for an easier   launching of applications and a faster switching between windows and desktops. | ubuntu | 4435 |
+| 641 |  [github-repo-size](https://github.com/harshjv/github-repo-size) | 🚀 Chrome extension to display repository size on GitHub | harshjv | 1314 |
 | 642 |  [gh-home](https://github.com/sindresorhus/gh-home) | Open the GitHub page of the given or current directory repo | sindresorhus | 193 |
 | 643 |  [npm-home](https://github.com/sindresorhus/npm-home) | Open the npm page, Yarn page, or GitHub repo of a package | sindresorhus | 199 |
-| 644 |  [next.js](https://github.com/vercel/next.js) | The React Framework | vercel | 144162 |
+| 644 |  [next.js](https://github.com/vercel/next.js) | The React Framework | vercel | 144187 |
 | 645 |  [react-native-sass-transformer](https://github.com/kristerkari/react-native-sass-transformer) | Use Sass to style your React Native apps. | kristerkari | 223 |
 | 646 |  [gatsby-starter-hello-world](https://github.com/gatsbyjs/gatsby-starter-hello-world) | Starter with the bare essentials needed for a Gatsby site | gatsbyjs | 634 |
 | 647 |  [generator-express-no-stress](https://github.com/cdimascio/generator-express-no-stress) | 🚂 A Yeoman generator for Express.js based 12-factor apps and apis | cdimascio | 598 |
 | 648 |  [instagram-images-download-extension](https://github.com/davidmaillo/instagram-images-download-extension) | Google Chrome extension to download Instagram images | davidmaillo | 45 |
-| 649 |  [sql.js](https://github.com/sql-js/sql.js) | A javascript library to run SQLite on the web. | sql-js | 13701 |
+| 649 |  [sql.js](https://github.com/sql-js/sql.js) | A javascript library to run SQLite on the web. | sql-js | 13700 |
 | 650 |  [react-redux-complete-example](https://github.com/FortechRomania/react-redux-complete-example) | A react+redux example project based on the folder structure proposed here: https://github.com/alexnm/re-ducks | FortechRomania | 441 |
 | 651 |  [react-ssr](https://github.com/alexnm/react-ssr) | A baseline for server side rendering for your React application | alexnm | 588 |
 | 652 |  [node-video-lib](https://github.com/gkozlenko/node-video-lib) | Node.js Video Library / MP4 &amp; FLV parser / MP4 builder / HLS muxer | gkozlenko | 370 |
 | 653 |  [split-on-first](https://github.com/sindresorhus/split-on-first) | Split a string on the first occurrence of a given separator | sindresorhus | 74 |
-| 654 |  [body-scroll-lock](https://github.com/willmcpo/body-scroll-lock) | Body scroll locking that just works with everything 😏 | willmcpo | 4082 |
+| 654 |  [body-scroll-lock](https://github.com/willmcpo/body-scroll-lock) | Body scroll locking that just works with everything 😏 | willmcpo | 4083 |
 | 655 |  [react-sidebar](https://github.com/balloob/react-sidebar) | A sidebar component for React | balloob | 1449 |
-| 656 |  [webpack](https://github.com/webpack/webpack) | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &#34;loaders&#34;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. | webpack | 66026 |
+| 656 |  [webpack](https://github.com/webpack/webpack) | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &#34;loaders&#34;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. | webpack | 66019 |
 | 657 |  [30-seconds-of-react](https://github.com/Chalarangelo/30-seconds-of-react) | Short React code snippets for all your development needs | Chalarangelo | 5058 |
 | 658 |  [react-redux-form](https://github.com/davidkpiano/react-redux-form) | Create forms easily in React with Redux. | davidkpiano | 2036 |
-| 659 |  [gatsby](https://github.com/gatsbyjs/gatsby) | React-based framework with performance, scalability, and security built in. | gatsbyjs | 55890 |
-| 660 |  [three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | mrdoob | 123239 |
-| 661 |  [material-ui](https://github.com/mui/material-ui) | Material UI: Comprehensive React component library that implements Google&#39;s Material Design. Free forever. | mui | 99610 |
+| 659 |  [gatsby](https://github.com/gatsbyjs/gatsby) | React-based framework with performance, scalability, and security built in. | gatsbyjs | 55888 |
+| 660 |  [three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | mrdoob | 123370 |
+| 661 |  [material-ui](https://github.com/mui/material-ui) | Material UI: Comprehensive React component library that implements Google&#39;s Material Design. Free forever. | mui | 99612 |
 | 662 |  [web-push](https://github.com/web-push-libs/web-push) | Web Push library for Node.js | web-push-libs | 3593 |
 | 663 |  [customize-cra](https://github.com/arackaf/customize-cra) | Override webpack configurations for create-react-app 2.0 | arackaf | 2758 |
-| 664 |  [react](https://github.com/react/react) | The library for web and native user interfaces. | react | 251681 |
+| 664 |  [react](https://github.com/react/react) | The library for web and native user interfaces. | react | 251695 |
 | 665 |  [router](https://github.com/reach/router) |  | reach | 6808 |
 | 666 |  [redux-form](https://github.com/redux-form/redux-form) | A Higher Order Component using react-redux to keep form state in a Redux store | redux-form | 12466 |
-| 667 |  [redux-devtools-extension](https://github.com/zalmoxisus/redux-devtools-extension) | Redux DevTools extension. | zalmoxisus | 13417 |
-| 668 |  [Semantic-UI-React](https://github.com/Semantic-Org/Semantic-UI-React) | The official Semantic-UI-React integration | Semantic-Org | 13187 |
-| 669 |  [imagesloaded](https://github.com/desandro/imagesloaded) | :camera: JavaScript is all like &#34;You images done yet or what?&#34; | desandro | 8831 |
+| 667 |  [redux-devtools-extension](https://github.com/zalmoxisus/redux-devtools-extension) | Redux DevTools extension. | zalmoxisus | 13418 |
+| 668 |  [Semantic-UI-React](https://github.com/Semantic-Org/Semantic-UI-React) | The official Semantic-UI-React integration | Semantic-Org | 13188 |
+| 669 |  [imagesloaded](https://github.com/desandro/imagesloaded) | :camera: JavaScript is all like &#34;You images done yet or what?&#34; | desandro | 8830 |
 | 670 |  [express-handlebars](https://github.com/ericf/express-handlebars) | A Handlebars view engine for Express which doesn&#39;t suck. | ericf | 2317 |
 | 671 |  [tellform](https://github.com/tellform/tellform) | ✏️ Free Opensource Alternative to TypeForm or Google Forms ⛺ | tellform | 3016 |
 | 672 |  [node_rest_api_mysql](https://github.com/brianschardt/node_rest_api_mysql) |  | brianschardt | 244 |
-| 673 |  [push.js](https://github.com/Nickersoft/push.js) | The world&#39;s most versatile desktop notifications framework :earth_americas: | Nickersoft | 8634 |
+| 673 |  [push.js](https://github.com/Nickersoft/push.js) | The world&#39;s most versatile desktop notifications framework :earth_americas: | Nickersoft | 8635 |
 | 674 |  [api](https://github.com/ktuapp/api) | API Used By KTU Official \| Student Portal | ktuapp | 10 |
 | 675 |  [ktu-alert](https://github.com/biswaz/ktu-alert) | Google app script to email notify when a new notification arrives for the given semester at ktu.edu.in, Kerala Technological University&#39;s official website | biswaz | 8 |
-| 676 |  [pm2](https://github.com/Unitech/pm2) | Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer. | Unitech | 43351 |
+| 676 |  [pm2](https://github.com/Unitech/pm2) | Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer. | Unitech | 43350 |
 | 677 |  [pika-pack](https://github.com/FredKSchott/pika-pack) | 📦⚡️ Build your npm package using composable plugins. https://www.pika.dev/blog/introducing-pika-pack/ | FredKSchott | 2276 |
 | 678 |  [Scratch-JS](https://github.com/richgilbank/Scratch-JS) | Run ES6, CoffeeScript and LiveScript on any page from Chrome&#39;s DevTools! | richgilbank | 346 |
-| 679 |  [node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | nodejs | 122789 |
+| 679 |  [node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | nodejs | 122799 |
 | 680 |  [morgan](https://github.com/expressjs/morgan) | HTTP request logger middleware for node.js | expressjs | 8202 |
-| 681 |  [sweetalert2](https://github.com/sweetalert2/sweetalert2) | ✨ A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript&#39;s popup boxes. Zero dependencies. 🇺🇦🇪🇺 | sweetalert2 | 18109 |
+| 681 |  [sweetalert2](https://github.com/sweetalert2/sweetalert2) | ✨ A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript&#39;s popup boxes. Zero dependencies. 🇺🇦🇪🇺 | sweetalert2 | 18107 |
 | 682 |  [baguetteBox.js](https://github.com/feimosi/baguetteBox.js) | :zap: Simple and easy to use lightbox script written in pure JavaScript | feimosi | 2508 |
 | 683 |  [Magnific-Popup](https://github.com/dimsemenov/Magnific-Popup) | Light and responsive lightbox script with focus on performance. | dimsemenov | 11287 |
 | 684 |  [smooth-scroll](https://github.com/cferdinandi/smooth-scroll) | A lightweight script to animate scrolling to anchor links. | cferdinandi | 5422 |
 | 685 |  [mixitup](https://github.com/patrickkunka/mixitup) | A high-performance, dependency-free library for animated filtering, sorting, insertion, removal and more | patrickkunka | 4515 |
 | 686 |  [sha.js](https://github.com/browserify/sha.js) | Streamable SHA hashes in pure javascript | browserify | 300 |
-| 687 |  [OwlCarousel2](https://github.com/OwlCarousel2/OwlCarousel2) | DEPRECATED jQuery Responsive Carousel. | OwlCarousel2 | 7869 |
-| 688 |  [marko](https://github.com/marko-js/marko) | A declarative, HTML-based language that makes building web apps fun | marko-js | 14495 |
+| 687 |  [OwlCarousel2](https://github.com/OwlCarousel2/OwlCarousel2) | DEPRECATED jQuery Responsive Carousel. | OwlCarousel2 | 7868 |
+| 688 |  [marko](https://github.com/marko-js/marko) | A declarative, HTML-based language that makes building web apps fun | marko-js | 14497 |
 | 689 |  [emittery](https://github.com/sindresorhus/emittery) | Simple and modern async event emitter | sindresorhus | 2080 |
 | 690 |  [file-type](https://github.com/sindresorhus/file-type) | Detect the file type of a file, stream, or data | sindresorhus | 4347 |
 | 691 |  [WOW](https://github.com/dellacmatt/WOW) | Reveal elements with CSS animations as you scroll. 2 KB, no dependencies, with React and Vue helpers. | dellacmatt | 9881 |
@@ -1402,28 +1402,28 @@
 | 695 |  [FileSaver.js](https://github.com/eligrey/FileSaver.js) | An HTML5 saveAs() FileSaver implementation | eligrey | 21938 |
 | 696 |  [tilt.js](https://github.com/gijsroge/tilt.js) | A tiny 60+fps parallax tilt hover effect for jQuery. | gijsroge | 3844 |
 | 697 |  [vscode-github-markdown-preview-style](https://github.com/mjbvz/vscode-github-markdown-preview-style) | VS Code extension that changes the built-in markdown preview to match Github&#39;s styling | mjbvz | 375 |
-| 698 |  [not-paid](https://github.com/kleampa/not-paid) | Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away | kleampa | 15690 |
+| 698 |  [not-paid](https://github.com/kleampa/not-paid) | Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away | kleampa | 15689 |
 | 699 |  [Scrollify](https://github.com/lukehaas/Scrollify) | A jQuery plugin that assists scrolling and snaps to sections. | lukehaas | 1799 |
-| 700 |  [particles.js](https://github.com/VincentGarreau/particles.js) | A lightweight JavaScript library for creating particles | VincentGarreau | 30156 |
-| 701 |  [handlebars.js](https://github.com/handlebars-lang/handlebars.js) | Minimal templating on steroids. | handlebars-lang | 18695 |
+| 700 |  [particles.js](https://github.com/VincentGarreau/particles.js) | A lightweight JavaScript library for creating particles | VincentGarreau | 30154 |
+| 701 |  [handlebars.js](https://github.com/handlebars-lang/handlebars.js) | Minimal templating on steroids. | handlebars-lang | 18693 |
 | 702 |  [Simple-Offline-Site](https://github.com/chriscoyier/Simple-Offline-Site) |  | chriscoyier | 291 |
-| 703 |  [enquire.js](https://github.com/WickyNilliams/enquire.js) | Awesome Media Queries in JavaScript | WickyNilliams | 3568 |
+| 703 |  [enquire.js](https://github.com/WickyNilliams/enquire.js) | Awesome Media Queries in JavaScript | WickyNilliams | 3569 |
 | 704 |  [rallax.js](https://github.com/ChrisCavs/rallax.js) | Dead simple parallax scrolling. | ChrisCavs | 1456 |
 | 705 |  [animated-mesh-lines](https://github.com/Jeremboo/animated-mesh-lines) | Tutorial and demos for Codrops about how play with the THREE.MeshLine library | Jeremboo | 734 |
 | 706 |  [jsonabc](https://github.com/ShivrajRath/jsonabc) | Sorts JSON object alphabetically. It supports nested objects, arrays and collections. Works offline and beautifies JSON object too. | ShivrajRath | 161 |
-| 707 |  [whs.js](https://github.com/WhitestormJS/whs.js) | :rocket: 🌪 Super-fast 3D framework for Web Applications 🥇 &amp; Games 🎮. Based on Three.js | WhitestormJS | 6389 |
-| 708 |  [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | Coding articles to level up your development skills | Chalarangelo | 129905 |
+| 707 |  [whs.js](https://github.com/WhitestormJS/whs.js) | :rocket: 🌪 Super-fast 3D framework for Web Applications 🥇 &amp; Games 🎮. Based on Three.js | WhitestormJS | 6390 |
+| 708 |  [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | Coding articles to level up your development skills | Chalarangelo | 129911 |
 | 709 |  [front-end-guide](https://github.com/grab/front-end-guide) | 📚 Study guide and introduction to the modern front end stack. | grab | 15216 |
-| 710 |  [carbon](https://github.com/carbon-app/carbon) | :black_heart: Create and share beautiful images of your source code | carbon-app | 36160 |
-| 711 |  [axios](https://github.com/axios/axios) | Promise based HTTP client for the browser and node.js | axios | 109631 |
-| 712 |  [qrcodejs](https://github.com/davidshimjs/qrcodejs) | Cross-browser QRCode generator for javascript | davidshimjs | 14312 |
-| 713 |  [awesome-vscode](https://github.com/viatsko/awesome-vscode) | 🎨 A curated list of delightful VS Code packages and resources. | viatsko | 29325 |
+| 710 |  [carbon](https://github.com/carbon-app/carbon) | :black_heart: Create and share beautiful images of your source code | carbon-app | 36161 |
+| 711 |  [axios](https://github.com/axios/axios) | Promise based HTTP client for the browser and node.js | axios | 109625 |
+| 712 |  [qrcodejs](https://github.com/davidshimjs/qrcodejs) | Cross-browser QRCode generator for javascript | davidshimjs | 14313 |
+| 713 |  [awesome-vscode](https://github.com/viatsko/awesome-vscode) | 🎨 A curated list of delightful VS Code packages and resources. | viatsko | 29326 |
 | 714 |  [WPintel](https://github.com/Tuhinshubhra/WPintel) | Chrome extension designed for WordPress Vulnerability Scanning and information gathering! | Tuhinshubhra | 114 |
-| 715 |  [bootswatch](https://github.com/thomaspark/bootswatch) | Themes for Bootstrap | thomaspark | 14750 |
+| 715 |  [bootswatch](https://github.com/thomaspark/bootswatch) | Themes for Bootstrap | thomaspark | 14749 |
 | 716 |  [crxviewer](https://github.com/Rob--W/crxviewer) | Add-on / web app to view the source code of Chrome / Firefox / Opera 15 extensions and zip files. | Rob--W | 1734 |
 | 717 |  [minimizer-webpack-plugin](https://github.com/webpack/minimizer-webpack-plugin) | Minimizer Plugin | webpack | 1972 |
-| 718 |  [webextensions-examples](https://github.com/mdn/webextensions-examples) | Example Firefox add-ons created using the WebExtensions API | mdn | 4493 |
-| 719 |  [franz](https://github.com/meetfranz/franz) | Franz is a free messaging app for services like WhatsApp, Slack, Messenger and many more. | meetfranz | 4733 |
+| 718 |  [webextensions-examples](https://github.com/mdn/webextensions-examples) | Example Firefox add-ons created using the WebExtensions API | mdn | 4492 |
+| 719 |  [franz](https://github.com/meetfranz/franz) | Franz is a free messaging app for services like WhatsApp, Slack, Messenger and many more. | meetfranz | 4734 |
 | 720 |  [webpack-boilerplate](https://github.com/marharyta/webpack-boilerplate) | Boilerplate for webpack 4 setup | marharyta | 390 |
 | 721 |  [cors-anywhere](https://github.com/Rob--W/cors-anywhere) | CORS Anywhere is a NodeJS reverse proxy which adds CORS headers to the proxied request. | Rob--W | 9364 |
 | 722 |  [crossorigin.me](https://github.com/hyperobject/crossorigin.me) | A CORS proxy for everyone. | hyperobject | 677 |
@@ -1431,49 +1431,49 @@
 | 724 |  [resume-cli](https://github.com/jsonresume/resume-cli) | MOVED to jsonresume/jsonresume.org (packages/cli) — npm &#39;resume-cli&#39; unchanged, revived for Node 18+ | jsonresume | 4698 |
 | 725 |  [glyphsearch](https://github.com/thomaspark/glyphsearch) | Search for icons from Font Awesome, Glyphicons, IcoMoon, Ionicons, and Octicons | thomaspark | 511 |
 | 726 |  [fontcdn](https://github.com/thomaspark/fontcdn) | Search tool for Google Fonts | thomaspark | 155 |
-| 727 |  [json-server](https://github.com/typicode/json-server) | Get a full fake REST API with zero coding in less than 30 seconds (seriously) | typicode | 75750 |
+| 727 |  [json-server](https://github.com/typicode/json-server) | Get a full fake REST API with zero coding in less than 30 seconds (seriously) | typicode | 75751 |
 | 728 |  [30-seconds-of-interviews](https://github.com/Chalarangelo/30-seconds-of-interviews) | A curated collection of common interview questions to help you prepare for your next interview. | Chalarangelo | 12116 |
 | 729 |  [bootstrap](https://github.com/twbs/bootstrap) | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. | twbs | 175700 |
-| 730 |  [uBlock](https://github.com/gorhill/uBlock) | uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. | gorhill | 70627 |
-| 731 |  [yeti](https://github.com/foundation/yeti) | A CSS-first, native, zero-build layout and styling framework for web designers. | foundation | 29840 |
+| 730 |  [uBlock](https://github.com/gorhill/uBlock) | uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. | gorhill | 70648 |
+| 731 |  [yeti](https://github.com/foundation/yeti) | A CSS-first, native, zero-build layout and styling framework for web designers. | foundation | 29838 |
 | 732 |  [github-activity](https://github.com/caseyscarborough/github-activity) | A widget for displaying GitHub activity for a user. | caseyscarborough | 439 |
 | 733 |  [jquery-circle-progress](https://github.com/kottenator/jquery-circle-progress) | jQuery Plugin to draw animated circular progress bars | kottenator | 1081 |
-| 734 |  [speedtest](https://github.com/librespeed/speedtest) | Self-hosted Speed Test for HTML5 and more. Easy setup, examples, configurable, mobile friendly. Supports PHP, Node, Multiple servers, and more | librespeed | 15417 |
-| 735 |  [prettier](https://github.com/prettier/prettier) | Prettier is an opinionated code formatter. | prettier | 52878 |
+| 734 |  [speedtest](https://github.com/librespeed/speedtest) | Self-hosted Speed Test for HTML5 and more. Easy setup, examples, configurable, mobile friendly. Supports PHP, Node, Multiple servers, and more | librespeed | 15418 |
+| 735 |  [prettier](https://github.com/prettier/prettier) | Prettier is an opinionated code formatter. | prettier | 52875 |
 | 736 |  [Turn-Off-the-Lights-Chrome-extension](https://github.com/turnoffthelights/Turn-Off-the-Lights-Chrome-extension) | Chrome extension | turnoffthelights | 147 |
 | 737 |  [ghuser.io](https://github.com/ghuser-io/ghuser.io) | :octocat: Better GitHub profiles | ghuser-io | 804 |
 | 738 |  [webpack-sass-bootstrap-boilerplate](https://github.com/shamin/webpack-sass-bootstrap-boilerplate) | Sass, Babel &amp; Bootstrap boilerplate with Webpack building, Dev Server and Live Loading | shamin | 92 |
 | 739 |  [Developer-Theme](https://github.com/xriley/Developer-Theme) | FREE Bootstrap 5 Portfolio Theme for Developers - | xriley | 634 |
-| 740 |  [stylus](https://github.com/openstyles/stylus) | Stylus - Userstyles Manager | openstyles | 7098 |
-| 741 |  [shields](https://github.com/badges/shields) | Concise, consistent, and legible badges in SVG and raster format | badges | 27556 |
+| 740 |  [stylus](https://github.com/openstyles/stylus) | Stylus - Userstyles Manager | openstyles | 7100 |
+| 741 |  [shields](https://github.com/badges/shields) | Concise, consistent, and legible badges in SVG and raster format | badges | 27555 |
 | 742 |  [documentation](https://github.com/nextcloud/documentation) | 📘 Nextcloud documentation | nextcloud | 654 |
 | 743 |  [instant.io](https://github.com/webtorrent/instant.io) | 🚀 Streaming file transfer over WebTorrent (torrents on the web) | webtorrent | 3602 |
 | 744 |  [InMyFeelings_Challenge](https://github.com/llSourcell/InMyFeelings_Challenge) | This is the code for &#34;In My Feelings Challenge AI&#34; By Siraj Raval on Youtube | llSourcell | 67 |
 | 745 |  [startbootstrap-simple-sidebar](https://github.com/StartBootstrap/startbootstrap-simple-sidebar) | An off canvas sidebar navigation Bootstrap HTML template created by Start Bootstrap | StartBootstrap | 1975 |
 | 746 |  [Responsive-Design-Testing](https://github.com/mattkersley/Responsive-Design-Testing) | A simple HTML page to test out your responsive web design | mattkersley | 1080 |
 | 747 |  [codemirror5](https://github.com/codemirror/codemirror5) | In-browser code editor (version 5, legacy) | codemirror | 27160 |
-| 748 |  [webtorrent](https://github.com/webtorrent/webtorrent) | ⚡️ Streaming torrent client for the web | webtorrent | 31506 |
-| 749 |  [markdown-here](https://github.com/adam-p/markdown-here) | Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending. | adam-p | 60223 |
-| 750 |  [Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | The iconic SVG, font, and CSS toolkit | FortAwesome | 77106 |
+| 748 |  [webtorrent](https://github.com/webtorrent/webtorrent) | ⚡️ Streaming torrent client for the web | webtorrent | 31507 |
+| 749 |  [markdown-here](https://github.com/adam-p/markdown-here) | Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending. | adam-p | 60224 |
+| 750 |  [Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | The iconic SVG, font, and CSS toolkit | FortAwesome | 77105 |
 | 751 |  [browsh](https://github.com/browsh-org/browsh) | A fully-modern text-based browser, rendering to TTY and browsers | browsh-org | 19144 |
 | 752 |  [browser-laptop](https://github.com/brave/browser-laptop) | [DEPRECATED] Please see https://github.com/brave/brave-browser for the current version of Brave | brave | 7882 |
-| 753 |  [itty-bitty](https://github.com/arfct/itty-bitty) | Itty.bitty is a tool to create links that contain small sites | arfct | 3465 |
+| 753 |  [itty-bitty](https://github.com/arfct/itty-bitty) | Itty.bitty is a tool to create links that contain small sites | arfct | 3466 |
 | 754 |  [feather](https://github.com/feathericons/feather) | Simply beautiful open-source icons | feathericons | 26048 |
 | 755 |  [cut-url](https://github.com/Idnan/cut-url) | Chrome Extension - To shorten your URLs in a Shortcut. | Idnan | 12 |
 | 756 |  [resume.github.com](https://github.com/resume/resume.github.com) | Resumes generated using the GitHub informations | resume | 62897 |
 | 757 |  [football-cli](https://github.com/manrajgrover/football-cli) | ⚽ Command line interface for Hackers who love football | manrajgrover | 1080 |
-| 758 |  [kutt](https://github.com/thedevs-network/kutt) | Free Modern URL Shortener. | thedevs-network | 11263 |
+| 758 |  [kutt](https://github.com/thedevs-network/kutt) | Free Modern URL Shortener. | thedevs-network | 11264 |
 | 759 |  [hn](https://github.com/TXTPEN/hn) | Embed Hacker News comment tree automatically | TXTPEN | 33 |
 | 760 |  [gitment](https://github.com/imsun/gitment) | A comment system based on GitHub Issues. | imsun | 4033 |
 | 761 |  [pwabuilder-serviceworkers](https://github.com/pwa-builder/pwabuilder-serviceworkers) |  | pwa-builder | 122 |
-| 762 |  [pure](https://github.com/pure-css/pure) | A set of small, responsive CSS modules that you can use in every web project. | pure-css | 23705 |
-| 763 |  [laverna](https://github.com/Laverna/laverna) | Laverna is a JavaScript note taking application with Markdown editor and encryption support. Consider it like open source alternative to Evernote. | Laverna | 9156 |
-| 764 |  [ghostery-extension](https://github.com/ghostery/ghostery-extension) | Ghostery Browser Extension for Firefox, Chrome, Opera, Edge and Safari | ghostery | 1786 |
+| 762 |  [pure](https://github.com/pure-css/pure) | A set of small, responsive CSS modules that you can use in every web project. | pure-css | 23706 |
+| 763 |  [laverna](https://github.com/Laverna/laverna) | Laverna is a JavaScript note taking application with Markdown editor and encryption support. Consider it like open source alternative to Evernote. | Laverna | 9154 |
+| 764 |  [ghostery-extension](https://github.com/ghostery/ghostery-extension) | Ghostery Browser Extension for Firefox, Chrome, Opera, Edge and Safari | ghostery | 1787 |
 | 765 |  [ocsms](https://github.com/nextcloud/ocsms) | 📱 Nextcloud/ownCloud PhoneSync server application | nextcloud | 196 |
-| 766 |  [habitica](https://github.com/HabitRPG/habitica) | A habit tracker app which treats your goals like a Role Playing Game. | HabitRPG | 14398 |
+| 766 |  [habitica](https://github.com/HabitRPG/habitica) | A habit tracker app which treats your goals like a Role Playing Game. | HabitRPG | 14403 |
 | 767 |  [Wikifeedia](https://github.com/hackerkid/Wikifeedia) | :umbrella: Wikipedia turned into a newsfeed | hackerkid | 50 |
 | 768 |  [sine-waves](https://github.com/isuttell/sine-waves) | Generate multiple configurable sine waves | isuttell | 423 |
-| 769 |  [atom](https://github.com/atom/atom) | :atom: The hackable text editor | atom | 60640 |
+| 769 |  [atom](https://github.com/atom/atom) | :atom: The hackable text editor | atom | 60637 |
 | 770 |  [awesome-spinners](https://github.com/yangshun/awesome-spinners) | 💫 A curated collection of dazzling web spinners | yangshun | 1423 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1481,21 +1481,21 @@
 ## Jupyter Notebook
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [TTS](https://github.com/mozilla/TTS) | :robot: :speech_balloon: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts) | mozilla | 10182 |
-| 2 |  [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) | 🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained | trekhleb | 24876 |
-| 3 |  [datasets](https://github.com/unsplash/datasets) | 🎁  7,400,000+ Unsplash images made available for research and machine learning | unsplash | 2828 |
+| 1 |  [TTS](https://github.com/mozilla/TTS) | :robot: :speech_balloon: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts) | mozilla | 10184 |
+| 2 |  [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) | 🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained | trekhleb | 24875 |
+| 3 |  [datasets](https://github.com/unsplash/datasets) | 🎁  7,400,000+ Unsplash images made available for research and machine learning | unsplash | 2830 |
 | 4 |  [Face-Depixelizer](https://github.com/tg-bomze/Face-Depixelizer) | Face Depixelizer based on &#34;PULSE: Self-Supervised Photo Upsampling via Latent Space Exploration of Generative Models&#34; repository. | tg-bomze | 2567 |
-| 5 |  [code_snippets](https://github.com/CoreyMSchafer/code_snippets) |  | CoreyMSchafer | 10611 |
+| 5 |  [code_snippets](https://github.com/CoreyMSchafer/code_snippets) |  | CoreyMSchafer | 10612 |
 | 6 |  [covid19-dashboard](https://github.com/github/covid19-dashboard) | A site that displays up to date COVID-19 stats, powered by fastpages. | github | 1615 |
 | 7 |  [polynote](https://github.com/polynote/polynote) | A better notebook for Scala (and more) | polynote | 4594 |
 | 8 |  [video_coloriser](https://github.com/devpranoy/video_coloriser) | video coloriser that converts black and white video to colorised video. | devpranoy | 33 |
 | 9 |  [nlp-tutorial](https://github.com/graykode/nlp-tutorial) | Natural Language Processing Tutorial for Deep Learning Researchers | graykode | 14935 |
-| 10 |  [Anime4K](https://github.com/bloc97/Anime4K) | A High-Quality Real Time Upscaler for Anime Video | bloc97 | 21951 |
+| 10 |  [Anime4K](https://github.com/bloc97/Anime4K) | A High-Quality Real Time Upscaler for Anime Video | bloc97 | 21952 |
 | 11 |  [ownphotos](https://github.com/hooram/ownphotos) | Self hosted alternative to Google Photos | hooram | 2749 |
 | 12 |  [cats_and_dogs_image_Classifier](https://github.com/itzmeabrew/cats_and_dogs_image_Classifier) | A Keras image classifier for classifing cats and dogs with 95% accuracy | itzmeabrew | 1 |
-| 13 |  [fastai](https://github.com/fastai/fastai) | The fastai deep learning library | fastai | 28300 |
-| 14 |  [python-machine-learning-book](https://github.com/rasbt/python-machine-learning-book) | The &#34;Python Machine Learning (1st edition)&#34;  book code repository and info resource | rasbt | 12689 |
-| 15 |  [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | Course Files for Complete Python 3 Bootcamp Course on Udemy | Pierian-Data | 29861 |
+| 13 |  [fastai](https://github.com/fastai/fastai) | The fastai deep learning library | fastai | 28304 |
+| 14 |  [python-machine-learning-book](https://github.com/rasbt/python-machine-learning-book) | The &#34;Python Machine Learning (1st edition)&#34;  book code repository and info resource | rasbt | 12690 |
+| 15 |  [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | Course Files for Complete Python 3 Bootcamp Course on Udemy | Pierian-Data | 29863 |
 | 16 |  [classification](https://github.com/krishnac7/classification) |  | krishnac7 | 5 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1503,37 +1503,37 @@
 ## Kotlin
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [open-headunit](https://github.com/andreknieriem/open-headunit) | Headunit App for displaying Android Auto and Apple CarPlay | andreknieriem | 4060 |
-| 2 |  [MaterialFiles](https://github.com/zhanghai/MaterialFiles) | Material Design file manager for Android | zhanghai | 9911 |
+| 1 |  [open-headunit](https://github.com/andreknieriem/open-headunit) | Headunit App for displaying Android Auto and Apple CarPlay | andreknieriem | 4084 |
+| 2 |  [MaterialFiles](https://github.com/zhanghai/MaterialFiles) | Material Design file manager for Android | zhanghai | 9923 |
 | 3 |  [Android](https://github.com/duckduckgo/Android) | DuckDuckGo Android App | duckduckgo | 4983 |
-| 4 |  [DiPlay](https://github.com/shihabal3amri/DiPlay) | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. | shihabal3amri | 15067 |
+| 4 |  [DiPlay](https://github.com/shihabal3amri/DiPlay) | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. | shihabal3amri | 15089 |
 | 5 |  [AirBridge](https://github.com/ashu-sa/AirBridge) | Instant, distinct wrist vibrations for incoming calls and priority notifications on Google Fitbit bands (Pure BLE, 100% Offline, Google Health Coexistence, Android 15 ready). | ashu-sa | 28 |
-| 6 |  [tailscale-android](https://github.com/tailscale/tailscale-android) | Tailscale Android Client | tailscale | 3183 |
+| 6 |  [tailscale-android](https://github.com/tailscale/tailscale-android) | Tailscale Android Client | tailscale | 3187 |
 | 7 |  [dotenv-kotlin](https://github.com/cdimascio/dotenv-kotlin) | 🗝️ Dotenv is a module that loads environment variables from a .env file | cdimascio | 571 |
 | 8 |  [async-storage](https://github.com/react-native-async-storage/async-storage) | An asynchronous, persistent, key-value storage system for React Native. | react-native-async-storage | 5071 |
-| 9 |  [apollo-kotlin](https://github.com/apollographql/apollo-kotlin) | :rocket:  A strongly-typed, caching GraphQL client for the JVM, Android, and Kotlin multiplatform. | apollographql | 3970 |
+| 9 |  [apollo-kotlin](https://github.com/apollographql/apollo-kotlin) | :rocket:  A strongly-typed, caching GraphQL client for the JVM, Android, and Kotlin multiplatform. | apollographql | 3971 |
 | 10 |  [fuel](https://github.com/kittinunf/fuel) | The easiest HTTP networking library for Kotlin/Android | kittinunf | 4643 |
 | 11 |  [react-native-keychain](https://github.com/oblador/react-native-keychain) | :key: Keychain Access for React Native | oblador | 3488 |
 | 12 |  [setup-wsl](https://github.com/Vampire/setup-wsl) | A GitHub action to install and setup a Linux distribution for the Windows Subsystem for Linux (WSL) | Vampire | 150 |
-| 13 |  [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language. | JetBrains | 53719 |
+| 13 |  [kotlin](https://github.com/JetBrains/kotlin) | The Kotlin Programming Language. | JetBrains | 53708 |
 | 14 |  [pocketwaka](https://github.com/Kondenko/pocketwaka) | WakaTime client written in Kotlin | Kondenko | 61 |
 | 15 |  [phoebe](https://github.com/monicahq/phoebe) |  | monicahq | 8 |
 | 16 |  [sourcerer-app](https://github.com/sourcerer-io/sourcerer-app) | 🦄 Sourcerer app makes a visual profile from your GitHub and git repositories. | sourcerer-io | 6735 |
-| 17 |  [proton-mail-android](https://github.com/ProtonMail/proton-mail-android) | Proton Mail Android app | ProtonMail | 1728 |
-| 18 |  [VPNHotspot](https://github.com/Mygod/VPNHotspot) | Share your VPN connection over hotspot or repeater! (root required) | Mygod | 6957 |
-| 19 |  [android](https://github.com/meganz/android) | MEGA Android App | meganz | 1928 |
-| 20 |  [Signal-Android](https://github.com/signalapp/Signal-Android) | A private messenger for Android. | signalapp | 29861 |
-| 21 |  [android](https://github.com/bitwarden/android) | Bitwarden mobile apps (Password Manager and Authenticator) for Android. | bitwarden | 9868 |
-| 22 |  [android-app](https://github.com/ProtonVPN/android-app) | Official ProtonVPN Android app | ProtonVPN | 4497 |
+| 17 |  [proton-mail-android](https://github.com/ProtonMail/proton-mail-android) | Proton Mail Android app | ProtonMail | 1729 |
+| 18 |  [VPNHotspot](https://github.com/Mygod/VPNHotspot) | Share your VPN connection over hotspot or repeater! (root required) | Mygod | 6965 |
+| 19 |  [android](https://github.com/meganz/android) | MEGA Android App | meganz | 1929 |
+| 20 |  [Signal-Android](https://github.com/signalapp/Signal-Android) | A private messenger for Android. | signalapp | 29871 |
+| 21 |  [android](https://github.com/bitwarden/android) | Bitwarden mobile apps (Password Manager and Authenticator) for Android. | bitwarden | 9874 |
+| 22 |  [android-app](https://github.com/ProtonVPN/android-app) | Official ProtonVPN Android app | ProtonVPN | 4503 |
 | 23 |  [tronald-app](https://github.com/tronalddump-io/tronald-app) | 🇺🇸 Api &amp; web archive for the dumbest things Donald Trump has ever said. | tronalddump-io | 77 |
 | 24 |  [apps-android-wikipedia](https://github.com/wikimedia/apps-android-wikipedia) | 📱The official Wikipedia app for Android! | wikimedia | 3118 |
-| 25 |  [iosched](https://github.com/google/iosched) | The Google I/O Android App | google | 21600 |
+| 25 |  [iosched](https://github.com/google/iosched) | The Google I/O Android App | google | 21598 |
 | 26 |  [shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) | A shadowsocks client for Android | shadowsocks | 36917 |
 | 27 |  [camera-samples](https://github.com/android/camera-samples) | Multiple samples showing the best practices in camera APIs on Android. | android | 5484 |
-| 28 |  [Magisk](https://github.com/topjohnwu/Magisk) | The Magic Mask for Android | topjohnwu | 65195 |
-| 29 |  [qksms](https://github.com/moezbhatti/qksms) | The most beautiful SMS messenger for Android | moezbhatti | 4591 |
-| 30 |  [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager) | Material design file manager for Android | TeamAmaze | 6539 |
-| 31 |  [thunderbird-android](https://github.com/thunderbird/thunderbird-android) | Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail) | thunderbird | 14471 |
+| 28 |  [Magisk](https://github.com/topjohnwu/Magisk) | The Magic Mask for Android | topjohnwu | 65217 |
+| 29 |  [qksms](https://github.com/moezbhatti/qksms) | The most beautiful SMS messenger for Android | moezbhatti | 4592 |
+| 30 |  [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager) | Material design file manager for Android | TeamAmaze | 6544 |
+| 31 |  [thunderbird-android](https://github.com/thunderbird/thunderbird-android) | Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail) | thunderbird | 14475 |
 | 32 |  [android-oss](https://github.com/kickstarter/android-oss) | Kickstarter for Android. Bring new ideas to life, anywhere. | kickstarter | 5790 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1555,9 +1555,9 @@
 ## Logos
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [YTLite](https://github.com/dayanch96/YTLite) | A flexible enhancer for YouTube on iOS | dayanch96 | 5873 |
+| 1 |  [YTLite](https://github.com/dayanch96/YTLite) | A flexible enhancer for YouTube on iOS | dayanch96 | 5878 |
 | 2 |  [YTLitePlus](https://github.com/YTLitePlus/YTLitePlus) | ⚠️ DEPRECATED — DEAD for now as YTPlus is now paid. | YTLitePlus | 3577 |
-| 3 |  [uYouPlus](https://github.com/qnblackcat/uYouPlus) | uYou+ is a modified version of uYou (made by @MiRO92) with additional features and mainly made for non jailbroken users! | qnblackcat | 7531 |
+| 3 |  [uYouPlus](https://github.com/qnblackcat/uYouPlus) | uYou+ is a modified version of uYou (made by @MiRO92) with additional features and mainly made for non jailbroken users! | qnblackcat | 7529 |
 | 4 |  [uYouPlus](https://github.com/Luon-vn/uYouPlus) | a fork of uYouPlus (14/03/2022) | Luon-vn | 54 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1572,7 +1572,7 @@
 ## MDX
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 🗂 The essential checklist for modern web development, for humans and AI agents | thedaviddias | 75111 |
+| 1 |  [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 🗂 The essential checklist for modern web development, for humans and AI agents | thedaviddias | 75120 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1580,9 +1580,9 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [twemoji-color-font](https://github.com/13rac1/twemoji-color-font) | Twitter Unicode emoji color OpenType-SVG font for Linux/MacOS/Windows | 13rac1 | 1950 |
-| 2 |  [guide](https://github.com/uber-go/guide) | The Uber Go Style Guide. | uber-go | 17833 |
+| 2 |  [guide](https://github.com/uber-go/guide) | The Uber Go Style Guide. | uber-go | 17835 |
 | 3 |  [badges](https://github.com/Naereen/badges) | :pencil: Markdown code for lots of small badges :ribbon: :pushpin: (shields.io, forthebadge.com etc) :sunglasses:. Contributions are welcome! Please add yours! | Naereen | 4668 |
-| 4 |  [mindshub](https://github.com/mindsdb/mindshub) | The unified workspace where open-source models get things done for you. | mindsdb | 39925 |
+| 4 |  [mindshub](https://github.com/mindsdb/mindshub) | The unified workspace where open-source models get things done for you. | mindsdb | 39923 |
 | 5 |  [motioneyeos](https://github.com/motioneye-project/motioneyeos) | A Video Surveillance OS For Single-board Computers | motioneye-project | 8213 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1590,9 +1590,9 @@
 ## Markdown
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [upptime](https://github.com/upptime/upptime) | ⬆️ GitHub Actions uptime monitor &amp; status page by @AnandChowdhary | upptime | 17243 |
-| 2 |  [tldr](https://github.com/tldr-pages/tldr) | Collaborative cheatsheets for console commands 📚. | tldr-pages | 64544 |
-| 3 |  [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | codecrafters-io | 571835 |
+| 1 |  [upptime](https://github.com/upptime/upptime) | ⬆️ GitHub Actions uptime monitor &amp; status page by @AnandChowdhary | upptime | 17244 |
+| 2 |  [tldr](https://github.com/tldr-pages/tldr) | Collaborative cheatsheets for console commands 📚. | tldr-pages | 64543 |
+| 3 |  [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | codecrafters-io | 572082 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1606,8 +1606,8 @@
 ## Objective-C
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [YouDash](https://github.com/sa4hnd/YouDash) | YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard. Open-source iOS integration. Formerly YouTube Car. | sa4hnd | 729 |
-| 2 |  [nxnative](https://github.com/seedds/nxnative) | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal) | seedds | 18292 |
+| 1 |  [YouDash](https://github.com/sa4hnd/YouDash) | YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard. Open-source iOS integration. Formerly YouTube Car. | sa4hnd | 731 |
+| 2 |  [nxnative](https://github.com/seedds/nxnative) | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal) | seedds | 18308 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1624,116 +1624,116 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [esp32-h2-supermini-kicad](https://github.com/Zektopic/esp32-h2-supermini-kicad) | This project focuses on the comprehensive development of a KiCad library component for the ESP32-H2-Supermini module. The goal is to provide accurate and high-quality resources for designers using KiCad to integrate this powerful wireless microcontroller into their projects. | Zektopic | 25 |
-| 2 |  [SpotveeC](https://github.com/SpotCompiled/SpotveeC) | Compiled EeveeSpotify IPA&#39;s. | SpotCompiled | 626 |
-| 3 |  [SpotC-Plus-Plus](https://github.com/SpotCompiled/SpotC-Plus-Plus) | Compiled EeveeSpotify + QOL Enhancements IPA&#39;s, the ultimate compilement. | SpotCompiled | 1114 |
-| 4 |  [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS] | sindresorhus | 6550 |
-| 5 |  [low-level-design-primer](https://github.com/prasadgujar/low-level-design-primer) | Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview. | prasadgujar | 8025 |
+| 2 |  [SpotveeC](https://github.com/SpotCompiled/SpotveeC) | Compiled EeveeSpotify IPA&#39;s. | SpotCompiled | 627 |
+| 3 |  [SpotC-Plus-Plus](https://github.com/SpotCompiled/SpotC-Plus-Plus) | Compiled EeveeSpotify + QOL Enhancements IPA&#39;s, the ultimate compilement. | SpotCompiled | 1116 |
+| 4 |  [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS] | sindresorhus | 6549 |
+| 5 |  [low-level-design-primer](https://github.com/prasadgujar/low-level-design-primer) | Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview. | prasadgujar | 8026 |
 | 6 |  [keychron](https://github.com/kurgol/keychron) | Settings for Keychron keyboards | kurgol | 647 |
 | 7 |  [awesome-status-pages](https://github.com/ivbeg/awesome-status-pages) | Awesome list of status page open source software, services and public status pages of major internet companies | ivbeg | 3868 |
 | 8 |  [deta-deploy-action](https://github.com/bogdaaamn/deta-deploy-action) | Simple GitHub Action to deploy current repo to a Deta Micro | bogdaaamn | 79 |
 | 9 |  [awesome-deta](https://github.com/deta/awesome-deta) | Awesome Deta Stuff | deta | 138 |
 | 10 |  [staticFormEmails](https://github.com/toperkin/staticFormEmails) | how to put forms which send emails onto static sites | toperkin | 375 |
-| 11 |  [996.ICU](https://github.com/996icu/996.ICU) | Repo for counting stars and contributing. Press F to pay respect to glorious developers. | 996icu | 277177 |
+| 11 |  [996.ICU](https://github.com/996icu/996.ICU) | Repo for counting stars and contributing. Press F to pay respect to glorious developers. | 996icu | 277176 |
 | 12 |  [passport-api-docs](https://github.com/jwalton/passport-api-docs) | Documentation for Passport.js. | jwalton | 1766 |
 | 13 |  [redacted-font](https://github.com/christiannaths/redacted-font) | Keep your wireframes free of distracting Lorem Ipsum. | christiannaths | 5403 |
 | 14 |  [top-github-users](https://github.com/gayanvoice/top-github-users) | Check your ranking in GitHub! Don&#39;t forget to star ⭐ this repository. | gayanvoice | 5010 |
 | 15 |  [XUAN](https://github.com/peng-zhihui/XUAN) |  | peng-zhihui | 5598 |
 | 16 |  [awesome-js-tooling-not-in-js](https://github.com/RobinCsl/awesome-js-tooling-not-in-js) | A curated list of JavaScript tooling not written in JavaScript | RobinCsl | 750 |
-| 17 |  [awesome-markdown](https://github.com/mundimark/awesome-markdown) | A collection about awesome markdown (&amp; beyond) - let&#39;s fix markdown quirks &amp; oddities and let&#39;s fill-in / add the missing parts (tables? footnotes? generic blocks? etc.) | mundimark | 1945 |
+| 17 |  [awesome-markdown](https://github.com/mundimark/awesome-markdown) | A collection about awesome markdown (&amp; beyond) - let&#39;s fix markdown quirks &amp; oddities and let&#39;s fill-in / add the missing parts (tables? footnotes? generic blocks? etc.) | mundimark | 1944 |
 | 18 |  [internet-monitoring](https://github.com/maxandersen/internet-monitoring) | Monitor your network and internet speed with Docker &amp; Prometheus | maxandersen | 466 |
 | 19 |  [internet-monitoring](https://github.com/geerlingguy/internet-monitoring) | Monitor your network and internet speed with Docker &amp; Prometheus | geerlingguy | 1287 |
 | 20 |  [HEAD](https://github.com/joshbuchea/HEAD) | A simple guide to HTML &amp;lt;head&amp;gt; elements | joshbuchea | 30269 |
-| 21 |  [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | :iphone: Collaborative List of Open-Source iOS Apps | dkhamsing | 54135 |
-| 22 |  [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) | A curated list of software and architecture related design patterns. | DovAmir | 50364 |
-| 23 |  [awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) | :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: | DopplerHQ | 86248 |
+| 21 |  [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | :iphone: Collaborative List of Open-Source iOS Apps | dkhamsing | 54147 |
+| 22 |  [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) | A curated list of software and architecture related design patterns. | DovAmir | 50372 |
+| 23 |  [awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) | :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: | DopplerHQ | 86257 |
 | 24 |  [css-protips](https://github.com/AllThingsSmitty/css-protips) | A collection of tips to help take your CSS skills pro. 🕹 | AllThingsSmitty | 30319 |
-| 25 |  [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) | Manually curated collection of resources for frontend web developers. | dypsilon | 48214 |
+| 25 |  [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) | Manually curated collection of resources for frontend web developers. | dypsilon | 48219 |
 | 26 |  [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | Master the command line, in one page | jlevy | 163021 |
-| 27 |  [1x.engineer](https://github.com/cutenode/1x.engineer) | The official website of 1x Engineers around the world | cutenode | 2114 |
+| 27 |  [1x.engineer](https://github.com/cutenode/1x.engineer) | The official website of 1x Engineers around the world | cutenode | 2115 |
 | 28 |  [awesome-decentralized](https://github.com/croqaz/awesome-decentralized) | 🕶 Awesome list of distributed, decentralized, p2p apps and tools 👍 | croqaz | 1068 |
 | 29 |  [naming-cheatsheet](https://github.com/kettanaito/naming-cheatsheet) | Comprehensive language-agnostic guidelines on variables naming. Home of the A/HC/LC pattern. | kettanaito | 14207 |
 | 30 |  [human-interface-guidelines-extras](https://github.com/sindresorhus/human-interface-guidelines-extras) | Community additions to Apple&#39;s Human Interface Guidelines | sindresorhus | 274 |
 | 31 |  [simple-graph](https://github.com/dpapathanasiou/simple-graph) | This is a simple graph database in SQLite, inspired by &#34;SQLite as a document database&#34; | dpapathanasiou | 1529 |
 | 32 |  [authentication-strategies.js](https://github.com/octokit/authentication-strategies.js) | GitHub API authentication strategies for Browsers, Node.js, and Deno | octokit | 325 |
 | 33 |  [automation](https://github.com/swyxio/automation) | bots and their source | swyxio | 76 |
-| 34 |  [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | A topic-centric list of HQ open datasets. | awesomedata | 81245 |
+| 34 |  [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | A topic-centric list of HQ open datasets. | awesomedata | 81265 |
 | 35 |  [bones](https://github.com/ianmcburnie/bones) | Accessible HTML code patterns for common UI widgets such as tabs, menus, dialogs, etc. | ianmcburnie | 96 |
 | 36 |  [NewGrad-2021](https://github.com/pittcsc/NewGrad-2021) | A collection of New Grad full time roles in SWE, Quant, and PM. | pittcsc | 1759 |
 | 37 |  [excalidraw-ui](https://github.com/vadimdemedes/excalidraw-ui) | Collection of reusable UI elements for Excalidraw | vadimdemedes | 180 |
-| 38 |  [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | 🔬 A curated list of awesome LLMs &amp; deep learning strategies &amp; tools in financial market. | georgezouq | 6856 |
+| 38 |  [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | 🔬 A curated list of awesome LLMs &amp; deep learning strategies &amp; tools in financial market. | georgezouq | 6857 |
 | 39 |  [pihole-unbound](https://github.com/anudeepND/pihole-unbound) | Guide to setup Unbound recursive DNS resolver with Pi-Hole. With additional configs for speed and security!! 🚀🔒 | anudeepND | 367 |
-| 40 |  [dracula-theme](https://github.com/dracula/dracula-theme) | 🧛🏻‍♂️ One theme. All platforms. | dracula | 23627 |
-| 41 |  [wallpaper](https://github.com/dracula/wallpaper) | 🧛🏻‍♂️ Dark wallpapers for Dracula | dracula | 450 |
-| 42 |  [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) | A collection of (mostly) technical things every software developer should know about | mtdvio | 100712 |
+| 40 |  [dracula-theme](https://github.com/dracula/dracula-theme) | 🧛🏻‍♂️ One theme. All platforms. | dracula | 23630 |
+| 41 |  [wallpaper](https://github.com/dracula/wallpaper) | 🧛🏻‍♂️ Dark wallpapers for Dracula | dracula | 451 |
+| 42 |  [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) | A collection of (mostly) technical things every software developer should know about | mtdvio | 100714 |
 | 43 |  [quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) | List of useful Quick Look plugins for developers | sindresorhus | 18840 |
-| 44 |  [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) | A curated list of cryptography resources and links. | sobolevn | 7253 |
-| 45 |  [awesome-compilers](https://github.com/aalhour/awesome-compilers) | :sunglasses: Curated list of awesome resources on Compilers, Interpreters and Runtimes | aalhour | 9990 |
-| 46 |  [tunnelto](https://github.com/agrinman/tunnelto) | Expose your local web server to the internet with a public URL. | agrinman | 7180 |
-| 47 |  [API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) | Checklist of the most important security countermeasures when designing, testing, and releasing your API | shieldfy | 23398 |
-| 48 |  [roadmap](https://github.com/github/roadmap) | GitHub public roadmap | github | 9031 |
-| 49 |  [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers) | For when people get too hyped up about things | hwayne | 7340 |
-| 50 |  [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | A list of awesome beginners-friendly projects. | MunGell | 92974 |
+| 44 |  [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) | A curated list of cryptography resources and links. | sobolevn | 7254 |
+| 45 |  [awesome-compilers](https://github.com/aalhour/awesome-compilers) | :sunglasses: Curated list of awesome resources on Compilers, Interpreters and Runtimes | aalhour | 9991 |
+| 46 |  [tunnelto](https://github.com/agrinman/tunnelto) | Expose your local web server to the internet with a public URL. | agrinman | 7181 |
+| 47 |  [API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) | Checklist of the most important security countermeasures when designing, testing, and releasing your API | shieldfy | 23400 |
+| 48 |  [roadmap](https://github.com/github/roadmap) | GitHub public roadmap | github | 9034 |
+| 49 |  [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers) | For when people get too hyped up about things | hwayne | 7339 |
+| 50 |  [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | A list of awesome beginners-friendly projects. | MunGell | 92998 |
 | 51 |  [css-in-readme-like-wat](https://github.com/sindresorhus/css-in-readme-like-wat) | Style your readme using CSS with this simple trick | sindresorhus | 5151 |
 | 52 |  [renaming](https://github.com/github/renaming) | Guidance for changing the default branch name for GitHub repositories | github | 2456 |
 | 53 |  [pyston_v1](https://github.com/pyston/pyston_v1) | The previous version of Pyston, a faster implementation of the Python programming language.  Please use this link for the new repository: | pyston | 4830 |
 | 54 |  [gpt-3](https://github.com/openai/gpt-3) | GPT-3: Language Models are Few-Shot Learners | openai | 15672 |
 | 55 |  [pi-hole-unbound-wireguard](https://github.com/notasausage/pi-hole-unbound-wireguard) | Turning your Raspberry Pi into an ad-blocking VPN with built-in DNS resolution using Pi-Hole, Unbound &amp; WireGuard. | notasausage | 511 |
-| 56 |  [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 😎 A curated list of awesome GitHub Profile which updates in real time | abhisheknaiidu | 32041 |
+| 56 |  [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 😎 A curated list of awesome GitHub Profile which updates in real time | abhisheknaiidu | 32050 |
 | 57 |  [github-merge-strategies](https://github.com/MarcBoissonneault/github-merge-strategies) | GitHub Merge strategies explained by examples | MarcBoissonneault | 23 |
-| 58 |  [API](https://github.com/HackerNews/API) | Documentation and Samples for the Official HN API | HackerNews | 13531 |
+| 58 |  [API](https://github.com/HackerNews/API) | Documentation and Samples for the Official HN API | HackerNews | 13533 |
 | 59 |  [awesome-command-line-apps](https://github.com/herrbischoff/awesome-command-line-apps) | :shell: Use your terminal shell to do awesome things. | herrbischoff | 4247 |
 | 60 |  [github-stars](https://github.com/nikivdev/github-stars) | Curated list of my GitHub stars | nikivdev | 72 |
 | 61 |  [awesome-css-variables](https://github.com/notoriousb1t/awesome-css-variables) | A curated list of all awesome libraries and resources for CSS Variables | notoriousb1t | 184 |
-| 62 |  [awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) | 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. | dipakkr | 22795 |
+| 62 |  [awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) | 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. | dipakkr | 22800 |
 | 63 |  [thank-you-github](https://github.com/thank-you-github/thank-you-github) | An open letter of gratitude to GitHub | thank-you-github | 1991 |
 | 64 |  [awesome-stars](https://github.com/abhijithvijayan/awesome-stars) | A curated list of my GitHub stars by stargazed | abhijithvijayan | 94 |
 | 65 |  [Marketing-for-Engineers](https://github.com/goabstract/Marketing-for-Engineers) | A curated collection of marketing articles &amp; tools to grow your product. | goabstract | 13302 |
 | 66 |  [graduation](https://github.com/github-education-resources/graduation) | $ git remote &amp;lt;graduation&amp;gt; yearbook | github-education-resources | 743 |
 | 67 |  [opencollective](https://github.com/opencollective/opencollective) | We&#39;re tracking all our Issues, RFCs and a few other documents in this repository. | opencollective | 2297 |
 | 68 |  [src](https://github.com/kiwibrowser/src) | Source-code used in Kiwi Browser for Android | kiwibrowser | 2959 |
-| 69 |  [awesome-readme](https://github.com/matiassingers/awesome-readme) | A curated list of awesome READMEs | matiassingers | 21898 |
+| 69 |  [awesome-readme](https://github.com/matiassingers/awesome-readme) | A curated list of awesome READMEs | matiassingers | 21904 |
 | 70 |  [wireguard_ansible](https://github.com/iamckn/wireguard_ansible) | Ansible scripts for the set up a typical wireguard VPN connection | iamckn | 324 |
 | 71 |  [static-tweet](https://github.com/lfades/static-tweet) |  | lfades | 686 |
-| 72 |  [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | List of Computer Science courses with video lectures. | Developer-Y | 85282 |
+| 72 |  [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | List of Computer Science courses with video lectures. | Developer-Y | 85290 |
 | 73 |  [rpi-ubuntu](https://github.com/StefanScherer/rpi-ubuntu) | How to run Ubuntu with Docker on Raspberry Pi 3/4 | StefanScherer | 24 |
 | 74 |  [awesome-react-hooks](https://github.com/rehooks/awesome-react-hooks) | Awesome React Hooks | rehooks | 10291 |
-| 75 |  [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet) | Docker Cheat Sheet | wsargent | 22548 |
-| 76 |  [githubbox](https://github.com/dferber90/githubbox) | 🏖 Open any GitHub repo in CodeSandbox by changing the hostname | dferber90 | 636 |
-| 77 |  [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | A list of Free Software network services and web applications which can be hosted on your own servers | awesome-selfhosted | 350955 |
+| 75 |  [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet) | Docker Cheat Sheet | wsargent | 22547 |
+| 76 |  [githubbox](https://github.com/dferber90/githubbox) | 🏖 Open any GitHub repo in CodeSandbox by changing the hostname | dferber90 | 637 |
+| 77 |  [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | A list of Free Software network services and web applications which can be hosted on your own servers | awesome-selfhosted | 351299 |
 | 78 |  [decentralized-video-chat](https://github.com/ianramzy/decentralized-video-chat) | 🚀 Zipcall- Acquired @ 250k users 🚀 Peer to peer browser video calling platform with unmatched video quality and latency. | ianramzy | 3305 |
 | 79 |  [tsconfig](https://github.com/abhijithvijayan/tsconfig) | TypeScript configuration I use for my projects | abhijithvijayan | 1 |
 | 80 |  [Awesome-WebExtensions](https://github.com/fregante/Awesome-WebExtensions) | A curated list of awesome resources for WebExtensions development. | fregante | 1531 |
-| 81 |  [COVID-19](https://github.com/CSSEGISandData/COVID-19) | Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE | CSSEGISandData | 28841 |
-| 82 |  [gitignore](https://github.com/github/gitignore) | A collection of useful .gitignore templates | github | 176935 |
+| 81 |  [COVID-19](https://github.com/CSSEGISandData/COVID-19) | Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE | CSSEGISandData | 28840 |
+| 82 |  [gitignore](https://github.com/github/gitignore) | A collection of useful .gitignore templates | github | 176946 |
 | 83 |  [be-a-hacker](https://github.com/s0md3v/be-a-hacker) | roadmap for a self-taught hacker | s0md3v | 2923 |
-| 84 |  [lens](https://github.com/lensapp/lens) | Lens - The way the world runs Kubernetes | lensapp | 23237 |
+| 84 |  [lens](https://github.com/lensapp/lens) | Lens - The way the world runs Kubernetes | lensapp | 23239 |
 | 85 |  [awesome-hyper](https://github.com/bnb/awesome-hyper) | 🖥 Delightful Hyper plugins, themes, and resources | bnb | 11031 |
-| 86 |  [awesome-react](https://github.com/enaqx/awesome-react) | A collection of awesome things regarding React ecosystem | enaqx | 75721 |
+| 86 |  [awesome-react](https://github.com/enaqx/awesome-react) | A collection of awesome things regarding React ecosystem | enaqx | 75725 |
 | 87 |  [RPi3](https://github.com/pftf/RPi3) | Raspberry Pi 3 UEFI Firmware Images | pftf | 324 |
 | 88 |  [mysterium](https://github.com/coseyfannitutti/mysterium) | TKL keyboard that can be entirely assembled using only through hole components, including usb type-c | coseyfannitutti | 542 |
 | 89 |  [shades-of-purple-vscode](https://github.com/ahmadawais/shades-of-purple-vscode) | 🦄 Shades of Purple offers a hand-picked selection of bold and vibrant shades of purple that will transform your code into a visually stunning masterpiece. With its carefully crafted color palette, this theme brings a sense of style, elegance, and whimsy to your favorite code editor, making your coding sessions a delightful journey of creativity. | ahmadawais | 796 |
-| 90 |  [archive-program](https://github.com/github/archive-program) | The GitHub Archive Program &amp; Arctic Code Vault | github | 3128 |
-| 91 |  [The-Open-Book](https://github.com/joeycastillo/The-Open-Book) |  | joeycastillo | 8116 |
-| 92 |  [public-api-lists](https://github.com/public-api-lists/public-api-lists) | A curated list of free public APIs — searchable, community-maintained, with a free JSON API. | public-api-lists | 16697 |
-| 93 |  [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. | trimstray | 269744 |
-| 94 |  [awesome-chaos-engineering](https://github.com/dastergon/awesome-chaos-engineering) | A curated list of Chaos Engineering resources. | dastergon | 6720 |
+| 90 |  [archive-program](https://github.com/github/archive-program) | The GitHub Archive Program &amp; Arctic Code Vault | github | 3127 |
+| 91 |  [The-Open-Book](https://github.com/joeycastillo/The-Open-Book) |  | joeycastillo | 8117 |
+| 92 |  [public-api-lists](https://github.com/public-api-lists/public-api-lists) | A curated list of free public APIs — searchable, community-maintained, with a free JSON API. | public-api-lists | 16703 |
+| 93 |  [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. | trimstray | 270048 |
+| 94 |  [awesome-chaos-engineering](https://github.com/dastergon/awesome-chaos-engineering) | A curated list of Chaos Engineering resources. | dastergon | 6721 |
 | 95 |  [backendlore](https://github.com/fpereiro/backendlore) | How I write backends | fpereiro | 5384 |
-| 96 |  [Get_Better_at_CP_in_2_Months](https://github.com/sahilbansal17/Get_Better_at_CP_in_2_Months) | This contains the curriculum that I will follow to get better at Competitive Programming in 2 months. | sahilbansal17 | 1092 |
+| 96 |  [Get_Better_at_CP_in_2_Months](https://github.com/sahilbansal17/Get_Better_at_CP_in_2_Months) | This contains the curriculum that I will follow to get better at Competitive Programming in 2 months. | sahilbansal17 | 1093 |
 | 97 |  [Software-Engineering-Papers](https://github.com/manjunath5496/Software-Engineering-Papers) | &#34;I got more interested in the calculator than I did in the problem.&#34; ― Fernando Corbató | manjunath5496 | 7 |
 | 98 |  [how-to-exit-vim](https://github.com/hakluke/how-to-exit-vim) | Below are some simple methods for exiting vim. | hakluke | 7199 |
 | 99 |  [DevYouTubeList](https://github.com/ErikCH/DevYouTubeList) | List of Development YouTube Channels | ErikCH | 5032 |
-| 100 |  [browser-2020](https://github.com/luruke/browser-2020) | Things you can do with a browser in 2020 ☕️ | luruke | 7960 |
-| 101 |  [awesome-shell](https://github.com/alebcay/awesome-shell) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | alebcay | 38159 |
+| 100 |  [browser-2020](https://github.com/luruke/browser-2020) | Things you can do with a browser in 2020 ☕️ | luruke | 7961 |
+| 101 |  [awesome-shell](https://github.com/alebcay/awesome-shell) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | alebcay | 38162 |
 | 102 |  [awesome-react-renderer](https://github.com/chentsulin/awesome-react-renderer) | Awesome list of React Renderer | chentsulin | 2062 |
 | 103 |  [flexbugs](https://github.com/philipwalton/flexbugs) | A community-curated list of flexbox issues and cross-browser workarounds for them. | philipwalton | 13514 |
 | 104 |  [night-owl-slack](https://github.com/clouby/night-owl-slack) | Night Owl for Slack 🦉 | clouby | 58 |
-| 105 |  [night-owl-vscode-theme](https://github.com/sdras/night-owl-vscode-theme) | 🌌 NIGHT OWL: A VS Code dark theme for contrast for nighttime coding, 🦉 LIGHT OWL: a daytime light theme | sdras | 2956 |
+| 105 |  [night-owl-vscode-theme](https://github.com/sdras/night-owl-vscode-theme) | 🌌 NIGHT OWL: A VS Code dark theme for contrast for nighttime coding, 🦉 LIGHT OWL: a daytime light theme | sdras | 2957 |
 | 106 |  [FiraCodeiScript](https://github.com/kencrocken/FiraCodeiScript) | Mashup Font of FiraCode and Script12 | kencrocken | 1446 |
 | 107 |  [url-shortener](https://github.com/ceadoor/url-shortener) | Simple URL Shortener using Netlify Redirects | ceadoor | 1 |
 | 108 |  [the-road-to-learn-react](https://github.com/the-road-to-learn-react/the-road-to-learn-react) | 📓The Road to learn React: Your journey to master plain yet pragmatic React.js | the-road-to-learn-react | 2798 |
-| 109 |  [Awesome-Cellular-Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) | Awesome-Cellular-Hacking | W00t3k | 4207 |
+| 109 |  [Awesome-Cellular-Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) | Awesome-Cellular-Hacking | W00t3k | 4209 |
 | 110 |  [dev-to-extension-pack](https://github.com/nickytonline/dev-to-extension-pack) | VS Code Extension Pack for Devs working on dev.to | nickytonline | 3 |
-| 111 |  [api-guidelines](https://github.com/microsoft/api-guidelines) | Microsoft REST API Guidelines | microsoft | 23371 |
+| 111 |  [api-guidelines](https://github.com/microsoft/api-guidelines) | Microsoft REST API Guidelines | microsoft | 23375 |
 | 112 |  [why_bump_android_minsdk](https://github.com/kaushikgopal/why_bump_android_minsdk) | Why you should bump your Android app minsdk? | kaushikgopal | 220 |
 | 113 |  [awesome-oss-funding](https://github.com/sustainers/awesome-oss-funding) | A curated list of awesome resources for funding open source projects and authors. | sustainers | 438 |
 | 114 |  [You-Dont-Need](https://github.com/you-dont-need/You-Dont-Need) | People choose popular projects, often not because it applies to their problems | you-dont-need | 3631 |
@@ -1743,64 +1743,64 @@
 | 118 |  [awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs) | :notebook_with_decorative_cover: :books: A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for universal server-rendered React applications) | unicodeveloper | 11101 |
 | 119 |  [cse-labs](https://github.com/ceadoor/cse-labs) | Lab Experiments / Solutions through out Engineering course | ceadoor | 6 |
 | 120 |  [frontend-architecture-topics](https://github.com/stevekinney/frontend-architecture-topics) | What constitutes front-end architecture? | stevekinney | 386 |
-| 121 |  [Back-End-Developer-Interview-Questions](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions) | A list of back-end related questions you can be inspired from to interview potential candidates, test yourself or completely ignore | arialdomartini | 16993 |
-| 122 |  [awesome-scifi](https://github.com/sindresorhus/awesome-scifi) | Sci-Fi worth consuming | sindresorhus | 5203 |
-| 123 |  [getting-a-gig](https://github.com/cassidoo/getting-a-gig) | Guide for getting a gig as a tech student. | cassidoo | 7912 |
+| 121 |  [Back-End-Developer-Interview-Questions](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions) | A list of back-end related questions you can be inspired from to interview potential candidates, test yourself or completely ignore | arialdomartini | 16992 |
+| 122 |  [awesome-scifi](https://github.com/sindresorhus/awesome-scifi) | Sci-Fi worth consuming | sindresorhus | 5204 |
+| 123 |  [getting-a-gig](https://github.com/cassidoo/getting-a-gig) | Guide for getting a gig as a tech student. | cassidoo | 7913 |
 | 124 |  [zsh-dirnav](https://github.com/gparker42/zsh-dirnav) | Directory navigation functions for zsh | gparker42 | 94 |
-| 125 |  [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | A book series (2 published editions) on the JS language. | getify | 184841 |
+| 125 |  [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | A book series (2 published editions) on the JS language. | getify | 184828 |
 | 126 |  [rust-for-js-peeps](https://github.com/yoshuawuyts/rust-for-js-peeps) | Know JS, want to try Rust, but not sure where to start? This is for you! | yoshuawuyts | 1273 |
 | 127 |  [toml](https://github.com/toml-lang/toml) | Tom&#39;s Obvious, Minimal Language | toml-lang | 20692 |
 | 128 |  [alfred-shrugify](https://github.com/califa/alfred-shrugify) | Alfred Shrugged | califa | 23 |
-| 129 |  [awesome-cpp](https://github.com/fffaraz/awesome-cpp) | A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff. | fffaraz | 75154 |
-| 130 |  [app-ideas](https://github.com/florinpop17/app-ideas) | A Collection of application ideas which can be used to improve your coding skills. | florinpop17 | 99154 |
+| 129 |  [awesome-cpp](https://github.com/fffaraz/awesome-cpp) | A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff. | fffaraz | 75163 |
+| 130 |  [app-ideas](https://github.com/florinpop17/app-ideas) | A Collection of application ideas which can be used to improve your coding skills. | florinpop17 | 99170 |
 | 131 |  [amazing-android-apps](https://github.com/Mybridge/amazing-android-apps) | Amazing open source Android apps written in Java. | Mybridge | 1361 |
-| 132 |  [eng-practices](https://github.com/google/eng-practices) | Google&#39;s Engineering Practices documentation | google | 23267 |
+| 132 |  [eng-practices](https://github.com/google/eng-practices) | Google&#39;s Engineering Practices documentation | google | 23266 |
 | 133 |  [reverse-interview](https://github.com/viraptor/reverse-interview) | Questions to ask the company during your interview | viraptor | 28703 |
-| 134 |  [server-configs-nginx](https://github.com/h5bp/server-configs-nginx) | Nginx HTTP server boilerplate configs | h5bp | 11567 |
+| 134 |  [server-configs-nginx](https://github.com/h5bp/server-configs-nginx) | Nginx HTTP server boilerplate configs | h5bp | 11568 |
 | 135 |  [awesome-distributed-systems](https://github.com/rShetty/awesome-distributed-systems) | Awesome list of distributed systems resources | rShetty | 1644 |
-| 136 |  [awesome-actions](https://github.com/sdras/awesome-actions) | A curated list of awesome actions to use on GitHub | sdras | 28558 |
+| 136 |  [awesome-actions](https://github.com/sdras/awesome-actions) | A curated list of awesome actions to use on GitHub | sdras | 28559 |
 | 137 |  [intro-to-bash](https://github.com/codenameyau/intro-to-bash) | Intro to bash with real-world examples and command-line tips | codenameyau | 9 |
 | 138 |  [awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists) | 📌✨ A collection of awesome dynamic pinned gists for GitHub | matchai | 2126 |
 | 139 |  [ResumeSample](https://github.com/geekcompany/ResumeSample) | Resume template for Chinese programmers . 程序员简历模板系列。包括PHP程序员简历模板、iOS程序员简历模板、Android程序员简历模板、Web前端程序员简历模板、Java程序员简历模板、C/C++程序员简历模板、NodeJS程序员简历模板、架构师简历模板以及通用程序员简历模板 | geekcompany | 28380 |
-| 140 |  [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY] | sindresorhus | 67980 |
+| 140 |  [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY] | sindresorhus | 67987 |
 | 141 |  [next-plugins](https://github.com/vercel/next-plugins) | Official Next.js plugins | vercel | 2660 |
 | 142 |  [interview](https://github.com/Olshansk/interview) | Everything you need to prepare for your technical interview | Olshansk | 18397 |
 | 143 |  [backend-best-practices](https://github.com/futurice/backend-best-practices) | An evolving description of general best practices for backend development. | futurice | 2404 |
 | 144 |  [nginx-tuning](https://github.com/denji/nginx-tuning) | NGINX tuning for best performance | denji | 2711 |
 | 145 |  [discount-for-student-dev](https://github.com/AchoArnold/discount-for-student-dev) | This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students | AchoArnold | 3406 |
-| 146 |  [commit-messages-guide](https://github.com/RomuloOliveira/commit-messages-guide) | A guide to understand the importance of commit messages and how to write them well | RomuloOliveira | 6761 |
+| 146 |  [commit-messages-guide](https://github.com/RomuloOliveira/commit-messages-guide) | A guide to understand the importance of commit messages and how to write them well | RomuloOliveira | 6760 |
 | 147 |  [awesome-redux](https://github.com/xgrommx/awesome-redux) | Awesome list of Redux examples and middlewares | xgrommx | 12307 |
 | 148 |  [Windows10-Privacy](https://github.com/adolfintel/Windows10-Privacy) | Windows 10 Privacy Guide | adolfintel | 1400 |
 | 149 |  [awesome-gnome](https://github.com/Kazhnuz/awesome-gnome) | A curated list of awesome apps, extensions, modules, themes and tools for the Gnome Desktop Environment. | Kazhnuz | 1651 |
-| 150 |  [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | An evolving how-to guide for securing a Linux server. | imthenachoman | 32171 |
+| 150 |  [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | An evolving how-to guide for securing a Linux server. | imthenachoman | 32175 |
 | 151 |  [awesome-nodejs-projects](https://github.com/sqreen/awesome-nodejs-projects) | Curated list of awesome open-source applications made with Node.js | sqreen | 5594 |
 | 152 |  [My-Code-Adventures](https://github.com/athul/My-Code-Adventures) | Links to Websites, Blogs, code etc.... | athul | 4 |
 | 153 |  [awesome-parcel](https://github.com/parcel-bundler/awesome-parcel) | 🔗 A curated list of awesome Parcel resources, libraries, tools and boilerplates | parcel-bundler | 1391 |
-| 154 |  [Public-APIs](https://github.com/n0shake/Public-APIs) | 📚 A public list of APIs from round the web. | n0shake | 24218 |
-| 155 |  [cdnjs](https://github.com/cdnjs/cdnjs) | 🤖 CDN assets - The #1 free and open source CDN built to make life easier for developers. | cdnjs | 10738 |
-| 156 |  [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) | A curated list of awesome places to learn and/or practice algorithms. | tayllan | 25704 |
-| 157 |  [android-best-practices](https://github.com/futurice/android-best-practices) | Do&#39;s and Don&#39;ts for Android development, by Futurice developers | futurice | 20374 |
-| 158 |  [machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) | A complete daily plan for studying to become a machine learning engineer. | ZuzooVn | 28892 |
-| 159 |  [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | A list of cool features of Git and GitHub. | tiimgreen | 61275 |
-| 160 |  [coding-interview-university](https://github.com/jwasham/coding-interview-university) | A complete computer science study plan to become a software engineer. | jwasham | 366231 |
-| 161 |  [awesome](https://github.com/sindresorhus/awesome) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | sindresorhus | 560212 |
+| 154 |  [Public-APIs](https://github.com/n0shake/Public-APIs) | 📚 A public list of APIs from round the web. | n0shake | 24221 |
+| 155 |  [cdnjs](https://github.com/cdnjs/cdnjs) | 🤖 CDN assets - The #1 free and open source CDN built to make life easier for developers. | cdnjs | 10739 |
+| 156 |  [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) | A curated list of awesome places to learn and/or practice algorithms. | tayllan | 25707 |
+| 157 |  [android-best-practices](https://github.com/futurice/android-best-practices) | Do&#39;s and Don&#39;ts for Android development, by Futurice developers | futurice | 20373 |
+| 158 |  [machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) | A complete daily plan for studying to become a machine learning engineer. | ZuzooVn | 28889 |
+| 159 |  [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | A list of cool features of Git and GitHub. | tiimgreen | 61296 |
+| 160 |  [coding-interview-university](https://github.com/jwasham/coding-interview-university) | A complete computer science study plan to become a software engineer. | jwasham | 366273 |
+| 161 |  [awesome](https://github.com/sindresorhus/awesome) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | sindresorhus | 560822 |
 | 162 |  [How-to-Use-GitHub](https://github.com/llSourcell/How-to-Use-GitHub) | This is the supplementary material for &#34;How to Use GitHub&#34; By Siraj Raval on Youtube | llSourcell | 341 |
-| 163 |  [material-design-icons](https://github.com/google/material-design-icons) | Material Design icons by Google (Material Symbols) | google | 54613 |
+| 163 |  [material-design-icons](https://github.com/google/material-design-icons) | Material Design icons by Google (Material Symbols) | google | 54615 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## PHP
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers. | coollabsio | 68806 |
+| 1 |  [coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers. | coollabsio | 68823 |
 | 2 |  [ruTorrent](https://github.com/Novik/ruTorrent) | Yet another web front-end for rTorrent | Novik | 2200 |
 | 3 |  [core](https://github.com/owncloud/core) | :cloud: ownCloud web server core (Files, DAV, etc.) | owncloud | 8859 |
 | 4 |  [gunther](https://github.com/monicahq/gunther) | Laravel translations updater on Crowdin | monicahq | 4 |
-| 5 |  [monica](https://github.com/monicahq/monica) | Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships. | monicahq | 26167 |
-| 6 |  [pixelfed](https://github.com/pixelfed/pixelfed) | Photo Sharing. For Everyone. | pixelfed | 7180 |
-| 7 |  [passbolt_api](https://github.com/passbolt/passbolt_api) | Passbolt Community Edition (CE) API. The JSON API for the open source password manager for teams! | passbolt | 6295 |
+| 5 |  [monica](https://github.com/monicahq/monica) | Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships. | monicahq | 26170 |
+| 6 |  [pixelfed](https://github.com/pixelfed/pixelfed) | Photo Sharing. For Everyone. | pixelfed | 7183 |
+| 7 |  [passbolt_api](https://github.com/passbolt/passbolt_api) | Passbolt Community Edition (CE) API. The JSON API for the open source password manager for teams! | passbolt | 6297 |
 | 8 |  [git-deploy](https://github.com/vicenteguerra/git-deploy) | Php Script for Auto-Pull in server (Using WebHook from GitLab, GitHub and Bitbucket) | vicenteguerra | 644 |
-| 9 |  [server](https://github.com/nextcloud/server) | ☁️ Nextcloud server, a safe home for all your data | nextcloud | 38092 |
+| 9 |  [server](https://github.com/nextcloud/server) | ☁️ Nextcloud server, a safe home for all your data | nextcloud | 38104 |
 | 10 |  [Faker](https://github.com/fzaninotto/Faker) | Faker is a PHP library that generates fake data for you | fzaninotto | 26586 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1808,7 +1808,7 @@
 ## PLpgSQL
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [pgFormatter](https://github.com/darold/pgFormatter) | A PostgreSQL SQL syntax beautifier that can work as a console program or as a CGI. On-line demo site at http://sqlformat.darold.net/ | darold | 1964 |
+| 1 |  [pgFormatter](https://github.com/darold/pgFormatter) | A PostgreSQL SQL syntax beautifier that can work as a console program or as a CGI. On-line demo site at http://sqlformat.darold.net/ | darold | 1965 |
 | 2 |  [node-sqlite3](https://github.com/TryGhost/node-sqlite3) | SQLite3 bindings for Node.js | TryGhost | 6404 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1824,16 +1824,16 @@
 ## Perl
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. | AlDanial | 23744 |
+| 1 |  [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. | AlDanial | 23746 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## PowerShell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Scoop](https://github.com/ScoopInstaller/Scoop) | A command-line installer for Windows. | ScoopInstaller | 24937 |
-| 2 |  [cmder](https://github.com/cmderdev/cmder) | Lovely console emulator package for Windows | cmderdev | 27036 |
-| 3 |  [Debloat-Windows-10](https://github.com/W4RH4WK/Debloat-Windows-10) | A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps | W4RH4WK | 6127 |
+| 1 |  [Scoop](https://github.com/ScoopInstaller/Scoop) | A command-line installer for Windows. | ScoopInstaller | 24944 |
+| 2 |  [cmder](https://github.com/cmderdev/cmder) | Lovely console emulator package for Windows | cmderdev | 27037 |
+| 3 |  [Debloat-Windows-10](https://github.com/W4RH4WK/Debloat-Windows-10) | A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps | W4RH4WK | 6126 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1847,107 +1847,107 @@
 ## Python
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. | commaai | 66908 |
+| 1 |  [openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. | commaai | 66939 |
 | 2 |  [ola-can-reference](https://github.com/abhi245y/ola-can-reference) | Community Ola scooter CAN reference: versioned message catalogs, decoded signals, source evidence, and contribution templates. | abhi245y | 4 |
-| 3 |  [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. | Gathin23 | 67332 |
-| 4 |  [gemma](https://github.com/google-deepmind/gemma) | Gemma open-weight LLM library, from Google DeepMind | google-deepmind | 5974 |
-| 5 |  [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn AI Engineering! Learn it. Build it. Ship it for others. | rohitg00 | 84527 |
-| 6 |  [kicadStepUpMod](https://github.com/easyw/kicadStepUpMod) | kicadStepUp: ECAD to MCAD FreeCAD WorkBench | easyw | 713 |
-| 7 |  [Reticulum](https://github.com/markqvist/Reticulum) | The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between. | markqvist | 7961 |
+| 3 |  [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. | Gathin23 | 67529 |
+| 4 |  [gemma](https://github.com/google-deepmind/gemma) | Gemma open-weight LLM library, from Google DeepMind | google-deepmind | 5978 |
+| 5 |  [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn AI Engineering! Learn it. Build it. Ship it for others. | rohitg00 | 84647 |
+| 6 |  [kicadStepUpMod](https://github.com/easyw/kicadStepUpMod) | kicadStepUp: ECAD to MCAD FreeCAD WorkBench | easyw | 714 |
+| 7 |  [Reticulum](https://github.com/markqvist/Reticulum) | The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between. | markqvist | 7974 |
 | 8 |  [platform-espressif32](https://github.com/pioarduino/platform-espressif32) | Espressif 32: pioarduino community platform compatible with PlatformIO | pioarduino | 827 |
 | 9 |  [hiring-agent](https://github.com/interviewstreet/hiring-agent) | AI agent to evaluate and score resumes. | interviewstreet | 7375 |
 | 10 |  [no-alexa](https://github.com/jvandewiel/no-alexa) | Reverse engineering various bits and pices of the 3rd gen amazon alexa echo dot | jvandewiel | 36 |
 | 11 |  [python-qrcode](https://github.com/lincolnloop/python-qrcode) | Python QR Code image generator | lincolnloop | 4974 |
-| 12 |  [espectre](https://github.com/francescopace/espectre) | Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing. | francescopace | 10098 |
-| 13 |  [magentic-ui](https://github.com/microsoft/magentic-ui) | MagenticLite is an experimental agent that works across the browser and local file system | microsoft | 10147 |
-| 14 |  [markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | microsoft | 205129 |
+| 12 |  [espectre](https://github.com/francescopace/espectre) | Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing. | francescopace | 10104 |
+| 13 |  [magentic-ui](https://github.com/microsoft/magentic-ui) | MagenticLite is an experimental agent that works across the browser and local file system | microsoft | 10148 |
+| 14 |  [markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | microsoft | 205374 |
 | 15 |  [frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump) | pull decrypted ipa from jailbreak device | AloneMonkey | 4051 |
 | 16 |  [dumb-init](https://github.com/Yelp/dumb-init) | A minimal init system for Linux containers | Yelp | 7322 |
-| 17 |  [inter](https://github.com/rsms/inter) | The Inter font family | rsms | 20242 |
+| 17 |  [inter](https://github.com/rsms/inter) | The Inter font family | rsms | 20246 |
 | 18 |  [big-sleep](https://github.com/lucidrains/big-sleep) | A simple command line tool for text to image generation, using OpenAI&#39;s CLIP and a BigGAN. Technique was originally created by https://twitter.com/advadnoun | lucidrains | 2572 |
 | 19 |  [yachalk](https://github.com/bluenote10/yachalk) | 🖍️  Terminal string styling done right | bluenote10 | 168 |
-| 20 |  [spotify-downloader](https://github.com/spotDL/spotify-downloader) | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found). | spotDL | 27362 |
+| 20 |  [spotify-downloader](https://github.com/spotDL/spotify-downloader) | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found). | spotDL | 27373 |
 | 21 |  [whatsapp-automation](https://github.com/Los-had/whatsapp-automation) | Automating whatsapp with python | Los-had | 63 |
 | 22 |  [jimbru](https://github.com/athul/jimbru) | A lightweight analytics server with FastAPI and deta.sh Base as DB. A glorified hit-counter of sorts 😁 | athul | 43 |
-| 23 |  [redis-py](https://github.com/redis/redis-py) | Redis Python client | redis | 13685 |
+| 23 |  [redis-py](https://github.com/redis/redis-py) | Redis Python client | redis | 13689 |
 | 24 |  [haveibeenfacebooked-api](https://github.com/alexdotpink/haveibeenfacebooked-api) |  | alexdotpink | 48 |
-| 25 |  [archinstall](https://github.com/archlinux/archinstall) | Arch Linux installer - guided, templates etc. | archlinux | 8608 |
-| 26 |  [praw](https://github.com/praw-dev/praw) | PRAW, an acronym for &#34;Python Reddit API Wrapper&#34;, is a python package that allows for simple access to Reddit&#39;s API. | praw-dev | 4319 |
+| 25 |  [archinstall](https://github.com/archlinux/archinstall) | Arch Linux installer - guided, templates etc. | archlinux | 8610 |
+| 26 |  [praw](https://github.com/praw-dev/praw) | PRAW, an acronym for &#34;Python Reddit API Wrapper&#34;, is a python package that allows for simple access to Reddit&#39;s API. | praw-dev | 4318 |
 | 27 |  [git-tools](https://github.com/MestreLion/git-tools) | Assorted git tools, including git-restore-mtime | MestreLion | 370 |
 | 28 |  [gdown](https://github.com/wkentaro/gdown) | Google Drive public file downloader when curl/wget fails. | wkentaro | 5544 |
-| 29 |  [pyinfra](https://github.com/pyinfra-dev/pyinfra) | 🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands. | pyinfra-dev | 6188 |
-| 30 |  [gallery-dl](https://github.com/mikf/gallery-dl) | Command-line program to download image galleries and collections from several image hosting sites | mikf | 21033 |
-| 31 |  [datasette](https://github.com/simonw/datasette) | An open source multi-tool for exploring and publishing data | simonw | 11868 |
+| 29 |  [pyinfra](https://github.com/pyinfra-dev/pyinfra) | 🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands. | pyinfra-dev | 6191 |
+| 30 |  [gallery-dl](https://github.com/mikf/gallery-dl) | Command-line program to download image galleries and collections from several image hosting sites | mikf | 21042 |
+| 31 |  [datasette](https://github.com/simonw/datasette) | An open source multi-tool for exploring and publishing data | simonw | 11871 |
 | 32 |  [Plex-Trakt-Scrobbler](https://github.com/trakt/Plex-Trakt-Scrobbler) | Add what you are watching on Plex to trakt.tv | trakt | 1453 |
-| 33 |  [GHunt](https://github.com/mxrch/GHunt) | 🕵️‍♂️ Offensive Google framework. | mxrch | 20149 |
+| 33 |  [GHunt](https://github.com/mxrch/GHunt) | 🕵️‍♂️ Offensive Google framework. | mxrch | 20157 |
 | 34 |  [micro-displays](https://github.com/igbit/micro-displays) | Micro Displays for Raspberry Pi | igbit | 296 |
-| 35 |  [Python](https://github.com/TheAlgorithms/Python) | All Algorithms implemented in Python | TheAlgorithms | 227049 |
+| 35 |  [Python](https://github.com/TheAlgorithms/Python) | All Algorithms implemented in Python | TheAlgorithms | 227046 |
 | 36 |  [macadmin-scripts](https://github.com/munki/macadmin-scripts) | Scripts of possible interest to macOS admins | munki | 2456 |
 | 37 |  [SuperTinyIcons](https://github.com/edent/SuperTinyIcons) | Under 1KB each! Super Tiny Icons are miniscule SVG versions of your favourite website and app logos | edent | 15453 |
-| 38 |  [Xiaomi-cloud-tokens-extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) | This tool retrieves tokens for all devices connected to Xiaomi cloud and encryption keys for BLE devices. | PiotrMachowski | 5109 |
-| 39 |  [httpx](https://github.com/encode/httpx) | A next generation HTTP client for Python. 🦋 | encode | 16218 |
+| 38 |  [Xiaomi-cloud-tokens-extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) | This tool retrieves tokens for all devices connected to Xiaomi cloud and encryption keys for BLE devices. | PiotrMachowski | 5111 |
+| 39 |  [httpx](https://github.com/encode/httpx) | A next generation HTTP client for Python. 🦋 | encode | 16229 |
 | 40 |  [diagrams](https://github.com/mingrammer/diagrams) | :art: Diagram as Code for prototyping cloud system architectures | mingrammer | 42872 |
 | 41 |  [WebTools.bundle](https://github.com/ukdtom/WebTools.bundle) | WebTools is a collection of tools for Plex Media Server. Like the Unsupported AppStore (UAS) | ukdtom | 1306 |
-| 42 |  [seaborn](https://github.com/mwaskom/seaborn) | Statistical data visualization in Python | mwaskom | 14170 |
-| 43 |  [mitogen](https://github.com/mitogen-hq/mitogen) | Distributed self-replicating programs in Python | mitogen-hq | 2557 |
-| 44 |  [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | :books: Freely available programming books | EbookFoundation | 404535 |
-| 45 |  [learn-python](https://github.com/trekhleb/learn-python) | 📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations. | trekhleb | 18814 |
+| 42 |  [seaborn](https://github.com/mwaskom/seaborn) | Statistical data visualization in Python | mwaskom | 14171 |
+| 43 |  [mitogen](https://github.com/mitogen-hq/mitogen) | Distributed self-replicating programs in Python | mitogen-hq | 2558 |
+| 44 |  [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | :books: Freely available programming books | EbookFoundation | 404570 |
+| 45 |  [learn-python](https://github.com/trekhleb/learn-python) | 📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations. | trekhleb | 18820 |
 | 46 |  [aiosql](https://github.com/nackjicholson/aiosql) | Simple SQL in Python | nackjicholson | 1420 |
 | 47 |  [pi-fan-controller](https://github.com/Howchoo/pi-fan-controller) | Raspberry Pi fan controller. | Howchoo | 252 |
-| 48 |  [pibooth](https://github.com/pibooth/pibooth) | The pibooth project provides a Photo Booth application out-of-the-box for Raspberry Pi and opencv compatible devices | pibooth | 846 |
+| 48 |  [pibooth](https://github.com/pibooth/pibooth) | The pibooth project provides a Photo Booth application out-of-the-box for Raspberry Pi and opencv compatible devices | pibooth | 847 |
 | 49 |  [DeOldify](https://github.com/jantic/DeOldify) | A Deep Learning based project for colorizing and restoring old images (and video!) | jantic | 18431 |
-| 50 |  [learn-regex](https://github.com/ziishaned/learn-regex) | Learn regex the easy way | ziishaned | 46003 |
-| 51 |  [qutebrowser](https://github.com/qutebrowser/qutebrowser) | A keyboard-driven, vim-like browser based on Python and Qt. | qutebrowser | 11822 |
-| 52 |  [cascadia-code](https://github.com/microsoft/cascadia-code) | This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal. | microsoft | 27981 |
-| 53 |  [thefuck](https://github.com/nvbn/thefuck) | Magnificent app which corrects your previous console command. | nvbn | 98390 |
+| 50 |  [learn-regex](https://github.com/ziishaned/learn-regex) | Learn regex the easy way | ziishaned | 45998 |
+| 51 |  [qutebrowser](https://github.com/qutebrowser/qutebrowser) | A keyboard-driven, vim-like browser based on Python and Qt. | qutebrowser | 11821 |
+| 52 |  [cascadia-code](https://github.com/microsoft/cascadia-code) | This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal. | microsoft | 27980 |
+| 53 |  [thefuck](https://github.com/nvbn/thefuck) | Magnificent app which corrects your previous console command. | nvbn | 98382 |
 | 54 |  [waka-readme-stats](https://github.com/anmol098/waka-readme-stats) | This GitHub action helps to add cool dev metrics to your github profile Readme | anmol098 | 4015 |
-| 55 |  [wtfpython](https://github.com/satwikkansal/wtfpython) | What the f*ck Python? 😱 | satwikkansal | 37169 |
-| 56 |  [linux-kernel-module-cheat](https://github.com/cirosantilli/linux-kernel-module-cheat) | The perfect emulation setup to study and develop the Linux kernel, kernel modules, QEMU, gem5 and x86_64, ARMv7 and ARMv8 userland and baremetal assembly, ANSI C, C++ and POSIX. GDB step debug and KGDB just work. Powered by Buildroot and crosstool-NG. Highly automated. Thoroughly documented. Automated tests. &#34;Tested&#34; in an Ubuntu 24.04 host. | cirosantilli | 4536 |
+| 55 |  [wtfpython](https://github.com/satwikkansal/wtfpython) | What the f*ck Python? 😱 | satwikkansal | 37170 |
+| 56 |  [linux-kernel-module-cheat](https://github.com/cirosantilli/linux-kernel-module-cheat) | The perfect emulation setup to study and develop the Linux kernel, kernel modules, QEMU, gem5 and x86_64, ARMv7 and ARMv8 userland and baremetal assembly, ANSI C, C++ and POSIX. GDB step debug and KGDB just work. Powered by Buildroot and crosstool-NG. Highly automated. Thoroughly documented. Automated tests. &#34;Tested&#34; in an Ubuntu 24.04 host. | cirosantilli | 4538 |
 | 57 |  [jiofi-cli](https://github.com/athul/jiofi-cli) | Get Details about your Jio-fi Network from the Terminal | athul | 36 |
 | 58 |  [Complex-YOLOv4-Pytorch](https://github.com/maudzung/Complex-YOLOv4-Pytorch) | The PyTorch Implementation based on YOLOv4 of the paper: &#34;Complex-YOLO: Real-time 3D Object Detection on Point Clouds&#34; | maudzung | 1333 |
 | 59 |  [pyotp](https://github.com/pyauth/pyotp) | Python One-Time Password Library | pyauth | 3366 |
-| 60 |  [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | huggingface | 22305 |
-| 61 |  [uvicorn](https://github.com/Kludex/uvicorn) | An ASGI web server, for Python. 🦄 | Kludex | 11240 |
+| 60 |  [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | huggingface | 22298 |
+| 61 |  [uvicorn](https://github.com/Kludex/uvicorn) | An ASGI web server, for Python. 🦄 | Kludex | 11239 |
 | 62 |  [flask-sqlalchemy](https://github.com/pallets-eco/flask-sqlalchemy) | Adds SQLAlchemy support to Flask | pallets-eco | 4300 |
 | 63 |  [django-friendship](https://github.com/revsys/django-friendship) | Django app to manage following and bi-directional friendships | revsys | 762 |
-| 64 |  [pyjwt](https://github.com/jpadilla/pyjwt) | JSON Web Token implementation in Python | jpadilla | 5740 |
-| 65 |  [Pyrebase](https://github.com/thisbejim/Pyrebase) | A simple python wrapper for the Firebase API. | thisbejim | 2070 |
-| 66 |  [awesome-python](https://github.com/vinta/awesome-python) | The definitive list that answers &#34;I want to do X in Python, which tool should I use?&#34; | vinta | 343187 |
-| 67 |  [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring | getsentry | 46065 |
+| 64 |  [pyjwt](https://github.com/jpadilla/pyjwt) | JSON Web Token implementation in Python | jpadilla | 5741 |
+| 65 |  [Pyrebase](https://github.com/thisbejim/Pyrebase) | A simple python wrapper for the Firebase API. | thisbejim | 2071 |
+| 66 |  [awesome-python](https://github.com/vinta/awesome-python) | The definitive list that answers &#34;I want to do X in Python, which tool should I use?&#34; | vinta | 343434 |
+| 67 |  [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring | getsentry | 46075 |
 | 68 |  [face_recognition](https://github.com/ageitgey/face_recognition) | The world&#39;s simplest facial recognition api for Python and the command line | ageitgey | 56942 |
 | 69 |  [geocode](https://github.com/ashikmeerankutty/geocode) | A Simple Geocoding Places API | ashikmeerankutty | 2 |
-| 70 |  [awesome-python-login-model](https://github.com/Kr1s77/awesome-python-login-model) | 😮python模拟登陆一些大型网站，还有一些简单的爬虫，希望对你们有所帮助❤️，如果喜欢记得给个star哦🌟 | Kr1s77 | 16212 |
+| 70 |  [awesome-python-login-model](https://github.com/Kr1s77/awesome-python-login-model) | 😮python模拟登陆一些大型网站，还有一些简单的爬虫，希望对你们有所帮助❤️，如果喜欢记得给个star哦🌟 | Kr1s77 | 16213 |
 | 71 |  [internetarchive](https://github.com/jjjake/internetarchive) | A Python and Command-Line Interface to Archive.org | jjjake | 1944 |
-| 72 |  [linkedin_scraper](https://github.com/joeyism/linkedin_scraper) | A library that scrapes Linkedin for user data | joeyism | 4767 |
+| 72 |  [linkedin_scraper](https://github.com/joeyism/linkedin_scraper) | A library that scrapes Linkedin for user data | joeyism | 4769 |
 | 73 |  [faceblur](https://github.com/telesoho/faceblur) | Recognize and blur all face in photo | telesoho | 53 |
-| 74 |  [gunicorn](https://github.com/benoitc/gunicorn) | gunicorn &#39;Green Unicorn&#39; is a WSGI HTTP Server for UNIX, fast clients and sleepy applications. | benoitc | 10738 |
-| 75 |  [locust](https://github.com/locustio/locust) | Write scalable load tests in plain Python 🚗💨 | locustio | 28380 |
-| 76 |  [d2l-en](https://github.com/d2l-ai/d2l-en) | Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge. | d2l-ai | 30225 |
-| 77 |  [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | A curated list of awesome Machine Learning frameworks, libraries and software. | josephmisiti | 75044 |
-| 78 |  [celery](https://github.com/celery/celery) | Distributed Task Queue (development branch) | celery | 29454 |
+| 74 |  [gunicorn](https://github.com/benoitc/gunicorn) | gunicorn &#39;Green Unicorn&#39; is a WSGI HTTP Server for UNIX, fast clients and sleepy applications. | benoitc | 10740 |
+| 75 |  [locust](https://github.com/locustio/locust) | Write scalable load tests in plain Python 🚗💨 | locustio | 28383 |
+| 76 |  [d2l-en](https://github.com/d2l-ai/d2l-en) | Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge. | d2l-ai | 30226 |
+| 77 |  [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | A curated list of awesome Machine Learning frameworks, libraries and software. | josephmisiti | 75048 |
+| 78 |  [celery](https://github.com/celery/celery) | Distributed Task Queue (development branch) | celery | 29452 |
 | 79 |  [newscatcher](https://github.com/kotartemiy/newscatcher) | Programmatically collect normalized news from (almost) any website. | kotartemiy | 2983 |
 | 80 |  [loginpass](https://github.com/authlib/loginpass) | Login with Google, GitHub, Twitter, Facebook and many other networks. | authlib | 318 |
-| 81 |  [authlib](https://github.com/authlib/authlib) | The ultimate Python library in building OAuth, OpenID Connect clients and servers. JWS, JWE, JWK, JWA, JWT included. | authlib | 5492 |
+| 81 |  [authlib](https://github.com/authlib/authlib) | The ultimate Python library in building OAuth, OpenID Connect clients and servers. JWS, JWE, JWK, JWA, JWT included. | authlib | 5493 |
 | 82 |  [Automated-Whatsapp](https://github.com/mnauf/Automated-Whatsapp) | Send reminders, schedule messages for your friends on whatsapp | mnauf | 8 |
 | 83 |  [gkeepapi](https://github.com/kiwiz/gkeepapi) | An unofficial client for the Google Keep API. | kiwiz | 1803 |
-| 84 |  [avatarify-python](https://github.com/alievk/avatarify-python) | Avatars for Zoom, Skype and other video-conferencing apps. | alievk | 16493 |
+| 84 |  [avatarify-python](https://github.com/alievk/avatarify-python) | Avatars for Zoom, Skype and other video-conferencing apps. | alievk | 16494 |
 | 85 |  [linux-gui-legacy](https://github.com/calexandru2018/linux-gui-legacy) | (Discontinued in favor of official client) GTK3 GUI client with systray, for ProtonVPN. Works on top of linux-cli. | calexandru2018 | 171 |
 | 86 |  [spotipy](https://github.com/spotipy-dev/spotipy) | A light weight Python library for the Spotify Web API | spotipy-dev | 5485 |
-| 87 |  [public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | public-apis | 506890 |
-| 88 |  [prefect](https://github.com/PrefectHQ/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | PrefectHQ | 24399 |
-| 89 |  [papers-we-love](https://github.com/papers-we-love/papers-we-love) | Papers from the computer science community to read and discuss. | papers-we-love | 112845 |
-| 90 |  [core](https://github.com/home-assistant/core) | :house_with_garden: Open source home automation that puts local control and privacy first. | home-assistant | 93410 |
+| 87 |  [public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | public-apis | 507152 |
+| 88 |  [prefect](https://github.com/PrefectHQ/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | PrefectHQ | 24405 |
+| 89 |  [papers-we-love](https://github.com/papers-we-love/papers-we-love) | Papers from the computer science community to read and discuss. | papers-we-love | 112869 |
+| 90 |  [core](https://github.com/home-assistant/core) | :house_with_garden: Open source home automation that puts local control and privacy first. | home-assistant | 93439 |
 | 91 |  [quokka](https://github.com/quokkaproject/quokka) | LOOKING FOR NEW MAINTAINER - Quokka is a Content Management System - `docker run --rm -it -p 5000:5000 quokka/quokka` | quokkaproject | 2218 |
 | 92 |  [mycroft-core](https://github.com/MycroftAI/mycroft-core) | Mycroft Core, the Mycroft Artificial Intelligence platform. | MycroftAI | 6606 |
 | 93 |  [python-socketio](https://github.com/miguelgrinberg/python-socketio) | Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio | miguelgrinberg | 4368 |
 | 94 |  [Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) | Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio | miguelgrinberg | 5499 |
 | 95 |  [Flask-Moment](https://github.com/miguelgrinberg/Flask-Moment) | Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-moment | miguelgrinberg | 378 |
-| 96 |  [posthog](https://github.com/PostHog/posthog) | :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP. | PostHog | 41816 |
+| 96 |  [posthog](https://github.com/PostHog/posthog) | :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP. | PostHog | 41822 |
 | 97 |  [pyright](https://github.com/microsoft/pyright) | Static Type Checker for Python | microsoft | 15793 |
 | 98 |  [howdoi](https://github.com/gleitz/howdoi) | instant coding answers via the command line | gleitz | 10841 |
-| 99 |  [synapse](https://github.com/matrix-org/synapse) | Synapse: Matrix homeserver written in Python/Twisted. | matrix-org | 12086 |
-| 100 |  [mypy](https://github.com/python/mypy) | Optional static typing for Python | python | 20801 |
-| 101 |  [electrum](https://github.com/spesmilo/electrum) | Electrum Bitcoin Wallet | spesmilo | 8735 |
+| 99 |  [synapse](https://github.com/matrix-org/synapse) | Synapse: Matrix homeserver written in Python/Twisted. | matrix-org | 12085 |
+| 100 |  [mypy](https://github.com/python/mypy) | Optional static typing for Python | python | 20800 |
+| 101 |  [electrum](https://github.com/spesmilo/electrum) | Electrum Bitcoin Wallet | spesmilo | 8734 |
 | 102 |  [tweepy](https://github.com/tweepy/tweepy) | Twitter for Python! | tweepy | 11185 |
 | 103 |  [neural-style](https://github.com/anishathalye/neural-style) | Neural style in TensorFlow! 🎨 | anishathalye | 5539 |
 | 104 |  [whitelist](https://github.com/anudeepND/whitelist) | A simple tool to add commonly white listed domains to your Pi-Hole setup. THIS REPO IS ARCHIVED, DO NOT USE SCRIPT TO SDD THE DOMAINS, IT IS NOT TESTED | anudeepND | 4365 |
@@ -1959,87 +1959,87 @@
 | 110 |  [linux-cli-community](https://github.com/Rafficer/linux-cli-community) | Linux command-line client for ProtonVPN. Written in Python. | Rafficer | 1362 |
 | 111 |  [microblog-authy](https://github.com/miguelgrinberg/microblog-authy) | Microblog application from the Flask Mega-Tutorial with added two-factor push authentication via Authy | miguelgrinberg | 30 |
 | 112 |  [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) | Python client library for Google Maps API Web Services | googlemaps | 4980 |
-| 113 |  [models](https://github.com/tensorflow/models) | Models and examples built with TensorFlow | tensorflow | 77615 |
+| 113 |  [models](https://github.com/tensorflow/models) | Models and examples built with TensorFlow | tensorflow | 77614 |
 | 114 |  [BMW-TensorFlow-Inference-API-GPU](https://github.com/BMW-InnovationLab/BMW-TensorFlow-Inference-API-GPU) | This is a repository for an object detection inference API using the Tensorflow framework. | BMW-InnovationLab | 311 |
-| 115 |  [manim](https://github.com/3b1b/manim) | Animation engine for explanatory math videos | 3b1b | 98271 |
+| 115 |  [manim](https://github.com/3b1b/manim) | Animation engine for explanatory math videos | 3b1b | 98307 |
 | 116 |  [flask-realworld-example-app](https://github.com/gothinkster/flask-realworld-example-app) | Exemplary real world JSON API built with Flask (Python) | gothinkster | 899 |
 | 117 |  [microblog](https://github.com/miguelgrinberg/microblog) | The microblogging application developed in my Flask Mega-Tutorial series. This version maps to the 2024 Edition of the tutorial. | miguelgrinberg | 4776 |
 | 118 |  [Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) | Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-migrate | miguelgrinberg | 2400 |
-| 119 |  [paho.mqtt.python](https://github.com/eclipse-paho/paho.mqtt.python) | paho.mqtt.python | eclipse-paho | 2443 |
+| 119 |  [paho.mqtt.python](https://github.com/eclipse-paho/paho.mqtt.python) | paho.mqtt.python | eclipse-paho | 2444 |
 | 120 |  [hbmqtt](https://github.com/njouanin/hbmqtt) | MQTT client/broker using Python asynchronous I/O | njouanin | 819 |
-| 121 |  [pipenv](https://github.com/pypa/pipenv) | Python Development Workflow for Humans. | pypa | 25017 |
-| 122 |  [pip](https://github.com/pypa/pip) | The Python package installer | pypa | 10364 |
+| 121 |  [pipenv](https://github.com/pypa/pipenv) | Python Development Workflow for Humans. | pypa | 25016 |
+| 122 |  [pip](https://github.com/pypa/pip) | The Python package installer | pypa | 10365 |
 | 123 |  [pipupgrade](https://github.com/achillesrasquinha/pipupgrade) | 🗽 Like yarn outdated/upgrade, but for pip. Upgrade all your pip packages and automate your Python Dependency Management. | achillesrasquinha | 590 |
 | 124 |  [flask-wtf](https://github.com/pallets-eco/flask-wtf) | Simple integration of Flask and WTForms, including CSRF, file upload and Recaptcha integration. | pallets-eco | 1508 |
 | 125 |  [flan](https://github.com/cloudflare/flan) | A pretty sweet vulnerability scanner | cloudflare | 4145 |
-| 126 |  [flask](https://github.com/pallets/flask) | The Python micro framework for building web applications. | pallets | 73833 |
-| 127 |  [keras](https://github.com/keras-team/keras) | Deep Learning for humans | keras-team | 64510 |
-| 128 |  [big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | The Big List of Naughty Strings is a list of strings which have a high probability of causing issues when used as user-input data. | minimaxir | 47707 |
+| 126 |  [flask](https://github.com/pallets/flask) | The Python micro framework for building web applications. | pallets | 73840 |
+| 127 |  [keras](https://github.com/keras-team/keras) | Deep Learning for humans | keras-team | 64500 |
+| 128 |  [big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | The Big List of Naughty Strings is a list of strings which have a high probability of causing issues when used as user-input data. | minimaxir | 47706 |
 | 129 |  [Corsy](https://github.com/s0md3v/Corsy) | CORS Misconfiguration Scanner | s0md3v | 1549 |
-| 130 |  [requests](https://github.com/psf/requests) | A simple, yet elegant, HTTP library. | psf | 55062 |
+| 130 |  [requests](https://github.com/psf/requests) | A simple, yet elegant, HTTP library. | psf | 55075 |
 | 131 |  [my_first_calculator.py](https://github.com/AceLewis/my_first_calculator.py) | my_first_calculator.py | AceLewis | 4379 |
 | 132 |  [pix2code](https://github.com/tonybeltramelli/pix2code) | pix2code: Generating Code from a Graphical User Interface Screenshot | tonybeltramelli | 12008 |
 | 133 |  [sketch-code](https://github.com/ashnkumar/sketch-code) | Keras model to generate HTML code from hand-drawn website mockups. Implements an image captioning architecture to drawn source images. | ashnkumar | 5134 |
-| 134 |  [spleeter](https://github.com/deezer/spleeter) | Deezer source separation library including pretrained models. | deezer | 28590 |
+| 134 |  [spleeter](https://github.com/deezer/spleeter) | Deezer source separation library including pretrained models. | deezer | 28592 |
 | 135 |  [python-gift-exchange](https://github.com/sethblack/python-gift-exchange) | pyge: Holiday Gift Exchange Picker | sethblack | 248 |
-| 136 |  [pandas](https://github.com/pandas-dev/pandas) | Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more | pandas-dev | 50998 |
-| 137 |  [instaloader](https://github.com/instaloader/instaloader) | Download pictures (or videos) along with their captions and other metadata from Instagram. | instaloader | 14232 |
+| 136 |  [pandas](https://github.com/pandas-dev/pandas) | Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more | pandas-dev | 51012 |
+| 137 |  [instaloader](https://github.com/instaloader/instaloader) | Download pictures (or videos) along with their captions and other metadata from Instagram. | instaloader | 14241 |
 | 138 |  [ipwndfu](https://github.com/axi0mX/ipwndfu) | open-source jailbreaking tool for many iOS devices | axi0mX | 7483 |
 | 139 |  [ktu-notification-bot](https://github.com/tupio/ktu-notification-bot) | A simple python script that fetch new notifications from https://ktu.edu.in/eu/core/announcements.htm and forwards into this Telegram Channel https://t.me/KTU_Notifications/ . | tupio | 17 |
 | 140 |  [heartrate](https://github.com/alexmojaki/heartrate) | Simple real time visualisation of the execution of a Python program. | alexmojaki | 1837 |
 | 141 |  [watchfiles](https://github.com/samuelcolvin/watchfiles) | Simple, modern and fast file watching and code reload for Python, written in Rust | samuelcolvin | 2575 |
-| 142 |  [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines. | donnemartin | 29410 |
-| 143 |  [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Clone a voice in 5 seconds to generate arbitrary speech in real-time | CorentinJ | 60300 |
+| 142 |  [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines. | donnemartin | 29411 |
+| 143 |  [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Clone a voice in 5 seconds to generate arbitrary speech in real-time | CorentinJ | 60303 |
 | 144 |  [rpi-gps](https://github.com/initialstate/rpi-gps) | Raspberry Pi GPS Tracker | initialstate | 165 |
 | 145 |  [Raspberry-Pi-Gas-Sensor-MQ](https://github.com/tutRPi/Raspberry-Pi-Gas-Sensor-MQ) | Raspberry Pi Library for several MQ Gas Sensors (MQ-2, MQ-3, etc.) | tutRPi | 93 |
 | 146 |  [sncli](https://github.com/insanum/sncli) | Simplenote CLI | insanum | 435 |
 | 147 |  [simplenote.py](https://github.com/simplenote-vim/simplenote.py) | Python API wrapper for the Simplenote web service | simplenote-vim | 175 |
 | 148 |  [node-gyp](https://github.com/nodejs/node-gyp) | Node.js native addon build tool | nodejs | 10753 |
-| 149 |  [localstack](https://github.com/localstack/localstack) | 💻 A fully functional local AWS cloud stack. Develop and test your cloud &amp; Serverless apps offline | localstack | 65072 |
+| 149 |  [localstack](https://github.com/localstack/localstack) | 💻 A fully functional local AWS cloud stack. Develop and test your cloud &amp; Serverless apps offline | localstack | 65073 |
 | 150 |  [rescuekerala](https://github.com/raksha-life/rescuekerala) | Website for coordinating rehabilitation of people affected in the Kerala Floods | raksha-life | 690 |
-| 151 |  [CloudFlair](https://github.com/christophetd/CloudFlair) | 🔎 Find origin servers of websites behind CloudFlare by using Internet-wide scan data from Censys. | christophetd | 2990 |
+| 151 |  [CloudFlair](https://github.com/christophetd/CloudFlair) | 🔎 Find origin servers of websites behind CloudFlare by using Internet-wide scan data from Censys. | christophetd | 2991 |
 | 152 |  [goop](https://github.com/s0md3v/goop) | Google Search Scraper | s0md3v | 566 |
-| 153 |  [Cookbook](https://github.com/andkret/Cookbook) | The Data Engineering Cookbook | andkret | 15649 |
+| 153 |  [Cookbook](https://github.com/andkret/Cookbook) | The Data Engineering Cookbook | andkret | 15653 |
 | 154 |  [kodiak](https://github.com/chdsbd/kodiak) | 🔮 A bot to automatically update and merge GitHub PRs | chdsbd | 1125 |
 | 155 |  [libinput-gestures](https://github.com/bulletmark/libinput-gestures) | Actions gestures on your touchpad using libinput | bulletmark | 4131 |
 | 156 |  [aptsources-cleanup](https://github.com/davidfoerster/aptsources-cleanup) | Detects and interactively deactivates duplicate Apt source entries and deletes sources list files without valid enabled source entries (as requested in https://askubuntu.com/a/762815/175814). | davidfoerster | 684 |
 | 157 |  [Git-Auto-Deploy](https://github.com/olipo186/Git-Auto-Deploy) | Deploy your GitHub, GitLab or Bitbucket projects automatically on Git push events or webhooks using this small HTTP server written in Python. Continuous deployment in it&#39;s most simple form. | olipo186 | 1391 |
-| 158 |  [Zappa](https://github.com/Miserlou/Zappa) | Serverless Python | Miserlou | 11795 |
+| 158 |  [Zappa](https://github.com/Miserlou/Zappa) | Serverless Python | Miserlou | 11793 |
 | 159 |  [subtitle-downloader](https://github.com/manojmj92/subtitle-downloader) | Python script to automatically download subtitles for any movie/tv series episode. | manojmj92 | 787 |
-| 160 |  [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) | We have made you a wrapper you can&#39;t refuse | python-telegram-bot | 29688 |
-| 161 |  [django](https://github.com/django/django) | The Web framework for perfectionists with deadlines. | django | 90420 |
+| 160 |  [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) | We have made you a wrapper you can&#39;t refuse | python-telegram-bot | 29689 |
+| 161 |  [django](https://github.com/django/django) | The Web framework for perfectionists with deadlines. | django | 90424 |
 | 162 |  [popper](https://github.com/getpopper/popper) | Container-native task automation engine. | getpopper | 311 |
 | 163 |  [1password](https://github.com/dschuetz/1password) | Functions, demo tools, and example data, for decrypting elements of 1Password for Teams (&#34;Cloud 1Password&#34;) B5 database structure. | dschuetz | 37 |
 | 164 |  [docker-autocompose](https://github.com/Red5d/docker-autocompose) | Generate a docker-compose yaml definition from a running container | Red5d | 2611 |
-| 165 |  [system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | donnemartin | 381945 |
+| 165 |  [system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | donnemartin | 382090 |
 | 166 |  [awesome-reactnative-ui](https://github.com/madhavanmalolan/awesome-reactnative-ui) | Awesome React Native UI components updated weekly | madhavanmalolan | 3458 |
 | 167 |  [ml2en](https://github.com/knadh/ml2en) | An algorithm that transliterates Malayalam script to Roman / Latin characters (commonly &#39;Manglish&#39;) with reasonable phonetic fairness. Available in Python, PHP, Javascript | knadh | 117 |
 | 168 |  [pygta5](https://github.com/Sentdex/pygta5) | Explorations of Using Python to play Grand Theft Auto 5. | Sentdex | 3906 |
 | 169 |  [DisableWinTracking](https://github.com/10se1ucgo/DisableWinTracking) | Uses some known methods that attempt to minimize tracking in Windows 10 | 10se1ucgo | 4882 |
-| 170 |  [EagleEye](https://github.com/ThoughtfulDev/EagleEye) | Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Recognition and Reverse Image Search. | ThoughtfulDev | 5318 |
-| 171 |  [howmanypeoplearearound](https://github.com/schollz/howmanypeoplearearound) | Count the number of people around you :family_man_man_boy: by monitoring wifi signals :satellite: | schollz | 7090 |
-| 172 |  [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | sherlock-project | 124586 |
+| 170 |  [EagleEye](https://github.com/ThoughtfulDev/EagleEye) | Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Recognition and Reverse Image Search. | ThoughtfulDev | 5319 |
+| 171 |  [howmanypeoplearearound](https://github.com/schollz/howmanypeoplearearound) | Count the number of people around you :family_man_man_boy: by monitoring wifi signals :satellite: | schollz | 7091 |
+| 172 |  [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | sherlock-project | 124678 |
 | 173 |  [30-seconds-of-python](https://github.com/Chalarangelo/30-seconds-of-python) | Short Python code snippets for all your development needs | Chalarangelo | 8805 |
-| 174 |  [shadowsocks](https://github.com/shadowsocks/shadowsocks) |  | shadowsocks | 33468 |
-| 175 |  [InstaPy](https://github.com/InstaPy/InstaPy) | 📷 Instagram Bot - Tool for automated Instagram interactions | InstaPy | 18544 |
+| 174 |  [shadowsocks](https://github.com/shadowsocks/shadowsocks) |  | shadowsocks | 33465 |
+| 175 |  [InstaPy](https://github.com/InstaPy/InstaPy) | 📷 Instagram Bot - Tool for automated Instagram interactions | InstaPy | 18547 |
 | 176 |  [saythanks.io](https://github.com/BlitzKraft/saythanks.io) | Spreading Thankfulness in Open Source. | BlitzKraft | 1328 |
 | 177 |  [social_mapper](https://github.com/Greenwolf/social_mapper) | A Social Media Enumeration &amp; Correlation Tool by Jacob Wilkin(Greenwolf) | Greenwolf | 4104 |
 | 178 |  [whatsapp_automation](https://github.com/mnkgrover08-zz/whatsapp_automation) | Whatsapp Automation is a collection of APIs that interact with WhatsApp messenger running in an Android emulator, allowing developers to build projects that automate sending and receiving messages, adding new contacts and broadcasting messages multiple contacts. | mnkgrover08-zz | 217 |
-| 179 |  [hosts](https://github.com/StevenBlack/hosts) | 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories. | StevenBlack | 31675 |
+| 179 |  [hosts](https://github.com/StevenBlack/hosts) | 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories. | StevenBlack | 31679 |
 | 180 |  [conda](https://github.com/conda/conda) | A system-level, binary package and environment manager running on all major operating systems and platforms. | conda | 7570 |
 | 181 |  [uncaptcha](https://github.com/ecthros/uncaptcha) | Defeating Google&#39;s audio reCaptcha with 85% accuracy. | ecthros | 2804 |
-| 182 |  [tornado](https://github.com/tornadoweb/tornado) | Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed. | tornadoweb | 22206 |
-| 183 |  [python-patterns](https://github.com/faif/python-patterns) | A collection of design patterns/idioms in Python | faif | 43152 |
-| 184 |  [linux-insides](https://github.com/0xAX/linux-insides) | A book-in-progress about the Linux kernel and its insides. | 0xAX | 33850 |
-| 185 |  [Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech! | floodsung | 39595 |
-| 186 |  [cpython](https://github.com/python/cpython) | The Python programming language | python | 77019 |
+| 182 |  [tornado](https://github.com/tornadoweb/tornado) | Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed. | tornadoweb | 22198 |
+| 183 |  [python-patterns](https://github.com/faif/python-patterns) | A collection of design patterns/idioms in Python | faif | 43151 |
+| 184 |  [linux-insides](https://github.com/0xAX/linux-insides) | A book-in-progress about the Linux kernel and its insides. | 0xAX | 33851 |
+| 185 |  [Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech! | floodsung | 39596 |
+| 186 |  [cpython](https://github.com/python/cpython) | The Python programming language | python | 77033 |
 | 187 |  [you-get](https://github.com/soimort/you-get) | :arrow_double_down: Dumb downloader that scrapes the web | soimort | 56821 |
-| 188 |  [certbot](https://github.com/certbot/certbot) | Certbot is EFF&#39;s tool to obtain certs from Let&#39;s Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | certbot | 33396 |
-| 189 |  [scikit-learn](https://github.com/scikit-learn/scikit-learn) | scikit-learn: machine learning in Python | scikit-learn | 68788 |
-| 190 |  [ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. | ansible | 72194 |
-| 191 |  [youtube-dl](https://github.com/ytdl-org/youtube-dl) | Command-line program to download videos from YouTube.com and other video sites | ytdl-org | 141896 |
+| 188 |  [certbot](https://github.com/certbot/certbot) | Certbot is EFF&#39;s tool to obtain certs from Let&#39;s Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | certbot | 33397 |
+| 189 |  [scikit-learn](https://github.com/scikit-learn/scikit-learn) | scikit-learn: machine learning in Python | scikit-learn | 68805 |
+| 190 |  [ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. | ansible | 72202 |
+| 191 |  [youtube-dl](https://github.com/ytdl-org/youtube-dl) | Command-line program to download videos from YouTube.com and other video sites | ytdl-org | 141901 |
 | 192 |  [erc20-ico-onchain-technical-analysis](https://github.com/DeuroIO/erc20-ico-onchain-technical-analysis) | An tool to analyze any company&#39;s ICO | DeuroIO | 336 |
-| 193 |  [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | Python sample codes and textbook for robotics algorithms. | AtsushiSakai | 31244 |
+| 193 |  [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | Python sample codes and textbook for robotics algorithms. | AtsushiSakai | 31254 |
 | 194 |  [InstaGaana](https://github.com/IshanArya/InstaGaana) | Music Downloader for Saavn | IshanArya | 7 |
 | 195 |  [emojify](https://github.com/EvilPort2/emojify) | Turn your facial expression into an emoji | EvilPort2 | 288 |
 | 196 |  [Smart-Security-Camera](https://github.com/HackerShackOfficial/Smart-Security-Camera) | IoT security camera running open-cv for object detection 📹 | HackerShackOfficial | 576 |
@@ -2063,76 +2063,76 @@
 ## Ruby
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [terminus](https://github.com/usetrmnl/terminus) | The flagship TRMNL BYOS application. | usetrmnl | 826 |
+| 1 |  [terminus](https://github.com/usetrmnl/terminus) | The flagship TRMNL BYOS application. | usetrmnl | 827 |
 | 2 |  [git-scraper-extractor](https://github.com/dbreunig/git-scraper-extractor) | Pull out versions of specific files from a gitscraping repo into individual files. | dbreunig | 16 |
 | 3 |  [licensed](https://github.com/licensee/licensed) | A Ruby gem to cache and verify the licenses of dependencies | licensee | 1047 |
 | 4 |  [react-native-config](https://github.com/react-native-config/react-native-config) | Bring some 12 factor love to your mobile apps! | react-native-config | 4949 |
 | 5 |  [fusuma](https://github.com/iberianpig/fusuma) | Multitouch gestures with libinput driver on Linux | iberianpig | 3902 |
 | 6 |  [LicenseFinder](https://github.com/pivotal/LicenseFinder) | Find licenses for your project&#39;s dependencies. | pivotal | 1803 |
-| 7 |  [awesome-web-desktops](https://github.com/syxanash/awesome-web-desktops) | Websites, web apps, portfolios that look like desktop operating systems | syxanash | 2182 |
-| 8 |  [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | A curated list of awesome awesomeness | bayandin | 33853 |
-| 9 |  [lolcat](https://github.com/busyloop/lolcat) | Rainbows and unicorns! | busyloop | 6601 |
-| 10 |  [quine-relay](https://github.com/mame/quine-relay) | An uroboros program with 100+ programming languages | mame | 14641 |
-| 11 |  [linguist](https://github.com/github-linguist/linguist) | Language Savant. If your repository&#39;s language is being reported incorrectly, send us a pull request! | github-linguist | 13927 |
+| 7 |  [awesome-web-desktops](https://github.com/syxanash/awesome-web-desktops) | Websites, web apps, portfolios that look like desktop operating systems | syxanash | 2183 |
+| 8 |  [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | A curated list of awesome awesomeness | bayandin | 33854 |
+| 9 |  [lolcat](https://github.com/busyloop/lolcat) | Rainbows and unicorns! | busyloop | 6604 |
+| 10 |  [quine-relay](https://github.com/mame/quine-relay) | An uroboros program with 100+ programming languages | mame | 14639 |
+| 11 |  [linguist](https://github.com/github-linguist/linguist) | Language Savant. If your repository&#39;s language is being reported incorrectly, send us a pull request! | github-linguist | 13928 |
 | 12 |  [github-awards](https://github.com/vdaubry/github-awards) | Discover your ranking on github : | vdaubry | 1575 |
-| 13 |  [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬 | chatwoot | 42063 |
-| 14 |  [openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) | The Rails application that powers OpenStreetMap | openstreetmap | 2934 |
+| 13 |  [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬 | chatwoot | 42094 |
+| 14 |  [openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) | The Rails application that powers OpenStreetMap | openstreetmap | 2936 |
 | 15 |  [illacceptanything](https://github.com/illacceptanything/illacceptanything) | The project where literally anything* goes. | illacceptanything | 1963 |
-| 16 |  [forem](https://github.com/forem/forem) | For empowering community 🌱 | forem | 22863 |
-| 17 |  [colorls](https://github.com/athityakumar/colorls) | A Ruby gem that beautifies the terminal&#39;s ls command, with color and font-awesome icons. :tada: | athityakumar | 5157 |
+| 16 |  [forem](https://github.com/forem/forem) | For empowering community 🌱 | forem | 22864 |
+| 17 |  [colorls](https://github.com/athityakumar/colorls) | A Ruby gem that beautifies the terminal&#39;s ls command, with color and font-awesome icons. :tada: | athityakumar | 5158 |
 | 18 |  [Kaffeine](https://github.com/romainbutteaud/Kaffeine) | Keeping free Heroku apps awake. | romainbutteaud | 1034 |
-| 19 |  [tmuxinator](https://github.com/tmuxinator/tmuxinator) | Manage complex tmux sessions easily | tmuxinator | 13747 |
+| 19 |  [tmuxinator](https://github.com/tmuxinator/tmuxinator) | Manage complex tmux sessions easily | tmuxinator | 13748 |
 | 20 |  [undraw](https://github.com/mkhairi/undraw) | unDraw rubygem, MIT licensed illustrations by unDraw for your rails projects | mkhairi | 115 |
-| 21 |  [octobox](https://github.com/octobox/octobox) | 📮 Untangle your GitHub Notifications | octobox | 4500 |
-| 22 |  [jekyll](https://github.com/jekyll/jekyll) | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby | jekyll | 51853 |
+| 21 |  [octobox](https://github.com/octobox/octobox) | 📮 Untangle your GitHub Notifications | octobox | 4501 |
+| 22 |  [jekyll](https://github.com/jekyll/jekyll) | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby | jekyll | 51852 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Rust
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [typst](https://github.com/typst/typst) | A markup-based typesetting system that is powerful and easy to learn. | typst | 58138 |
-| 2 |  [zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | zed-industries | 97766 |
+| 1 |  [typst](https://github.com/typst/typst) | A markup-based typesetting system that is powerful and easy to learn. | typst | 58161 |
+| 2 |  [zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | zed-industries | 97834 |
 | 3 |  [dura](https://github.com/tkellogg/dura) | You shouldn&#39;t ever lose your work if you&#39;re using Git | tkellogg | 4431 |
-| 4 |  [rust](https://github.com/rust-lang/rust) | Empowering everyone to build reliable and efficient software. | rust-lang | 122399 |
-| 5 |  [pnpm](https://github.com/pnpm/pnpm) | Fast, disk space efficient package manager | pnpm | 37399 |
+| 4 |  [rust](https://github.com/rust-lang/rust) | Empowering everyone to build reliable and efficient software. | rust-lang | 122463 |
+| 5 |  [pnpm](https://github.com/pnpm/pnpm) | Fast, disk space efficient package manager | pnpm | 37389 |
 | 6 |  [volt](https://github.com/suptejas/volt) | An experimental package management tool for JavaScript. Upto 30x faster installation of dependencies using pre-flattened dependency trees. | suptejas | 919 |
 | 7 |  [rslint](https://github.com/rslint/rslint) | A  (WIP) Extremely fast JavaScript and TypeScript linter and Rust crate | rslint | 2721 |
 | 8 |  [deno_lint](https://github.com/denoland/deno_lint) | Blazing fast linter for JavaScript and TypeScript written in Rust | denoland | 1583 |
-| 9 |  [encore](https://github.com/encoredev/encore) | Encore lets AI agents ship to production safely, at scale, in your own cloud. | encoredev | 12886 |
-| 10 |  [hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | sharkdp | 29570 |
-| 11 |  [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | denisidoro | 17955 |
+| 9 |  [encore](https://github.com/encoredev/encore) | Encore lets AI agents ship to production safely, at scale, in your own cloud. | encoredev | 12891 |
+| 10 |  [hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | sharkdp | 29573 |
+| 11 |  [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | denisidoro | 17957 |
 | 12 |  [vpncloud](https://github.com/dswd/vpncloud) | Peer-to-peer VPN | dswd | 1980 |
 | 13 |  [lychee](https://github.com/lycheeverse/lychee) | ⚡ Fast, async, stream-based link checker written in Rust. Finds broken URLs and mail addresses inside Markdown, HTML, reStructuredText, websites and more! | lycheeverse | 4252 |
-| 14 |  [coreutils](https://github.com/uutils/coreutils) | Cross-platform Rust rewrite of the GNU coreutils | uutils | 24584 |
+| 14 |  [coreutils](https://github.com/uutils/coreutils) | Cross-platform Rust rewrite of the GNU coreutils | uutils | 24583 |
 | 15 |  [Project-Lightspeed](https://github.com/GRVYDEV/Project-Lightspeed) | A self contained OBS -&amp;gt; FTL -&amp;gt; WebRTC live streaming server. Comprised of 3 parts once configured anyone can achieve sub-second OBS to the browser livestreaming | GRVYDEV | 3653 |
-| 16 |  [gping](https://github.com/orf/gping) | Ping, but with a graph | orf | 12794 |
+| 16 |  [gping](https://github.com/orf/gping) | Ping, but with a graph | orf | 12793 |
 | 17 |  [dog](https://github.com/ogham/dog) | A command-line DNS client. | ogham | 6697 |
 | 18 |  [git-absorb](https://github.com/tummychow/git-absorb) | git commit --fixup, but automatic | tummychow | 5783 |
-| 19 |  [delta](https://github.com/dandavison/delta) | An interface for git, diff, blame, grep/ripgrep, and local code review | dandavison | 33187 |
+| 19 |  [delta](https://github.com/dandavison/delta) | An interface for git, diff, blame, grep/ripgrep, and local code review | dandavison | 33182 |
 | 20 |  [dysk](https://github.com/Canop/dysk) | A linux utility to get information on filesystems, like df but better | Canop | 2918 |
 | 21 |  [boa](https://github.com/boa-dev/boa) | Boa is an embeddable Javascript engine written in Rust. | boa-dev | 7790 |
-| 22 |  [bottom](https://github.com/ClementTsang/bottom) | Yet another cross-platform graphical process/system monitor. | ClementTsang | 14480 |
-| 23 |  [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) | An operating system designed for hosting containers | bottlerocket-os | 9727 |
-| 24 |  [gitoxide](https://github.com/GitoxideLabs/gitoxide) | A tasteful, lean, fast &amp; safe pure Rust implementation of Git | GitoxideLabs | 12300 |
+| 22 |  [bottom](https://github.com/ClementTsang/bottom) | Yet another cross-platform graphical process/system monitor. | ClementTsang | 14486 |
+| 23 |  [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) | An operating system designed for hosting containers | bottlerocket-os | 9726 |
+| 24 |  [gitoxide](https://github.com/GitoxideLabs/gitoxide) | A tasteful, lean, fast &amp; safe pure Rust implementation of Git | GitoxideLabs | 12301 |
 | 25 |  [tools](https://github.com/rome/tools) | Unified developer tools for JavaScript, TypeScript, and the web | rome | 23320 |
-| 26 |  [rustlings](https://github.com/rust-lang/rustlings) | :crab: Small exercises to get you used to reading and writing Rust code! | rust-lang | 65201 |
-| 27 |  [bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings. | sharkdp | 61960 |
+| 26 |  [rustlings](https://github.com/rust-lang/rustlings) | :crab: Small exercises to get you used to reading and writing Rust code! | rust-lang | 65212 |
+| 27 |  [bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings. | sharkdp | 61975 |
 | 28 |  [cheats.rs](https://github.com/ralfbiedert/cheats.rs) | Rust Language Cheat Sheet - https://cheats.rs | ralfbiedert | 4595 |
 | 29 |  [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) | Make optimisation of images part of your automated build process | JamieMason | 3544 |
-| 30 |  [swc](https://github.com/swc-project/swc) | Rust-based platform for the Web | swc-project | 34239 |
-| 31 |  [deno](https://github.com/denoland/deno) | A modern runtime for JavaScript and TypeScript. | denoland | 109138 |
+| 30 |  [swc](https://github.com/swc-project/swc) | Rust-based platform for the Web | swc-project | 34242 |
+| 31 |  [deno](https://github.com/denoland/deno) | A modern runtime for JavaScript and TypeScript. | denoland | 109129 |
 | 32 |  [dns-over-wikipedia](https://github.com/aaronjanse/dns-over-wikipedia) | Redirect `.idk` domains using Wikipedia | aaronjanse | 1572 |
 | 33 |  [volta](https://github.com/volta-cli/volta) | Volta: JS Toolchains as Code. ⚡ | volta-cli | 13048 |
 | 34 |  [spotify-backup](https://github.com/simao/spotify-backup) |  | simao | 37 |
-| 35 |  [fish-shell](https://github.com/fish-shell/fish-shell) | The user-friendly command line shell. | fish-shell | 34753 |
+| 35 |  [fish-shell](https://github.com/fish-shell/fish-shell) | The user-friendly command line shell. | fish-shell | 34758 |
 | 36 |  [lol-html](https://github.com/cloudflare/lol-html) | Low output latency streaming HTML parser/rewriter with CSS selector-based API | cloudflare | 2129 |
-| 37 |  [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | starship | 61467 |
-| 38 |  [spotify-tui](https://github.com/Rigellute/spotify-tui) | Spotify for the terminal written in Rust 🚀 | Rigellute | 19449 |
-| 39 |  [miniserve](https://github.com/svenstaro/miniserve) | 🌟 For when you really just want to serve some files over HTTP right now! | svenstaro | 8279 |
-| 40 |  [fnm](https://github.com/Schniz/fnm) | 🚀 Fast and simple Node.js version manager, built in Rust | Schniz | 27724 |
+| 37 |  [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | starship | 61490 |
+| 38 |  [spotify-tui](https://github.com/Rigellute/spotify-tui) | Spotify for the terminal written in Rust 🚀 | Rigellute | 19450 |
+| 39 |  [miniserve](https://github.com/svenstaro/miniserve) | 🌟 For when you really just want to serve some files over HTTP right now! | svenstaro | 8281 |
+| 40 |  [fnm](https://github.com/Schniz/fnm) | 🚀 Fast and simple Node.js version manager, built in Rust | Schniz | 27733 |
 | 41 |  [diem](https://github.com/diem/diem) | Diem’s mission is to build a trusted and innovative financial network that empowers people and businesses around the world. | diem | 16645 |
-| 42 |  [parcel](https://github.com/parcel-bundler/parcel) | The zero configuration build tool for the web. 📦🚀 | parcel-bundler | 44038 |
+| 42 |  [parcel](https://github.com/parcel-bundler/parcel) | The zero configuration build tool for the web. 📦🚀 | parcel-bundler | 44036 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2140,18 +2140,18 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [material-web](https://github.com/material-components/material-web) | Material Design Web Components | material-components | 11578 |
-| 2 |  [css](https://github.com/primer/css) | Primer is GitHub&#39;s design system. This is the CSS implementation | primer | 13075 |
+| 2 |  [css](https://github.com/primer/css) | Primer is GitHub&#39;s design system. This is the CSS implementation | primer | 13074 |
 | 3 |  [Mojave-gtk-theme](https://github.com/vinceliuice/Mojave-gtk-theme) | Mojave is a macos Mojave like theme for GTK 3, GTK 2 and Gnome-Shell | vinceliuice | 1577 |
 | 4 |  [hamburgers](https://github.com/jonsuh/hamburgers) | Tasty CSS-animated Hamburgers | jonsuh | 7068 |
 | 5 |  [NES.css](https://github.com/nostalgic-css/NES.css) | NES-style CSS Framework \| ファミコン風CSSフレームワーク | nostalgic-css | 21873 |
-| 6 |  [Hover](https://github.com/IanLunn/Hover) | A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on. Easily apply to your own elements, modify or just use for inspiration. Available in CSS, Sass, and LESS. | IanLunn | 29420 |
+| 6 |  [Hover](https://github.com/IanLunn/Hover) | A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on. Easily apply to your own elements, modify or just use for inspiration. Available in CSS, Sass, and LESS. | IanLunn | 29419 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## SVG
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [logos](https://github.com/gilbarbara/logos) | A huge collection of SVG logos | gilbarbara | 6886 |
+| 1 |  [logos](https://github.com/gilbarbara/logos) | A huge collection of SVG logos | gilbarbara | 6887 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2165,23 +2165,23 @@
 ## Shell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [go-cursor-help](https://github.com/yuaotian/go-cursor-help) | 解决Cursor在免费订阅期间出现以下提示的问题:  Your request has been blocked as our system has detected suspicious activity / You&#39;ve reached your trial request limit.  /  Too many free trial accounts used on this machine. | yuaotian | 25838 |
+| 1 |  [go-cursor-help](https://github.com/yuaotian/go-cursor-help) | 解决Cursor在免费订阅期间出现以下提示的问题:  Your request has been blocked as our system has detected suspicious activity / You&#39;ve reached your trial request limit.  /  Too many free trial accounts used on this machine. | yuaotian | 25833 |
 | 2 |  [baseimage-docker](https://github.com/phusion/baseimage-docker) | A minimal Ubuntu base image modified for Docker-friendliness | phusion | 9078 |
 | 3 |  [multi-runners](https://github.com/vbem/multi-runners) | Multi self-hosted runners on single host! | vbem | 276 |
-| 4 |  [wireguard-install](https://github.com/angristan/wireguard-install) | WireGuard VPN installer for Linux servers | angristan | 11524 |
+| 4 |  [wireguard-install](https://github.com/angristan/wireguard-install) | WireGuard VPN installer for Linux servers | angristan | 11525 |
 | 5 |  [redis](https://github.com/fly-apps/redis) | Launch a Redis server on Fly | fly-apps | 86 |
 | 6 |  [raspberrypi-temperature-telegraf](https://github.com/TheMickeyMike/raspberrypi-temperature-telegraf) | Collect RaspberryPi CPU and GPU temperature with telegraf | TheMickeyMike | 87 |
 | 7 |  [vs-shell-format](https://github.com/foxundermoon/vs-shell-format) | the shellscript、Dockerfile、properties ...... format extension | foxundermoon | 556 |
 | 8 |  [simplenetes](https://github.com/simplenetes-io/simplenetes) | The sns tool is used to manage the full life cycle of your Simplenetes clusters. It integrates with the Simplenetes Podcompiler project podc to compile pods. | simplenetes-io | 762 |
-| 9 |  [script-commands](https://github.com/raycast/script-commands) | Script Commands let you tailor Raycast to your needs. Think of them as little productivity boosts throughout your day. | raycast | 6821 |
-| 10 |  [DietPi](https://github.com/MichaIng/DietPi) | Lightweight justice for your single-board computer! | MichaIng | 6537 |
+| 9 |  [script-commands](https://github.com/raycast/script-commands) | Script Commands let you tailor Raycast to your needs. Think of them as little productivity boosts throughout your day. | raycast | 6822 |
+| 10 |  [DietPi](https://github.com/MichaIng/DietPi) | Lightweight justice for your single-board computer! | MichaIng | 6539 |
 | 11 |  [containers-roadmap](https://github.com/aws/containers-roadmap) | This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS). | aws | 5353 |
-| 12 |  [git-secrets](https://github.com/awslabs/git-secrets) | Prevents you from committing secrets and credentials into git repositories | awslabs | 13476 |
+| 12 |  [git-secrets](https://github.com/awslabs/git-secrets) | Prevents you from committing secrets and credentials into git repositories | awslabs | 13474 |
 | 13 |  [bash-concurrent](https://github.com/themattrix/bash-concurrent) | Bash function to run tasks in parallel and display pretty output as they complete. | themattrix | 1253 |
-| 14 |  [easy_rust](https://github.com/Dhghomon/easy_rust) | Rust explained using easy English | Dhghomon | 8294 |
+| 14 |  [easy_rust](https://github.com/Dhghomon/easy_rust) | Rust explained using easy English | Dhghomon | 8295 |
 | 15 |  [apt-fast](https://github.com/ilikenwf/apt-fast) | apt-fast: A shellscript wrapper for apt that speeds up downloading of packages. | ilikenwf | 2163 |
 | 16 |  [github-action-markdown-link-check](https://github.com/gaurav-nelson/github-action-markdown-link-check) | ⛔️ DEPRECATED Check all links in markdown files if they are alive or dead. 🔗✔️PS: https://github.com/tcort/github-action-markdown-link-check | gaurav-nelson | 419 |
-| 17 |  [spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) | 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt | spaceship-prompt | 20622 |
+| 17 |  [spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) | 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt | spaceship-prompt | 20621 |
 | 18 |  [deno-script](https://github.com/jiraguha/deno-script) | Enhanced scripting support for JavaScript/TypeScript with Deno on *nix-based systems. | jiraguha | 56 |
 | 19 |  [git-quick-stats](https://github.com/git-quick-stats/git-quick-stats) | ▁▅▆▃▅ Git quick statistics is a simple and efficient way to access various statistics in git repository. | git-quick-stats | 7017 |
 | 20 |  [git-secret](https://github.com/sobolevn/git-secret) | :busts_in_silhouette: A bash-tool to store your private data inside a git repository. | sobolevn | 4066 |
@@ -2204,36 +2204,36 @@
 | 37 |  [temp-throttle](https://github.com/Sepero/temp-throttle) | A shell script for throttling system CPU frequency based on a desired maximum temperature | Sepero | 269 |
 | 38 |  [dotfiles](https://github.com/abhijithvijayan/dotfiles) | How do I use What? | abhijithvijayan | 6 |
 | 39 |  [wipe-modules](https://github.com/bntzio/wipe-modules) | 🗑️ Easily remove the node_modules folder of non-active projects | bntzio | 360 |
-| 40 |  [git-standup](https://github.com/nilbuild/git-standup) | Recall what you or your team did on the last working day | nilbuild | 7851 |
+| 40 |  [git-standup](https://github.com/nilbuild/git-standup) | Recall what you or your team did on the last working day | nilbuild | 7850 |
 | 41 |  [wifi-password](https://github.com/rauchg/wifi-password) | Get the password of the wifi you&#39;re on (bash) | rauchg | 4584 |
-| 42 |  [git-open](https://github.com/paulirish/git-open) | Type `git open` to open the GitHub page or website for a repository in your browser. | paulirish | 3463 |
-| 43 |  [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) | Fish-like autosuggestions for zsh | zsh-users | 36285 |
+| 42 |  [git-open](https://github.com/paulirish/git-open) | Type `git open` to open the GitHub page or website for a repository in your browser. | paulirish | 3464 |
+| 43 |  [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) | Fish-like autosuggestions for zsh | zsh-users | 36286 |
 | 44 |  [upload-to-release](https://github.com/JasonEtco/upload-to-release) | A GitHub Action that uploads a file to a new release. | JasonEtco | 177 |
 | 45 |  [OpenVPN-Pihole](https://github.com/digitalocean/OpenVPN-Pihole) | https://marketplace.digitalocean.com/apps/openvpn-pihole | digitalocean | 140 |
-| 46 |  [local-cert-generator](https://github.com/dakshshah96/local-cert-generator) | 🚀 A set of scripts to quickly generate a HTTPS certificate for your local development environment. | dakshshah96 | 967 |
+| 46 |  [local-cert-generator](https://github.com/dakshshah96/local-cert-generator) | 🚀 A set of scripts to quickly generate a HTTPS certificate for your local development environment. | dakshshah96 | 966 |
 | 47 |  [awesome-git-hooks](https://github.com/CompSciLauren/awesome-git-hooks) | :anchor: A curated list of awesome git hooks | CompSciLauren | 1195 |
-| 48 |  [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) | 📖 A collection of pure bash alternatives to external processes. | dylanaraps | 41681 |
-| 49 |  [termux-packages](https://github.com/termux/termux-packages) | A package build system for Termux. | termux | 17693 |
+| 48 |  [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) | 📖 A collection of pure bash alternatives to external processes. | dylanaraps | 41680 |
+| 49 |  [termux-packages](https://github.com/termux/termux-packages) | A package build system for Termux. | termux | 17702 |
 | 50 |  [pivpn](https://github.com/pivpn/pivpn) | The Simplest VPN installer, designed for Raspberry Pi | pivpn | 8089 |
-| 51 |  [pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | pi-hole | 63141 |
+| 51 |  [pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | pi-hole | 63172 |
 | 52 |  [qemu-rpi-kernel](https://github.com/dhruvvyas90/qemu-rpi-kernel) | Qemu kernel for emulating Rpi on QEMU | dhruvvyas90 | 2143 |
-| 53 |  [bocker](https://github.com/p8952/bocker) | Docker implemented in around 100 lines of bash | p8952 | 12720 |
+| 53 |  [bocker](https://github.com/p8952/bocker) | Docker implemented in around 100 lines of bash | p8952 | 12717 |
 | 54 |  [linux-secureboot-kit](https://github.com/Snawoot/linux-secureboot-kit) | Tool for complete hardening of Linux boot chain with UEFI Secure Boot | Snawoot | 77 |
-| 55 |  [n](https://github.com/tj/n) | Node version management | tj | 19517 |
-| 56 |  [pure](https://github.com/sindresorhus/pure) | Pretty, minimal and fast ZSH prompt | sindresorhus | 14491 |
+| 55 |  [n](https://github.com/tj/n) | Node version management | tj | 19516 |
+| 56 |  [pure](https://github.com/sindresorhus/pure) | Pretty, minimal and fast ZSH prompt | sindresorhus | 14492 |
 | 57 |  [nodock](https://github.com/Osedea/nodock) | Docker Compose for Node projects with Node, MySQL, Redis, MongoDB, NGINX, Apache2, Memcached, Certbot and RabbitMQ images | Osedea | 755 |
 | 58 |  [openvpn-install](https://github.com/Nyr/openvpn-install) | OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora | Nyr | 20691 |
-| 59 |  [nvm](https://github.com/nvm-sh/nvm) | Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. | nvm-sh | 96823 |
+| 59 |  [nvm](https://github.com/nvm-sh/nvm) | Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. | nvm-sh | 96819 |
 | 60 |  [la-capitaine-icon-theme](https://github.com/keeferrourke/la-capitaine-icon-theme) | La Capitaine is an icon pack designed to integrate with most desktop environments. The set of icons takes inspiration from the latest iterations of macOS and Google&#39;s Material Design. | keeferrourke | 1999 |
-| 61 |  [openvpn-install](https://github.com/angristan/openvpn-install) | Set up your own OpenVPN server on Debian, Ubuntu, Fedora, CentOS, Arch Linux and more | angristan | 16225 |
+| 61 |  [openvpn-install](https://github.com/angristan/openvpn-install) | Set up your own OpenVPN server on Debian, Ubuntu, Fedora, CentOS, Arch Linux and more | angristan | 16227 |
 | 62 |  [heroku-buildpack-qsim](https://github.com/jobinrjohnson/heroku-buildpack-qsim) | jobinrjohnson/qsim build pack for heroku | jobinrjohnson | 1 |
-| 63 |  [powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) | Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k had a substantial impact on CLI UX, and its legacy is now continued by P10k. | Powerlevel9k | 13384 |
-| 64 |  [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | ohmyzsh | 191787 |
-| 65 |  [fonts](https://github.com/powerline/fonts) | Patched fonts for Powerline users. | powerline | 26315 |
-| 66 |  [d3](https://github.com/d3/d3) | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | d3 | 114285 |
-| 67 |  [og-aws](https://github.com/open-guides/og-aws) | 📙 Amazon Web Services — a practical guide | open-guides | 36448 |
+| 63 |  [powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) | Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k had a substantial impact on CLI UX, and its legacy is now continued by P10k. | Powerlevel9k | 13383 |
+| 64 |  [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | ohmyzsh | 191815 |
+| 65 |  [fonts](https://github.com/powerline/fonts) | Patched fonts for Powerline users. | powerline | 26314 |
+| 66 |  [d3](https://github.com/d3/d3) | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | d3 | 114282 |
+| 67 |  [og-aws](https://github.com/open-guides/og-aws) | 📙 Amazon Web Services — a practical guide | open-guides | 36449 |
 | 68 |  [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) | 🖥 📊 🕹 🛠 A curated list of command line apps | agarrharr | 20710 |
-| 69 |  [neofetch](https://github.com/dylanaraps/neofetch) | 🖼️  A command-line system information tool written in bash 3.2+ | dylanaraps | 23587 |
+| 69 |  [neofetch](https://github.com/dylanaraps/neofetch) | 🖼️  A command-line system information tool written in bash 3.2+ | dylanaraps | 23586 |
 | 70 |  [arcore-patch](https://github.com/thestr4ng3r/arcore-patch) | Attempt to get ARCore Preview 2 running on unsupported devices | thestr4ng3r | 85 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2248,20 +2248,20 @@
 ## Swift
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [steamac](https://github.com/fxgl/steamac) | Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound | fxgl | 3873 |
-| 2 |  [feather](https://github.com/claration/feather) | Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program. | claration | 5515 |
-| 3 |  [swift](https://github.com/swiftlang/swift) | The Swift Programming Language | swiftlang | 70776 |
-| 4 |  [Downloader-for-Mac](https://github.com/vineetchoudhary/Downloader-for-Mac) | Fast, simple download manager for Mac, powered by aria2. Paste any link, or sign in to Apple Developer, GitHub, Hugging Face and other sites. Formerly Downloader for Apple Developers. | vineetchoudhary | 864 |
+| 1 |  [steamac](https://github.com/fxgl/steamac) | Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound | fxgl | 3905 |
+| 2 |  [feather](https://github.com/claration/feather) | Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program. | claration | 5522 |
+| 3 |  [swift](https://github.com/swiftlang/swift) | The Swift Programming Language | swiftlang | 70761 |
+| 4 |  [Downloader-for-Mac](https://github.com/vineetchoudhary/Downloader-for-Mac) | Fast, simple download manager for Mac, powered by aria2. Paste any link, or sign in to Apple Developer, GitHub, Hugging Face and other sites. Formerly Downloader for Apple Developers. | vineetchoudhary | 867 |
 | 5 |  [AppleTime](https://github.com/twostraws/AppleTime) | A tiny program to use 9:41 in your iOS simulators. | twostraws | 108 |
-| 6 |  [wikipedia-ios](https://github.com/wikimedia/wikipedia-ios) | 📱The official Wikipedia iOS app. | wikimedia | 3494 |
-| 7 |  [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | Telegram-iOS | TelegramMessenger | 9772 |
-| 8 |  [hidden](https://github.com/consolelabs/hidden) | An ultra-light MacOS utility that helps hide menu bar icons | consolelabs | 16004 |
-| 9 |  [mas](https://github.com/mas-cli/mas) | :package: Mac App Store command-line interface | mas-cli | 12455 |
-| 10 |  [awesome-mac](https://github.com/jaywcjlove/awesome-mac) |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | jaywcjlove | 121988 |
+| 6 |  [wikipedia-ios](https://github.com/wikimedia/wikipedia-ios) | 📱The official Wikipedia iOS app. | wikimedia | 3495 |
+| 7 |  [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | Telegram-iOS | TelegramMessenger | 9776 |
+| 8 |  [hidden](https://github.com/consolelabs/hidden) | An ultra-light MacOS utility that helps hide menu bar icons | consolelabs | 16011 |
+| 9 |  [mas](https://github.com/mas-cli/mas) | :package: Mac App Store command-line interface | mas-cli | 12456 |
+| 10 |  [awesome-mac](https://github.com/jaywcjlove/awesome-mac) |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | jaywcjlove | 122048 |
 | 11 |  [janice](https://github.com/monicahq/janice) |  | monicahq | 4 |
 | 12 |  [CoronaTracker](https://github.com/mhdhejazi/CoronaTracker) | Coronavirus tracker app for iOS &amp; macOS with maps &amp; charts | mhdhejazi | 1538 |
-| 13 |  [UTM](https://github.com/utmapp/UTM) | Virtual machines for iOS and macOS | utmapp | 37675 |
-| 14 |  [gitignore.io](https://github.com/toptal/gitignore.io) | Create useful .gitignore files for your project | toptal | 8764 |
+| 13 |  [UTM](https://github.com/utmapp/UTM) | Virtual machines for iOS and macOS | utmapp | 37688 |
+| 14 |  [gitignore.io](https://github.com/toptal/gitignore.io) | Create useful .gitignore files for your project | toptal | 8763 |
 | 15 |  [rootfont](https://github.com/rootfont/rootfont) | The native font manager for designers and programmers on macOS. | rootfont | 2653 |
 | 16 |  [qmoji](https://github.com/jaredly/qmoji) | 🙃 Like mojibar, but written in swift | jaredly | 297 |
 | 17 |  [MacAssistant](https://github.com/vanshg/MacAssistant) | Google Assistant for macOS! | vanshg | 1596 |
@@ -2286,45 +2286,45 @@
 ## TypeScript
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [openreply](https://github.com/diwennee/openreply) | The open-source Manychat alternative | diwennee | 4032 |
-| 2 |  [studio](https://github.com/eez-open/studio) | Cross-platform low-code GUI and automation | eez-open | 1923 |
-| 3 |  [openclaw](https://github.com/openclaw/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | openclaw | 397001 |
+| 1 |  [openreply](https://github.com/diwennee/openreply) | The open-source Manychat alternative | diwennee | 4036 |
+| 2 |  [studio](https://github.com/eez-open/studio) | Cross-platform low-code GUI and automation | eez-open | 1926 |
+| 3 |  [openclaw](https://github.com/openclaw/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | openclaw | 397049 |
 | 4 |  [meal-planner](https://github.com/ssinghal58/meal-planner) | Your Personal Diet Planner | ssinghal58 | 1 |
 | 5 |  [web-extension-starter](https://github.com/abhijithvijayan/web-extension-starter) | 🖥🔋Web Extension starter to build &#34;Write Once Run on Any Browser&#34; extension | abhijithvijayan | 2192 |
 | 6 |  [nextdns-manager](https://github.com/abhijithvijayan/nextdns-manager) | CLI and Web tools for managing NextDNS profiles | abhijithvijayan | 5 |
-| 7 |  [tunarr](https://github.com/chrisbenincasa/tunarr) | Create a classic TV experience using your own media - IPTV backed by Plex/Jellyfin/Emby/NFO | chrisbenincasa | 2804 |
-| 8 |  [n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | n8n-io | 215869 |
-| 9 |  [stremio-web](https://github.com/Stremio/stremio-web) | Stremio - Freedom to Stream | Stremio | 16025 |
+| 7 |  [tunarr](https://github.com/chrisbenincasa/tunarr) | Create a classic TV experience using your own media - IPTV backed by Plex/Jellyfin/Emby/NFO | chrisbenincasa | 2808 |
+| 8 |  [n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | n8n-io | 215970 |
+| 9 |  [stremio-web](https://github.com/Stremio/stremio-web) | Stremio - Freedom to Stream | Stremio | 16031 |
 | 10 |  [vite-plugin-checker](https://github.com/fi3ework/vite-plugin-checker) | 💬 Vite plugin that provide checks of TypeScript, ESLint, vue-tsc, Stylelint and more. | fi3ework | 1258 |
 | 11 |  [supabase-js](https://github.com/supabase/supabase-js) | An isomorphic Javascript client for Supabase. Query your Supabase database, subscribe to realtime events, upload and download files, browse typescript examples, invoke postgres functions via rpc, invoke supabase edge functions, query pgvector. | supabase | 4653 |
-| 12 |  [genaiscript](https://github.com/microsoft/genaiscript) | DEPRECATED | microsoft | 2866 |
+| 12 |  [genaiscript](https://github.com/microsoft/genaiscript) | DEPRECATED | microsoft | 2865 |
 | 13 |  [supabase-cache-helpers](https://github.com/psteinroe/supabase-cache-helpers) | A collection of framework specific Cache utilities for working with Supabase. | psteinroe | 683 |
-| 14 |  [react-native-mmkv](https://github.com/margelo/react-native-mmkv) | ⚡️ The fastest key/value storage for React Native. ~30x faster than AsyncStorage! | margelo | 8537 |
-| 15 |  [tamagui](https://github.com/tamagui/tamagui) | Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler. | tamagui | 14352 |
+| 14 |  [react-native-mmkv](https://github.com/margelo/react-native-mmkv) | ⚡️ The fastest key/value storage for React Native. ~30x faster than AsyncStorage! | margelo | 8536 |
+| 15 |  [tamagui](https://github.com/tamagui/tamagui) | Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler. | tamagui | 14351 |
 | 16 |  [styler](https://github.com/abhijithvijayan/styler) | CSS Modules Style Helper | abhijithvijayan | 2 |
-| 17 |  [obscenity](https://github.com/jo3-l/obscenity) | Robust, extensible profanity filter for Node.js | jo3-l | 196 |
-| 18 |  [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | Curated coding interview preparation materials for busy software engineers | yangshun | 144175 |
+| 17 |  [obscenity](https://github.com/jo3-l/obscenity) | Robust, extensible profanity filter for Node.js | jo3-l | 197 |
+| 18 |  [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | Curated coding interview preparation materials for busy software engineers | yangshun | 144199 |
 | 19 |  [unlighthouse](https://github.com/harlan-zw/unlighthouse) | Scan every page of your site with Lighthouse. | harlan-zw | 5020 |
-| 20 |  [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | Stirling-Tools | 100139 |
-| 21 |  [Ghost](https://github.com/TryGhost/Ghost) | Independent technology for modern publishing, memberships, subscriptions and newsletters. | TryGhost | 56108 |
-| 22 |  [corepack](https://github.com/nodejs/corepack) | Package manager version manager for Node.js projects | nodejs | 3862 |
+| 20 |  [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | Stirling-Tools | 100238 |
+| 21 |  [Ghost](https://github.com/TryGhost/Ghost) | Independent technology for modern publishing, memberships, subscriptions and newsletters. | TryGhost | 56111 |
+| 22 |  [corepack](https://github.com/nodejs/corepack) | Package manager version manager for Node.js projects | nodejs | 3863 |
 | 23 |  [starters](https://github.com/bcms/starters) | 👩‍💻 Build beautiful, accessible, high-performance websites with BCMS | bcms | 375 |
 | 24 |  [netlink-cloudflare-ddns](https://github.com/rahulretnan/netlink-cloudflare-ddns) | This package helps you to update your Dynamic WAN IP of Netlink Router into Cloudflare Dynamic DNS (DDNS) service. | rahulretnan | 2 |
-| 25 |  [webpack-ext-reloader](https://github.com/rushilsrivastava/webpack-ext-reloader) | Add hot reloading to your webpack WebExtension! 🔥 | rushilsrivastava | 110 |
+| 25 |  [webpack-ext-reloader](https://github.com/rushilsrivastava/webpack-ext-reloader) | Add hot reloading to your webpack WebExtension! 🔥 | rushilsrivastava | 109 |
 | 26 |  [upload-artifact](https://github.com/actions/upload-artifact) |  | actions | 4295 |
 | 27 |  [chromium](https://github.com/Sparticuz/chromium) | Chromium for Serverless Platforms | Sparticuz | 1680 |
 | 28 |  [source-map-explorer](https://github.com/danvk/source-map-explorer) | Analyze and debug space usage through source maps | danvk | 3925 |
 | 29 |  [browserslist-update-action](https://github.com/c2corg/browserslist-update-action) | A Github Action that runs `npx update-browserslist-db@latest` on a repository and proposes a pull request to merge updates. | c2corg | 45 |
 | 30 |  [jiffyreader-public-archive](https://github.com/ansh/jiffyreader-public-archive) | A Browser Extension for faster reading on ANY website! | ansh | 4004 |
-| 31 |  [remix](https://github.com/remix-run/remix) | The fully-stacked web framework | remix-run | 33542 |
-| 32 |  [medusa](https://github.com/medusajs/medusa) | The world&#39;s most flexible commerce platform for agents and developers | medusajs | 37954 |
-| 33 |  [renovate](https://github.com/renovatebot/renovate) | Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io | renovatebot | 23671 |
-| 34 |  [shiki](https://github.com/shikijs/shiki) | A beautiful yet powerful syntax highlighter | shikijs | 13996 |
-| 35 |  [wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) | Audio waveform player | katspaugh | 10522 |
+| 31 |  [remix](https://github.com/remix-run/remix) | The fully-stacked web framework | remix-run | 33533 |
+| 32 |  [medusa](https://github.com/medusajs/medusa) | The world&#39;s most flexible commerce platform for agents and developers | medusajs | 37960 |
+| 33 |  [renovate](https://github.com/renovatebot/renovate) | Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io | renovatebot | 23682 |
+| 34 |  [shiki](https://github.com/shikijs/shiki) | A beautiful yet powerful syntax highlighter | shikijs | 13999 |
+| 35 |  [wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) | Audio waveform player | katspaugh | 10525 |
 | 36 |  [react-render-tracker](https://github.com/lahmatiy/react-render-tracker) | React render tracker – a tool to discover performance issues related to unintentional re-renders and unmounts | lahmatiy | 2396 |
 | 37 |  [gatekeeper](https://github.com/itsMapleLeaf/gatekeeper) | supercharge your discord commands by gatekeeping them in a flow of reactivity ⛓⚡ | itsMapleLeaf | 53 |
 | 38 |  [eslint-plugin-typescript-sort-keys](https://github.com/infctr/eslint-plugin-typescript-sort-keys) | A linter plugin to require sorting interface and string enum keys | infctr | 157 |
-| 39 |  [fontsource](https://github.com/fontsource/fontsource) | Self-host Open Source fonts in neatly bundled NPM packages. | fontsource | 6384 |
+| 39 |  [fontsource](https://github.com/fontsource/fontsource) | Self-host Open Source fonts in neatly bundled NPM packages. | fontsource | 6386 |
 | 40 |  [currently-playing](https://github.com/g-delmo/currently-playing) | Display your current Spotify listening status as a background widget on Mac. | g-delmo | 73 |
 | 41 |  [deno-github-contributions-api](https://github.com/kawarimidoll/deno-github-contributions-api) | The unofficial get api of GitHub contributions with Deno 🦕 | kawarimidoll | 168 |
 | 42 |  [react-light-popover](https://github.com/ashikmeerankutty/react-light-popover) | A lightweight (1kb) popover for react | ashikmeerankutty | 3 |
@@ -2332,30 +2332,30 @@
 | 44 |  [react-otp-input](https://github.com/devfolioco/react-otp-input) | :heavy_check_mark:  OTP Input Component for React | devfolioco | 694 |
 | 45 |  [fp-ts](https://github.com/gcanti/fp-ts) | Functional programming in TypeScript | gcanti | 11558 |
 | 46 |  [paste](https://github.com/twilio-labs/paste) | Paste is a design system for designing and building consistent experiences at Twilio. | twilio-labs | 487 |
-| 47 |  [boring-avatars](https://github.com/boringdesigners/boring-avatars) | Boring avatars is an open source React library that generates custom, SVG-based avatars from any username and color palette. | boringdesigners | 6538 |
+| 47 |  [boring-avatars](https://github.com/boringdesigners/boring-avatars) | Boring avatars is an open source React library that generates custom, SVG-based avatars from any username and color palette. | boringdesigners | 6539 |
 | 48 |  [use-cannon](https://github.com/pmndrs/use-cannon) | 👋💣 physics based hooks for @react-three/fiber | pmndrs | 2979 |
 | 49 |  [apps](https://github.com/dailydotdev/apps) | daily.dev application suite | dailydotdev | 1005 |
-| 50 |  [next-seo](https://github.com/garmeeh/next-seo) | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | garmeeh | 8552 |
-| 51 |  [trpc](https://github.com/trpc/trpc) | 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. | trpc | 41141 |
-| 52 |  [ant-design](https://github.com/ant-design/ant-design) | An enterprise-class UI design language and React UI library | ant-design | 100823 |
+| 50 |  [next-seo](https://github.com/garmeeh/next-seo) | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | garmeeh | 8554 |
+| 51 |  [trpc](https://github.com/trpc/trpc) | 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. | trpc | 41143 |
+| 52 |  [ant-design](https://github.com/ant-design/ant-design) | An enterprise-class UI design language and React UI library | ant-design | 100826 |
 | 53 |  [ts-utils](https://github.com/abhijithvijayan/ts-utils) | Collection of JavaScript utility functions | abhijithvijayan | 6 |
 | 54 |  [30-seconds-of-typescript](https://github.com/deepakshrma/30-seconds-of-typescript) |  | deepakshrma | 113 |
 | 55 |  [ts-pattern](https://github.com/gvergnaud/ts-pattern) | 🎨 The exhaustive Pattern Matching library for TypeScript, with smart type inference. | gvergnaud | 15230 |
-| 56 |  [vanilla-extract](https://github.com/vanilla-extract-css/vanilla-extract) | Zero-runtime Stylesheets-in-TypeScript | vanilla-extract-css | 10461 |
+| 56 |  [vanilla-extract](https://github.com/vanilla-extract-css/vanilla-extract) | Zero-runtime Stylesheets-in-TypeScript | vanilla-extract-css | 10463 |
 | 57 |  [superplate](https://github.com/pankod/superplate) | A well-structured production-ready frontend boilerplate with Typescript, React Testing Library, styled-component, React Query, .env, Axios, Bundle Analyzer, Prettier and 30+ plugins. superplate creates projects for React.js, Next.js, and refine. https://pankod.github.io/superplate/ | pankod | 2892 |
-| 58 |  [unleash](https://github.com/Unleash/unleash) | Open-source feature management platform | Unleash | 14417 |
+| 58 |  [unleash](https://github.com/Unleash/unleash) | Open-source feature management platform | Unleash | 14419 |
 | 59 |  [js-image-carver](https://github.com/trekhleb/js-image-carver) | 🌅 Content-aware image resizer and object remover based on Seam Carving algorithm | trekhleb | 1595 |
 | 60 |  [next-page-tester](https://github.com/next-page-tester/next-page-tester) | DEPRECATED - DOM integration testing for Next.js | next-page-tester | 616 |
-| 61 |  [dnd-kit](https://github.com/clauderic/dnd-kit) | The modern toolkit for building drag and drop interfaces | clauderic | 18135 |
+| 61 |  [dnd-kit](https://github.com/clauderic/dnd-kit) | The modern toolkit for building drag and drop interfaces | clauderic | 18211 |
 | 62 |  [tinacms](https://github.com/tinacms/tinacms) | TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️ | tinacms | 13916 |
 | 63 |  [netlify-cache-nextjs](https://github.com/jonahsnider/netlify-cache-nextjs) | Cache the Next.js build folder in your Netlify builds | jonahsnider | 58 |
-| 64 |  [nextra](https://github.com/shuding/nextra) | Simple, powerful and flexible site generation framework with everything you love from Next.js. | shuding | 13952 |
-| 65 |  [appsmith](https://github.com/appsmithorg/appsmith) | Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. | appsmithorg | 41437 |
-| 66 |  [slate](https://github.com/ianstormtaylor/slate) | A completely customizable framework for building rich text editors. (Currently in beta.) | ianstormtaylor | 31764 |
-| 67 |  [toolkit](https://github.com/actions/toolkit) | The GitHub ToolKit for developing GitHub Actions. | actions | 5933 |
+| 64 |  [nextra](https://github.com/shuding/nextra) | Simple, powerful and flexible site generation framework with everything you love from Next.js. | shuding | 13953 |
+| 65 |  [appsmith](https://github.com/appsmithorg/appsmith) | Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. | appsmithorg | 41434 |
+| 66 |  [slate](https://github.com/ianstormtaylor/slate) | A completely customizable framework for building rich text editors. (Currently in beta.) | ianstormtaylor | 31765 |
+| 67 |  [toolkit](https://github.com/actions/toolkit) | The GitHub ToolKit for developing GitHub Actions. | actions | 5935 |
 | 68 |  [next-sanity](https://github.com/sanity-io/next-sanity) | Sanity toolkit for Next.js | sanity-io | 956 |
 | 69 |  [sanity](https://github.com/sanity-io/sanity) | Sanity Studio – Rapidly configure content workspaces powered by structured content | sanity-io | 6440 |
-| 70 |  [virtual](https://github.com/TanStack/virtual) | 🤖 Headless UI for Virtualizing Large Element Lists in JS/TS, React, Solid, Vue and Svelte | TanStack | 7274 |
+| 70 |  [virtual](https://github.com/TanStack/virtual) | 🤖 Headless UI for Virtualizing Large Element Lists in JS/TS, React, Solid, Vue and Svelte | TanStack | 7275 |
 | 71 |  [download-artifact](https://github.com/actions/download-artifact) |  | actions | 1948 |
 | 72 |  [draft-js-plugins](https://github.com/draft-js-plugins/draft-js-plugins) | React Plugin Architecture for Draft.js including Slack-Like Emojis, FB-Like Mentions and Stickers | draft-js-plugins | 4079 |
 | 73 |  [use-deep-compare-effect](https://github.com/kentcdodds/use-deep-compare-effect) | 🐋 It&#39;s react&#39;s useEffect hook, except using deep comparison on the inputs, not reference equality | kentcdodds | 1913 |
@@ -2364,36 +2364,36 @@
 | 76 |  [label-pr-on-merge-bot](https://github.com/abhijithvijayan/label-pr-on-merge-bot) | GitHub actions bot to label pull requests with custom label on merge | abhijithvijayan | 2 |
 | 77 |  [typescript-action](https://github.com/actions/typescript-action) | Create a TypeScript Action with tests, linting, workflow, publishing, and versioning | actions | 2423 |
 | 78 |  [dogehouse](https://github.com/benawad/dogehouse) | Taking voice conversations to the moon 🚀 | benawad | 8995 |
-| 79 |  [github1s](https://github.com/conwnet/github1s) | One second to read GitHub code with VS Code. | conwnet | 23321 |
+| 79 |  [github1s](https://github.com/conwnet/github1s) | One second to read GitHub code with VS Code. | conwnet | 23323 |
 | 80 |  [browser-ext-github-monaco](https://github.com/hediet/browser-ext-github-monaco) | This extension brings the famous Monaco editor to Github | hediet | 260 |
-| 81 |  [remotion](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React | remotion-dev | 82136 |
+| 81 |  [remotion](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React | remotion-dev | 82331 |
 | 82 |  [ts-unused-exports](https://github.com/pzavolinsky/ts-unused-exports) | ts-unused-exports finds unused exported symbols in your Typescript project | pzavolinsky | 796 |
 | 83 |  [starter-vercel](https://github.com/remix-run/starter-vercel) | Remix Starter for Vercel | remix-run | 51 |
 | 84 |  [cliflix](https://github.com/fabiospampinato/cliflix) | Watch anything instantaneously, just write its name. | fabiospampinato | 1493 |
 | 85 |  [ts-migrate](https://github.com/airbnb/ts-migrate) | A tool to help migrate JavaScript code quickly and conveniently to TypeScript | airbnb | 5613 |
 | 86 |  [it](https://github.com/achingbrain/it) | A collection of utilities for making working with iterables more bearable | achingbrain | 284 |
 | 87 |  [eslint-remote-tester](https://github.com/AriPerkkio/eslint-remote-tester) | CLI tool for testing given ESlint rules against multiple repositories at once. | AriPerkkio | 132 |
-| 88 |  [PeerTube](https://github.com/Chocobozzz/PeerTube) | ActivityPub-federated video streaming platform using P2P directly in your web browser | Chocobozzz | 15486 |
+| 88 |  [PeerTube](https://github.com/Chocobozzz/PeerTube) | ActivityPub-federated video streaming platform using P2P directly in your web browser | Chocobozzz | 15487 |
 | 89 |  [medium-zoom](https://github.com/francoischalifour/medium-zoom) | 🔎🖼️ Lightweight image zoom for the web. Zero dependencies, any framework, React via shadcn. | francoischalifour | 3951 |
 | 90 |  [interface](https://github.com/Uniswap/interface) | 🦄 Open source interfaces for the Uniswap protocol | Uniswap | 5541 |
 | 91 |  [typed-query-selector](https://github.com/g-plane/typed-query-selector) | Better typed `querySelector` and `querySelectorAll`. | g-plane | 789 |
-| 92 |  [overseerr](https://github.com/sct/overseerr) | Request management and media discovery tool for the Plex ecosystem | sct | 4943 |
+| 92 |  [overseerr](https://github.com/sct/overseerr) | Request management and media discovery tool for the Plex ecosystem | sct | 4940 |
 | 93 |  [useAuth](https://github.com/Swizec/useAuth) | The simplest way to add authentication to your React app. Supports various providers. | Swizec | 2562 |
 | 94 |  [hat](https://github.com/ashikmeerankutty/hat) | Dynamic favicon and title | ashikmeerankutty | 5 |
 | 95 |  [use-onclickoutside](https://github.com/Andarist/use-onclickoutside) | React hook for listening for clicks outside of an element. | Andarist | 494 |
 | 96 |  [graphiql](https://github.com/graphql/graphiql) | GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools. | graphql | 16965 |
 | 97 |  [vant](https://github.com/youzan/vant) | A lightweight, customizable Vue UI library for mobile web apps. | youzan | 24430 |
-| 98 |  [hooks](https://github.com/alibaba/hooks) | A high-quality &amp; reliable React Hooks library.   https://alibaba.github.io/hooks/ | alibaba | 14979 |
+| 98 |  [hooks](https://github.com/alibaba/hooks) | A high-quality &amp; reliable React Hooks library.   https://alibaba.github.io/hooks/ | alibaba | 14981 |
 | 99 |  [microsite](https://github.com/natemoo-re/microsite) | Do more with less JavaScript. Microsite is a smarter, performance-obsessed static site generator powered by Preact and Snowpack. | natemoo-re | 874 |
 | 100 |  [reapop](https://github.com/LouisBarranqueiro/reapop) | :postbox: A simple and customizable React notifications system | LouisBarranqueiro | 1561 |
 | 101 |  [react-minimal-side-navigation](https://github.com/abhijithvijayan/react-minimal-side-navigation) | Minimal side navigation component for React | abhijithvijayan | 66 |
-| 102 |  [type-fest](https://github.com/sindresorhus/type-fest) | A collection of essential TypeScript types | sindresorhus | 17583 |
+| 102 |  [type-fest](https://github.com/sindresorhus/type-fest) | A collection of essential TypeScript types | sindresorhus | 17586 |
 | 103 |  [timebomb](https://github.com/evinism/timebomb) | A cross-lang library for making sure devs get to solving old important TODOs | evinism | 70 |
 | 104 |  [ghat](https://github.com/fregante/ghat) | 🛕 Reuse GitHub Actions workflows across repositories | fregante | 262 |
-| 105 |  [dev-fonts](https://github.com/Gaafar/dev-fonts) | List of fonts for coding | Gaafar | 948 |
-| 106 |  [react-native-device-info](https://github.com/react-native-device-info/react-native-device-info) | Device Information for React Native iOS and Android | react-native-device-info | 6676 |
+| 105 |  [dev-fonts](https://github.com/Gaafar/dev-fonts) | List of fonts for coding | Gaafar | 947 |
+| 106 |  [react-native-device-info](https://github.com/react-native-device-info/react-native-device-info) | Device Information for React Native iOS and Android | react-native-device-info | 6675 |
 | 107 |  [use-local-storage-state](https://github.com/astoilkov/use-local-storage-state) | React hook that persists data in localStorage | astoilkov | 1233 |
-| 108 |  [desktop](https://github.com/desktop/desktop) | Focus on what matters instead of fighting with Git. | desktop | 22307 |
+| 108 |  [desktop](https://github.com/desktop/desktop) | Focus on what matters instead of fighting with Git. | desktop | 22315 |
 | 109 |  [typesense-js](https://github.com/typesense/typesense-js) | JavaScript / TypeScript client for Typesense | typesense | 576 |
 | 110 |  [aleph.js](https://github.com/alephjs/aleph.js) | The Full-stack Framework in Deno. | alephjs | 5167 |
 | 111 |  [Account-Manager](https://github.com/thenewboston-blockchain/Account-Manager) | Account manager desktop application for thenewboston digital currency. | thenewboston-blockchain | 301 |
@@ -2408,12 +2408,12 @@
 | 120 |  [vscode-stories-serverless-image-uploader](https://github.com/benawad/vscode-stories-serverless-image-uploader) | uploads gifs to azure blob storage | benawad | 104 |
 | 121 |  [vscode-stories](https://github.com/ide-stories/vscode-stories) | Stories for VSCode | ide-stories | 1864 |
 | 122 |  [awesome-react-icons](https://github.com/abhijithvijayan/awesome-react-icons) | Yet another minimal icons library | abhijithvijayan | 8 |
-| 123 |  [pixijs](https://github.com/pixijs/pixijs) | The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine. | pixijs | 49391 |
+| 123 |  [pixijs](https://github.com/pixijs/pixijs) | The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine. | pixijs | 49398 |
 | 124 |  [graffle](https://github.com/graffle-js/graffle) | Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs everywhere. | graffle-js | 6113 |
 | 125 |  [codemetrics](https://github.com/kisstkondoros/codemetrics) | VSCode extension which shows the complexity information for TypeScript class members | kisstkondoros | 424 |
 | 126 |  [notistack](https://github.com/iamhosseindhv/notistack) | Highly customizable notification snackbars (toasts) that can be stacked on top of each other | iamhosseindhv | 4078 |
-| 127 |  [release-please](https://github.com/googleapis/release-please) | generate release PRs based on the conventionalcommits.org spec | googleapis | 7922 |
-| 128 |  [docs](https://github.com/github/docs) | The open-source repo for docs.github.com | github | 21848 |
+| 127 |  [release-please](https://github.com/googleapis/release-please) | generate release PRs based on the conventionalcommits.org spec | googleapis | 7927 |
+| 128 |  [docs](https://github.com/github/docs) | The open-source repo for docs.github.com | github | 21851 |
 | 129 |  [diagram-maker](https://github.com/awslabs/diagram-maker) | A library to display an interactive editor for any graph-like data. | awslabs | 2415 |
 | 130 |  [urlcat](https://github.com/balazsbotond/urlcat) | A URL builder library for JavaScript. | balazsbotond | 1872 |
 | 131 |  [perfect-arrows](https://github.com/steveruizok/perfect-arrows) | Draw perfect arrows between points and shapes. | steveruizok | 2850 |
@@ -2422,56 +2422,56 @@
 | 134 |  [clipanion](https://github.com/arcanis/clipanion) | Type-safe CLI library / framework with no runtime dependencies | arcanis | 1254 |
 | 135 |  [gqless](https://github.com/samdenty/gqless) | a GraphQL client without queries | samdenty | 3648 |
 | 136 |  [cli](https://github.com/netlify/cli) | Netlify Command Line Interface | netlify | 1946 |
-| 137 |  [jotai](https://github.com/pmndrs/jotai) | 👻 Primitive and flexible state management for React | pmndrs | 21402 |
-| 138 |  [next-auth](https://github.com/nextauthjs/next-auth) | Authentication for the Web. | nextauthjs | 28388 |
+| 137 |  [jotai](https://github.com/pmndrs/jotai) | 👻 Primitive and flexible state management for React | pmndrs | 21403 |
+| 138 |  [next-auth](https://github.com/nextauthjs/next-auth) | Authentication for the Web. | nextauthjs | 28389 |
 | 139 |  [json-parser-in-typescript-very-bad-idea-please-dont-use](https://github.com/jamiebuilds/json-parser-in-typescript-very-bad-idea-please-dont-use) | JSON Parser written entirely in TypeScript&#39;s type system | jamiebuilds | 434 |
 | 140 |  [next-apollo](https://github.com/adamsoffer/next-apollo) | React higher-order component for integrating Apollo Client with Next.js | adamsoffer | 474 |
 | 141 |  [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) | A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins. | dotansimha | 11272 |
 | 142 |  [styletron](https://github.com/styletron/styletron) | :zap: Toolkit for component-oriented styling | styletron | 3308 |
-| 143 |  [baseweb](https://github.com/uber/baseweb) | A React Component library implementing the Base design language | uber | 9046 |
+| 143 |  [baseweb](https://github.com/uber/baseweb) | A React Component library implementing the Base design language | uber | 9045 |
 | 144 |  [react-genie](https://github.com/kitze/react-genie) | A set of React components for animating elements as they scroll into the viewport | kitze | 740 |
 | 145 |  [remote-dom](https://github.com/Shopify/remote-dom) |  | Shopify | 1368 |
 | 146 |  [type-graphql](https://github.com/MichalLytek/type-graphql) | Create GraphQL schema and resolvers with TypeScript, using classes and decorators! | MichalLytek | 8091 |
 | 147 |  [apollo-server](https://github.com/apollographql/apollo-server) | 🌍  Spec-compliant and production ready JavaScript GraphQL server that lets you develop in a schema-first way. Built for Express, Connect, Hapi, Koa, and more. | apollographql | 13957 |
 | 148 |  [aws-cost-saver](https://github.com/alexabirgani/aws-cost-saver) | A tiny CLI tool to help save costs in development environments when you&#39;re asleep and don&#39;t need them! | alexabirgani | 310 |
 | 149 |  [react-medium-image-zoom](https://github.com/rpearce/react-medium-image-zoom) | 🔎 🏞 The original medium.com-inspired image zooming library for React (since 2016) | rpearce | 2125 |
-| 150 |  [umami](https://github.com/umami-software/umami) | Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. | umami-software | 41115 |
+| 150 |  [umami](https://github.com/umami-software/umami) | Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. | umami-software | 41122 |
 | 151 |  [coderoad-vscode](https://github.com/coderoad/coderoad-vscode) | 👩‍💻  Create or play Interactive coding tutorials in VSCode | coderoad | 971 |
-| 152 |  [serve](https://github.com/vercel/serve) | Static file serving and directory listing | vercel | 9923 |
-| 153 |  [editor.js](https://github.com/codex-team/editor.js) | A block-style editor with clean JSON output | codex-team | 32031 |
-| 154 |  [fluentui](https://github.com/microsoft/fluentui) | Fluent UI web represents a collection of utilities, React components, and web components for building web applications. | microsoft | 20497 |
-| 155 |  [pull](https://github.com/wei/pull) | 🤖 Keep your forks up-to-date via automated PRs | wei | 7246 |
+| 152 |  [serve](https://github.com/vercel/serve) | Static file serving and directory listing | vercel | 9924 |
+| 153 |  [editor.js](https://github.com/codex-team/editor.js) | A block-style editor with clean JSON output | codex-team | 32032 |
+| 154 |  [fluentui](https://github.com/microsoft/fluentui) | Fluent UI web represents a collection of utilities, React components, and web components for building web applications. | microsoft | 20496 |
+| 155 |  [pull](https://github.com/wei/pull) | 🤖 Keep your forks up-to-date via automated PRs | wei | 7247 |
 | 156 |  [real-estate-app](https://github.com/abhijithvijayan/real-estate-app) | Real estate app using Next.js and TypeScript | abhijithvijayan | 6 |
-| 157 |  [swiper](https://github.com/nolimits4web/swiper) | Most modern mobile touch slider with hardware accelerated transitions | nolimits4web | 41936 |
-| 158 |  [adminjs](https://github.com/SoftwareBrothers/adminjs) | AdminJS is an admin panel for apps written in node.js | SoftwareBrothers | 9003 |
+| 157 |  [swiper](https://github.com/nolimits4web/swiper) | Most modern mobile touch slider with hardware accelerated transitions | nolimits4web | 41949 |
+| 158 |  [adminjs](https://github.com/SoftwareBrothers/adminjs) | AdminJS is an admin panel for apps written in node.js | SoftwareBrothers | 9004 |
 | 159 |  [nookies](https://github.com/maticzav/nookies) | 🍪 A set of cookie helpers for Next.js | maticzav | 2353 |
 | 160 |  [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) | :zap: The one-liner node.js http-proxy-middleware (httpxy) for connect, express, next.js and more | chimurai | 11132 |
-| 161 |  [Mailspring](https://github.com/Foundry376/Mailspring) | :love_letter: A beautiful, fast and fully open source mail client for Mac, Windows and Linux. | Foundry376 | 18154 |
-| 162 |  [mikro-orm](https://github.com/mikro-orm/mikro-orm) | TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, MySQL, MariaDB, MS SQL Server, PostgreSQL and SQLite/libSQL databases. | mikro-orm | 9299 |
-| 163 |  [browserless](https://github.com/browserless/browserless) | Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud. | browserless | 14076 |
-| 164 |  [query](https://github.com/TanStack/query) | 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query. | TanStack | 50912 |
+| 161 |  [Mailspring](https://github.com/Foundry376/Mailspring) | :love_letter: A beautiful, fast and fully open source mail client for Mac, Windows and Linux. | Foundry376 | 18157 |
+| 162 |  [mikro-orm](https://github.com/mikro-orm/mikro-orm) | TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, MySQL, MariaDB, MS SQL Server, PostgreSQL and SQLite/libSQL databases. | mikro-orm | 9300 |
+| 163 |  [browserless](https://github.com/browserless/browserless) | Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud. | browserless | 14079 |
+| 164 |  [query](https://github.com/TanStack/query) | 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query. | TanStack | 50918 |
 | 165 |  [OpenAir](https://github.com/abhijithvijayan/OpenAir) | Real-time Air Quality Monitoring and Navigation System based on IoT | abhijithvijayan | 5 |
-| 166 |  [reactive-resume](https://github.com/reactive-resume/reactive-resume) | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! | reactive-resume | 47024 |
+| 166 |  [reactive-resume](https://github.com/reactive-resume/reactive-resume) | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! | reactive-resume | 47063 |
 | 167 |  [front](https://github.com/soundhive/front) | Soundhive&#39;s front-end, powered by Angular | soundhive | 4 |
 | 168 |  [api](https://github.com/soundhive/api) | Soundhive&#39;s API, powered by NestJS | soundhive | 12 |
 | 169 |  [mini-diary](https://github.com/samuelmeuli/mini-diary) | 📘 Simple and secure journal app | samuelmeuli | 1089 |
-| 170 |  [nivo](https://github.com/plouc/nivo) | nivo provides a rich set of dataviz components, built on top of the awesome d3 and React libraries | plouc | 14151 |
-| 171 |  [react-spectrum](https://github.com/adobe/react-spectrum) | A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences. | adobe | 16181 |
+| 170 |  [nivo](https://github.com/plouc/nivo) | nivo provides a rich set of dataviz components, built on top of the awesome d3 and React libraries | plouc | 14152 |
+| 171 |  [react-spectrum](https://github.com/adobe/react-spectrum) | A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences. | adobe | 16183 |
 | 172 |  [abracadabra](https://github.com/nicoespeon/abracadabra) | JS &amp; TS automated refactorings for the VS Code editor ✨ It&#39;s magic ✨ | nicoespeon | 895 |
 | 173 |  [tsdx](https://github.com/jaredpalmer/tsdx) | Zero-config CLI for TypeScript package development | jaredpalmer | 11453 |
 | 174 |  [nestjs-typeorm-paginate](https://github.com/nestjsx/nestjs-typeorm-paginate) | :page_with_curl: Pagination response object function + types for typeorm + nestjs | nestjsx | 878 |
-| 175 |  [cypress](https://github.com/cypress-io/cypress) | Fast, easy and reliable testing for anything that runs in a browser. | cypress-io | 51126 |
+| 175 |  [cypress](https://github.com/cypress-io/cypress) | Fast, easy and reliable testing for anything that runs in a browser. | cypress-io | 51121 |
 | 176 |  [yalc](https://github.com/wclr/yalc) | Work with yarn/npm packages locally like a boss. | wclr | 6308 |
 | 177 |  [vest](https://github.com/ealush/vest) | Vest ✅ Declarative validations framework | ealush | 2672 |
 | 178 |  [kutt-extension](https://github.com/thedevs-network/kutt-extension) | 🔗✂️ Cross-Browser URL Shortener Extension based on Kutt.it | thedevs-network | 152 |
-| 179 |  [github-script](https://github.com/actions/github-script) | Write workflows scripting the GitHub API in JavaScript | actions | 5076 |
+| 179 |  [github-script](https://github.com/actions/github-script) | Write workflows scripting the GitHub API in JavaScript | actions | 5077 |
 | 180 |  [wretch](https://github.com/elbywan/wretch) | A tiny wrapper built around fetch with an intuitive syntax. :candy: | elbywan | 5177 |
 | 181 |  [old_mobile_app](https://github.com/monicahq/old_mobile_app) | The Monica mobile app (deprecated) | monicahq | 159 |
 | 182 |  [typescript-plugin-tw-template](https://github.com/itsMapleLeaf/typescript-plugin-tw-template) | Provides editor support for tailwind tw`...` tagged template syntax | itsMapleLeaf | 52 |
 | 183 |  [talk](https://github.com/coralproject/talk) | A better commenting experience from Vox Media | coralproject | 2013 |
 | 184 |  [webextension-manifest-loader](https://github.com/jsmnbom/webextension-manifest-loader) | Webpack loader that loads browser tailored manifest.json. It also imports all importable properties, allowing you to have &#39;manifest.json&#39; as your only webpack entry point. | jsmnbom | 7 |
 | 185 |  [minimatch](https://github.com/isaacs/minimatch) | a glob matcher in javascript | isaacs | 3540 |
-| 186 |  [use-gesture](https://github.com/pmndrs/use-gesture) | 👇Bread n butter utility for component-tied mouse/touch gestures in React and Vanilla Javascript. | pmndrs | 9636 |
+| 186 |  [use-gesture](https://github.com/pmndrs/use-gesture) | 👇Bread n butter utility for component-tied mouse/touch gestures in React and Vanilla Javascript. | pmndrs | 9638 |
 | 187 |  [spotify-dedup](https://github.com/JMPerez/spotify-dedup) | Remove duplicates from your Spotify Playlists | JMPerez | 1168 |
 | 188 |  [vscode-go](https://github.com/golang/vscode-go) | Go extension for Visual Studio Code | golang | 4298 |
 | 189 |  [denoify](https://github.com/garronej/denoify) | 🦕For NPM module authors that would like to support Deno but do not want to write and maintain a port. | garronej | 949 |
@@ -2484,31 +2484,31 @@
 | 196 |  [typescript-starter](https://github.com/nestjs/typescript-starter) | Nest framework TypeScript starter :coffee: | nestjs | 2160 |
 | 197 |  [react-docgen-typescript](https://github.com/styleguidist/react-docgen-typescript) | A simple parser for react properties defined in typescript instead of propTypes. | styleguidist | 1264 |
 | 198 |  [react-docgen-typescript-loader](https://github.com/strothj/react-docgen-typescript-loader) | Webpack loader to generate docgen information from Typescript React components. | strothj | 362 |
-| 199 |  [ts-essentials](https://github.com/ts-essentials/ts-essentials) | All essential TypeScript types in one place 🤙 | ts-essentials | 4073 |
+| 199 |  [ts-essentials](https://github.com/ts-essentials/ts-essentials) | All essential TypeScript types in one place 🤙 | ts-essentials | 4072 |
 | 200 |  [compiled](https://github.com/atlassian-labs/compiled) | A familiar and performant compile time CSS-in-JS library for React. | atlassian-labs | 2058 |
-| 201 |  [twin.macro](https://github.com/ben-rogerson/twin.macro) | 🦹‍♂️ Twin blends the magic of Tailwind with the flexibility of css-in-js (emotion, styled-components, solid-styled-components, stitches and goober) at build time. | ben-rogerson | 8023 |
+| 201 |  [twin.macro](https://github.com/ben-rogerson/twin.macro) | 🦹‍♂️ Twin blends the magic of Tailwind with the flexibility of css-in-js (emotion, styled-components, solid-styled-components, stitches and goober) at build time. | ben-rogerson | 8024 |
 | 202 |  [reach-ui](https://github.com/reach/reach-ui) | The Accessible Foundation for React Apps and Design Systems | reach | 5959 |
 | 203 |  [image-size](https://github.com/image-size/image-size) | This project is now maintained on Codeberg. | image-size | 2229 |
-| 204 |  [release-please-action](https://github.com/googleapis/release-please-action) | automated releases based on conventional commits | googleapis | 2586 |
+| 204 |  [release-please-action](https://github.com/googleapis/release-please-action) | automated releases based on conventional commits | googleapis | 2588 |
 | 205 |  [emoji-log](https://github.com/abhijithvijayan/emoji-log) | Log to console with emojis 🦄 | abhijithvijayan | 4 |
 | 206 |  [react-cool-inview](https://github.com/wellyshen/react-cool-inview) | 😎 🖥️ React hook to monitor an element enters or leaves the viewport (or another element). | wellyshen | 1445 |
 | 207 |  [unstated-next](https://github.com/jamiebuilds/unstated-next) | 200 bytes to never think about React state management libraries ever again | jamiebuilds | 4177 |
 | 208 |  [node-google-spreadsheet](https://github.com/theoephraim/node-google-spreadsheet) | Google Sheets API wrapper for Javascript / Typescript | theoephraim | 2491 |
-| 209 |  [ar-cutpaste](https://github.com/cyrildiagne/ar-cutpaste) | Cut and paste your surroundings using AR | cyrildiagne | 14537 |
+| 209 |  [ar-cutpaste](https://github.com/cyrildiagne/ar-cutpaste) | Cut and paste your surroundings using AR | cyrildiagne | 14536 |
 | 210 |  [phelia](https://github.com/maxchehab/phelia) | ⚡ A reactive Slack application framework. | maxchehab | 1898 |
-| 211 |  [typeorm](https://github.com/typeorm/typeorm) | TypeScript &amp; JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. | typeorm | 36744 |
+| 211 |  [typeorm](https://github.com/typeorm/typeorm) | TypeScript &amp; JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. | typeorm | 36734 |
 | 212 |  [react-use-scrollspy](https://github.com/Purii/react-use-scrollspy) | Flexible React Hook to automatically update navigation based on scroll position | Purii | 313 |
 | 213 |  [quicksiCLI](https://github.com/Quicksi-CLI/quicksiCLI) | Quicksi is an Open-Source command-line tool with re-useable starters in different languages, frameworks and libraries designed to make it easy for developers to start projects without having to worry about the setup. And for code instructors in tutorials, conferences, workshops to give easy access to their students. | Quicksi-CLI | 100 |
 | 214 |  [qrcode.react](https://github.com/zpao/qrcode.react) | A &amp;lt;QRCode/&amp;gt; component for use with React. | zpao | 4301 |
-| 215 |  [crystal](https://github.com/graphile/crystal) | 🔮 Graphile&#39;s Crystal Monorepo; home to Grafast, PostGraphile, pg-introspection, pg-sql2 and much more! | graphile | 12936 |
+| 215 |  [crystal](https://github.com/graphile/crystal) | 🔮 Graphile&#39;s Crystal Monorepo; home to Grafast, PostGraphile, pg-introspection, pg-sql2 and much more! | graphile | 12937 |
 | 216 |  [typescript-fundamentals](https://github.com/mike-works/typescript-fundamentals) | Mike North&#39;s 2018 TypeScript Fundamentals Course | mike-works | 866 |
-| 217 |  [clean-code-typescript](https://github.com/labs42io/clean-code-typescript) | Clean Code concepts adapted for TypeScript | labs42io | 9855 |
+| 217 |  [clean-code-typescript](https://github.com/labs42io/clean-code-typescript) | Clean Code concepts adapted for TypeScript | labs42io | 9854 |
 | 218 |  [useEffectReducer](https://github.com/davidkpiano/useEffectReducer) | useReducer + useEffect = useEffectReducer | davidkpiano | 866 |
-| 219 |  [nest](https://github.com/nestjs/nest) | A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 | nestjs | 77521 |
+| 219 |  [nest](https://github.com/nestjs/nest) | A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 | nestjs | 77516 |
 | 220 |  [nest-winston](https://github.com/gremo/nest-winston) | A Nest module wrapper form winston logger | gremo | 734 |
 | 221 |  [ts-deep-extract-types](https://github.com/phryneas/ts-deep-extract-types) |  | phryneas | 43 |
 | 222 |  [themer](https://github.com/mjswensen/themer) | 🎨 themer takes a set of colors and outputs themes for your apps (editors, terminals, wallpapers, and more). | mjswensen | 5872 |
-| 223 |  [changesets](https://github.com/changesets/changesets) | 🦋 A tool to manage versioning and changelogs with a focus on monorepos | changesets | 12643 |
+| 223 |  [changesets](https://github.com/changesets/changesets) | 🦋 A tool to manage versioning and changelogs with a focus on monorepos | changesets | 12644 |
 | 224 |  [xo](https://github.com/xojs/xo) | ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults | xojs | 7993 |
 | 225 |  [twitter-search](https://github.com/transitive-bullshit/twitter-search) | Instantly search across your entire Twitter history with a beautiful UI powered by Algolia. | transitive-bullshit | 353 |
 | 226 |  [og-image](https://github.com/vercel/og-image) | Open Graph Image as a Service - generate cards for Twitter, Facebook, Slack, etc | vercel | 4031 |
@@ -2518,97 +2518,97 @@
 | 230 |  [intern](https://github.com/theintern/intern) | A next-generation code testing stack for JavaScript. | theintern | 4336 |
 | 231 |  [hide-files-on-github](https://github.com/sindresorhus/hide-files-on-github) | Chrome extension - Hide nonessential files from the GitHub file browser | sindresorhus | 320 |
 | 232 |  [import-github-labels-cli](https://github.com/abhijithvijayan/import-github-labels-cli) | CLI to sync labels between repositories on GitHub | abhijithvijayan | 21 |
-| 233 |  [excalidraw](https://github.com/excalidraw/excalidraw) | Virtual whiteboard for sketching hand-drawn like diagrams | excalidraw | 138269 |
+| 233 |  [excalidraw](https://github.com/excalidraw/excalidraw) | Virtual whiteboard for sketching hand-drawn like diagrams | excalidraw | 138307 |
 | 234 |  [wext-manifest-webpack-plugin](https://github.com/abhijithvijayan/wext-manifest-webpack-plugin) | Webpack plugin to solve the problem of generating js file for manifest.json entry | abhijithvijayan | 5 |
 | 235 |  [fdir](https://github.com/thecodrr/fdir) | ⚡ The fastest directory crawler &amp; globbing library for NodeJS. Crawls 1m files in &amp;lt; 1s | thecodrr | 1743 |
 | 236 |  [react-window](https://github.com/bvaughn/react-window) | React components for efficiently rendering large lists and tabular data | bvaughn | 17210 |
-| 237 |  [swr](https://github.com/vercel/swr) | React Hooks for Data Fetching | vercel | 32504 |
+| 237 |  [swr](https://github.com/vercel/swr) | React Hooks for Data Fetching | vercel | 32507 |
 | 238 |  [rsup-progress](https://github.com/skt-t1-byungi/rsup-progress) | ❤️ A lightweight (1KB) progress bar with promise support | skt-t1-byungi | 303 |
-| 239 |  [GreenTunnel](https://github.com/SadeghHayeri/GreenTunnel) | GreenTunnel is an anti-censorship utility designed to bypass the DPI system that is put in place by various ISPs to block access to certain websites. | SadeghHayeri | 5135 |
-| 240 |  [fiction](https://github.com/fictionco/fiction) | Agentic Digital Self Platform | fictionco | 1472 |
+| 239 |  [GreenTunnel](https://github.com/SadeghHayeri/GreenTunnel) | GreenTunnel is an anti-censorship utility designed to bypass the DPI system that is put in place by various ISPs to block access to certain websites. | SadeghHayeri | 5134 |
+| 240 |  [fiction](https://github.com/fictionco/fiction) | Agentic Digital Self Platform | fictionco | 1473 |
 | 241 |  [envalid](https://github.com/af/envalid) | Environment variable validation for Node, Bun, and other compatible JS runtimes | af | 1590 |
 | 242 |  [github-issue-reactions-browser-extension](https://github.com/Norfeldt/github-issue-reactions-browser-extension) | List a link of reactions on a github issue page | Norfeldt | 55 |
 | 243 |  [headwind](https://github.com/heybourn/headwind) | An opinionated Tailwind CSS class sorter built for Visual Studio Code | heybourn | 1423 |
 | 244 |  [tailwindcss-intellisense](https://github.com/tailwindlabs/tailwindcss-intellisense) | Intelligent Tailwind CSS tooling for Visual Studio Code | tailwindlabs | 3484 |
-| 245 |  [bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) | A complete web conferencing system for virtual classes and more! | bigbluebutton | 9310 |
-| 246 |  [react-use](https://github.com/streamich/react-use) | React Hooks — 👍 | streamich | 43953 |
+| 245 |  [bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) | A complete web conferencing system for virtual classes and more! | bigbluebutton | 9311 |
+| 246 |  [react-use](https://github.com/streamich/react-use) | React Hooks — 👍 | streamich | 43952 |
 | 247 |  [node-emoji](https://github.com/danielbugl/node-emoji) | 💖 simple emoji support for node.js projects | danielbugl | 1342 |
-| 248 |  [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | tailwindlabs | 99322 |
-| 249 |  [react-map-gl](https://github.com/visgl/react-map-gl) | React friendly API wrapper around MapboxGL JS | visgl | 8518 |
-| 250 |  [mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js) | Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL | mapbox | 12531 |
-| 251 |  [deck.gl](https://github.com/visgl/deck.gl) | WebGL2 powered visualization framework | visgl | 14948 |
+| 248 |  [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | tailwindlabs | 99345 |
+| 249 |  [react-map-gl](https://github.com/visgl/react-map-gl) | React friendly API wrapper around MapboxGL JS | visgl | 8517 |
+| 250 |  [mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js) | Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL | mapbox | 12532 |
+| 251 |  [deck.gl](https://github.com/visgl/deck.gl) | WebGL2 powered visualization framework | visgl | 14951 |
 | 252 |  [react-webpack-typescript-babel](https://github.com/a-tarasyuk/react-webpack-typescript-babel) | A sample setup using React, Webpack and Babel to build TypeScript code, and using TypeScript for type-checking. | a-tarasyuk | 101 |
 | 253 |  [css-to-js](https://github.com/SaraVieira/css-to-js) | Transform between CSS, JS Objects and JSX props | SaraVieira | 163 |
 | 254 |  [ts-loader](https://github.com/TypeStrong/ts-loader) | TypeScript loader for webpack | TypeStrong | 3483 |
 | 255 |  [Sup](https://github.com/arnnis/Sup) | A Slack client with WhatsApp like UI | arnnis | 381 |
 | 256 |  [clui](https://github.com/replit/clui) | CLUI is a collection of JavaScript libraries for building command-driven interfaces with context-aware autocomplete. | replit | 1234 |
 | 257 |  [react-hook-form](https://github.com/react-hook-form/react-hook-form) | 📋 React Hooks for form state management and validation (Web + React Native) | react-hook-form | 44969 |
-| 258 |  [Signal-Desktop](https://github.com/signalapp/Signal-Desktop) | A private messenger for Windows, macOS, and Linux. | signalapp | 16869 |
+| 258 |  [Signal-Desktop](https://github.com/signalapp/Signal-Desktop) | A private messenger for Windows, macOS, and Linux. | signalapp | 16866 |
 | 259 |  [desktop](https://github.com/bitwarden/desktop) | The desktop vault (Windows, macOS, &amp; Linux). | bitwarden | 3517 |
 | 260 |  [cli](https://github.com/bitwarden/cli) | The command line vault (Windows, macOS, &amp; Linux). | bitwarden | 1694 |
-| 261 |  [clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | bitwarden | 14561 |
+| 261 |  [clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | bitwarden | 14568 |
 | 262 |  [web](https://github.com/bitwarden/web) | The website vault (vault.bitwarden.com). | bitwarden | 2631 |
-| 263 |  [element-web](https://github.com/element-hq/element-web) | A glossy Matrix collaboration client for the web. | element-hq | 13738 |
-| 264 |  [craft.js](https://github.com/prevwong/craft.js) | 🚀 A React Framework for building extensible drag and drop page editors | prevwong | 8766 |
+| 263 |  [element-web](https://github.com/element-hq/element-web) | A glossy Matrix collaboration client for the web. | element-hq | 13741 |
+| 264 |  [craft.js](https://github.com/prevwong/craft.js) | 🚀 A React Framework for building extensible drag and drop page editors | prevwong | 8767 |
 | 265 |  [openchakra](https://github.com/premieroctet/openchakra) | ⚡️ Full-featured visual editor and code generator for React using Chakra UI | premieroctet | 3024 |
 | 266 |  [chakra-ui](https://github.com/chakra-ui/chakra-ui) | Chakra UI is a component system for building SaaS products with speed ⚡️ | chakra-ui | 40845 |
 | 267 |  [react-hooks](https://github.com/kripod/react-hooks) | Essential set of React Hooks for convenient Web API consumption and state management. | kripod | 556 |
 | 268 |  [hex-engine](https://github.com/suchipi/hex-engine) | A modern 2D game engine for the browser. | suchipi | 673 |
 | 269 |  [vscode-debug-visualizer](https://github.com/hediet/vscode-debug-visualizer) | An extension for VS Code that visualizes data during debugging. | hediet | 8171 |
-| 270 |  [markdown-to-jsx](https://github.com/quantizor/markdown-to-jsx) | A very fast and versatile markdown toolchain. Output to AST, React, React Native, SolidJS, Vue, HTML, and more! | quantizor | 2401 |
+| 270 |  [markdown-to-jsx](https://github.com/quantizor/markdown-to-jsx) | A very fast and versatile markdown toolchain. Output to AST, React, React Native, SolidJS, Vue, HTML, and more! | quantizor | 2402 |
 | 271 |  [aqi-calc](https://github.com/jimjeffers/aqi-calc) | Perform Air Quality Index Calculations | jimjeffers | 3 |
 | 272 |  [destiny](https://github.com/benawad/destiny) | Prettier for File Structures | benawad | 3504 |
 | 273 |  [react-particle-image](https://github.com/malerba118/react-particle-image) | Render images as interactive particles | malerba118 | 507 |
-| 274 |  [kibana](https://github.com/elastic/kibana) | Your window into all of your data | elastic | 21490 |
+| 274 |  [kibana](https://github.com/elastic/kibana) | Your window into all of your data | elastic | 21486 |
 | 275 |  [uppload](https://github.com/elninotech/uppload) | 📁 JavaScript image uploader and editor, no backend required | elninotech | 1873 |
-| 276 |  [face-api.js](https://github.com/justadudewhohacks/face-api.js) | JavaScript API for face detection and face recognition in the browser and nodejs with tensorflow.js | justadudewhohacks | 17984 |
+| 276 |  [face-api.js](https://github.com/justadudewhohacks/face-api.js) | JavaScript API for face detection and face recognition in the browser and nodejs with tensorflow.js | justadudewhohacks | 17983 |
 | 277 |  [i-hate-regex](https://github.com/geongeorge/i-hate-regex) | The code for iHateregex.io 😈 - The Regex Cheat Sheet | geongeorge | 4556 |
-| 278 |  [table](https://github.com/TanStack/table) | 🤖 Headless UI for building powerful tables &amp; datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table | TanStack | 28916 |
+| 278 |  [table](https://github.com/TanStack/table) | 🤖 Headless UI for building powerful tables &amp; datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table | TanStack | 28922 |
 | 279 |  [patch-package](https://github.com/ds300/patch-package) | Fix broken node modules instantly  🏃🏽‍♀️💨 | ds300 | 11238 |
-| 280 |  [formik](https://github.com/jaredpalmer/formik) | Build forms in React, without the tears 😭 | jaredpalmer | 34283 |
+| 280 |  [formik](https://github.com/jaredpalmer/formik) | Build forms in React, without the tears 😭 | jaredpalmer | 34282 |
 | 281 |  [typed-redux-saga](https://github.com/agiledigital/typed-redux-saga) | An attempt to bring better TypeScript typing to redux-saga. | agiledigital | 319 |
 | 282 |  [final-form](https://github.com/final-form/final-form) | 🏁 Framework agnostic, high performance, subscription-based form state management | final-form | 3047 |
-| 283 |  [berry](https://github.com/yarnpkg/berry) | 📦🐈 Yarn 4.x codebase — active development happens in yarnpkg/zpm | yarnpkg | 8186 |
+| 283 |  [berry](https://github.com/yarnpkg/berry) | 📦🐈 Yarn 4.x codebase — active development happens in yarnpkg/zpm | yarnpkg | 8175 |
 | 284 |  [webextension-polyfill-ts](https://github.com/Lusito/webextension-polyfill-ts) | This is a TypeScript ready &#34;wrapper&#34; for the WebExtension browser API Polyfill by Mozilla | Lusito | 399 |
-| 285 |  [playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | microsoft | 103743 |
+| 285 |  [playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | microsoft | 103823 |
 | 286 |  [webpack-extension-reloader](https://github.com/rubenspgcavalcante/webpack-extension-reloader) | A upgrade from 🔥webpack-chrome-extension-reloader🔥, now on all browsers | rubenspgcavalcante | 496 |
 | 287 |  [nextjs-firebase-authentication](https://github.com/rwieruch/nextjs-firebase-authentication) | Next.js + Firebase Starter | rwieruch | 651 |
 | 288 |  [dts-gen](https://github.com/microsoft/dts-gen) | dts-gen creates starter TypeScript definition files for any module or library. | microsoft | 2409 |
-| 289 |  [mattermost](https://github.com/mattermost/mattermost) | Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. | mattermost | 39984 |
-| 290 |  [prisma-examples](https://github.com/prisma/prisma-examples) | 🚀 Ready-to-run Prisma example projects | prisma | 6648 |
-| 291 |  [solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library for building user interfaces. | solidjs | 37301 |
+| 289 |  [mattermost](https://github.com/mattermost/mattermost) | Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. | mattermost | 39986 |
+| 290 |  [prisma-examples](https://github.com/prisma/prisma-examples) | 🚀 Ready-to-run Prisma example projects | prisma | 6649 |
+| 291 |  [solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library for building user interfaces. | solidjs | 37297 |
 | 292 |  [tslint-react](https://github.com/palantir/tslint-react) | :orange_book: Lint rules related to React &amp; JSX for TSLint. | palantir | 751 |
-| 293 |  [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | The repository for high quality TypeScript type definitions. | DefinitelyTyped | 51546 |
-| 294 |  [typescript-eslint](https://github.com/typescript-eslint/typescript-eslint) | :sparkles: Monorepo for all the tooling which enables ESLint to support TypeScript | typescript-eslint | 16524 |
+| 293 |  [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | The repository for high quality TypeScript type definitions. | DefinitelyTyped | 51547 |
+| 294 |  [typescript-eslint](https://github.com/typescript-eslint/typescript-eslint) | :sparkles: Monorepo for all the tooling which enables ESLint to support TypeScript | typescript-eslint | 16525 |
 | 295 |  [vscode-restclient](https://github.com/Huachao/vscode-restclient) | REST Client Extension for Visual Studio Code | Huachao | 6066 |
-| 296 |  [modern-normalize](https://github.com/sindresorhus/modern-normalize) | 🐒 Normalize browsers&#39; default style | sindresorhus | 7451 |
-| 297 |  [blueprint](https://github.com/palantir/blueprint) | A React-based UI toolkit for the web | palantir | 22325 |
+| 296 |  [modern-normalize](https://github.com/sindresorhus/modern-normalize) | 🐒 Normalize browsers&#39; default style | sindresorhus | 7449 |
+| 297 |  [blueprint](https://github.com/palantir/blueprint) | A React-based UI toolkit for the web | palantir | 22330 |
 | 298 |  [get-share-image](https://github.com/jlengstorf/get-share-image) | Dynamically generate social media sharing images using Cloudinary! Details: | jlengstorf | 188 |
 | 299 |  [utterances](https://github.com/utterance/utterances) | :crystal_ball: A lightweight comments widget built on GitHub issues | utterance | 9715 |
-| 300 |  [quill](https://github.com/slab/quill) | Quill is a modern WYSIWYG editor built for compatibility and extensibility | slab | 47367 |
-| 301 |  [react-spring](https://github.com/pmndrs/react-spring) | ✌️ A spring physics based React animation library | pmndrs | 29425 |
-| 302 |  [peerjs](https://github.com/peers/peerjs) | Simple peer-to-peer with WebRTC. | peers | 13536 |
+| 300 |  [quill](https://github.com/slab/quill) | Quill is a modern WYSIWYG editor built for compatibility and extensibility | slab | 47366 |
+| 301 |  [react-spring](https://github.com/pmndrs/react-spring) | ✌️ A spring physics based React animation library | pmndrs | 29428 |
+| 302 |  [peerjs](https://github.com/peers/peerjs) | Simple peer-to-peer with WebRTC. | peers | 13538 |
 | 303 |  [vscode-arduino](https://github.com/microsoft/vscode-arduino) | Visual Studio Code extension for Arduino | microsoft | 1193 |
 | 304 |  [mdx-deck-live-code](https://github.com/JReinhold/mdx-deck-live-code) | A component for mdx-deck to live code in your slides. 🤯 | JReinhold | 201 |
 | 305 |  [react-flip-toolkit](https://github.com/aholachek/react-flip-toolkit) | A lightweight magic-move library for configurable layout transitions | aholachek | 4183 |
 | 306 |  [cosmiconfig](https://github.com/cosmiconfig/cosmiconfig) | Find and load configuration from a package.json property, rc file, TypeScript module, and more! | cosmiconfig | 4172 |
-| 307 |  [socket.io](https://github.com/socketio/socket.io) | Bidirectional and low-latency communication for every platform | socketio | 63319 |
-| 308 |  [react-admin](https://github.com/marmelab/react-admin) | A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design | marmelab | 27032 |
+| 307 |  [socket.io](https://github.com/socketio/socket.io) | Bidirectional and low-latency communication for every platform | socketio | 63309 |
+| 308 |  [react-admin](https://github.com/marmelab/react-admin) | A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design | marmelab | 27035 |
 | 309 |  [react-screenshot-test](https://github.com/fwouts/react-screenshot-test) | A dead simple library to screenshot test React components | fwouts | 615 |
-| 310 |  [vscode-python](https://github.com/microsoft/vscode-python) | Python extension for Visual Studio Code | microsoft | 4657 |
-| 311 |  [lightweight-charts](https://github.com/tradingview/lightweight-charts) | Performant financial charts built with HTML5 canvas | tradingview | 18543 |
-| 312 |  [orm](https://github.com/prisma/orm) | The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute. | prisma | 47783 |
+| 310 |  [vscode-python](https://github.com/microsoft/vscode-python) | Python extension for Visual Studio Code | microsoft | 4656 |
+| 311 |  [lightweight-charts](https://github.com/tradingview/lightweight-charts) | Performant financial charts built with HTML5 canvas | tradingview | 18552 |
+| 312 |  [orm](https://github.com/prisma/orm) | The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute. | prisma | 47778 |
 | 313 |  [tui.chart](https://github.com/nhn/tui.chart) | 🍞📊  Beautiful chart for data visualization. | nhn | 5384 |
 | 314 |  [vscode-glean](https://github.com/wix-incubator/vscode-glean) | The extension provides refactoring tools for your React codebase | wix-incubator | 1460 |
 | 315 |  [react-inlinesvg](https://github.com/gilbarbara/react-inlinesvg) | An SVG loader component for ReactJS | gilbarbara | 1323 |
 | 316 |  [foxr](https://github.com/deepsweet/foxr) | 🦊 Node.js API to control Firefox | deepsweet | 796 |
 | 317 |  [cockatiel](https://github.com/connor4312/cockatiel) | 🐦 A resilience and fault-handling library. Supports Backoffs, Retries, Circuit Breakers, Timeouts, Bulkhead Isolation, and Fallbacks. | connor4312 | 1848 |
 | 318 |  [transloco](https://github.com/jsverse/transloco) | 🚀 😍 The internationalization (i18n) library for Angular | jsverse | 2290 |
-| 319 |  [wiki](https://github.com/requarks/wiki) | Wiki.js \| Next Generation Open Source Wiki | requarks | 29553 |
+| 319 |  [wiki](https://github.com/requarks/wiki) | Wiki.js \| Next Generation Open Source Wiki | requarks | 29559 |
 | 320 |  [ky](https://github.com/sindresorhus/ky) | 🌳 Tiny &amp; elegant JavaScript HTTP client based on the Fetch API | sindresorhus | 17274 |
 | 321 |  [ajv](https://github.com/ajv-validator/ajv) | The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927) | ajv-validator | 14915 |
-| 322 |  [botpress](https://github.com/botpress/botpress) | Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins. | botpress | 15040 |
-| 323 |  [marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | marktext | 65391 |
+| 322 |  [botpress](https://github.com/botpress/botpress) | Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins. | botpress | 15042 |
+| 323 |  [marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | marktext | 65428 |
 | 324 |  [graphql-editor](https://github.com/graphql-editor/graphql-editor) | 📺 Visual Editor &amp; GraphQL IDE. | graphql-editor | 6061 |
 | 325 |  [react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) | React components for Chart.js, the most popular charting library | reactchartjs | 6941 |
 | 326 |  [google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) | A Hassle-Free Way to Self-Host Google Fonts. Get eot, ttf, svg, woff and woff2 files + CSS snippets | majodev | 13096 |
@@ -2616,13 +2616,13 @@
 | 328 |  [sorted-queue](https://github.com/badrap/sorted-queue) | A sorted queue, based on an array-backed binary heap | badrap | 107 |
 | 329 |  [saga-duck](https://github.com/cyrilluce/saga-duck) | extensible and composable duck for redux-saga | cyrilluce | 98 |
 | 330 |  [react-flow-chart](https://github.com/MrBlenny/react-flow-chart) | 🌊 A flexible, stateless, declarative flow chart library for react. | MrBlenny | 1551 |
-| 331 |  [react](https://github.com/typescript-cheatsheets/react) | Cheatsheets for experienced React developers getting started with TypeScript | typescript-cheatsheets | 47080 |
+| 331 |  [react](https://github.com/typescript-cheatsheets/react) | Cheatsheets for experienced React developers getting started with TypeScript | typescript-cheatsheets | 47082 |
 | 332 |  [react-icons](https://github.com/react-icons/react-icons) | svg react icons of popular icon packs | react-icons | 12708 |
 | 333 |  [react-redux-typescript-guide](https://github.com/piotrwitek/react-redux-typescript-guide) | The complete guide to static typing in &#34;React &amp; Redux&#34; apps using TypeScript | piotrwitek | 13244 |
 | 334 |  [redux-devtools](https://github.com/reduxjs/redux-devtools) | DevTools for Redux with hot reloading, action replay, and customizable UI | reduxjs | 14377 |
-| 335 |  [MQTT.js](https://github.com/mqttjs/MQTT.js) | The MQTT client for Node.js and the browser | mqttjs | 9138 |
-| 336 |  [cache](https://github.com/actions/cache) | Cache dependencies and build outputs in GitHub Actions | actions | 5635 |
-| 337 |  [graphql-engine](https://github.com/hasura/graphql-engine) | Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events. | hasura | 32130 |
+| 335 |  [MQTT.js](https://github.com/mqttjs/MQTT.js) | The MQTT client for Node.js and the browser | mqttjs | 9140 |
+| 336 |  [cache](https://github.com/actions/cache) | Cache dependencies and build outputs in GitHub Actions | actions | 5638 |
+| 337 |  [graphql-engine](https://github.com/hasura/graphql-engine) | Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events. | hasura | 32131 |
 | 338 |  [ariakit](https://github.com/ariakit/ariakit) | Toolkit with accessible components, styles, and examples for your next web app | ariakit | 8694 |
 | 339 |  [spectacle](https://github.com/FormidableLabs/spectacle) | A React-based library for creating sleek presentations using JSX syntax that gives you the ability to live demo your code. | FormidableLabs | 10202 |
 | 340 |  [wext-manifest-loader](https://github.com/abhijithvijayan/wext-manifest-loader) | Webextension Manifest Generator that you specify `manifest.json` properties to appear only in specific browsers and environment | abhijithvijayan | 28 |
@@ -2630,30 +2630,30 @@
 | 342 |  [zero](https://github.com/sinclairzx81/zero) | A 3D renderer written in JavaScript and rendered to the terminal. | sinclairzx81 | 2462 |
 | 343 |  [unpkg](https://github.com/unpkg/unpkg) | The CDN for everything on npm | unpkg | 3413 |
 | 344 |  [restful-react](https://github.com/contiamo/restful-react) | A consistent, declarative way of interacting with RESTful backends, featuring code-generation from Swagger and OpenAPI specs 🔥 | contiamo | 1849 |
-| 345 |  [rxdb](https://github.com/pubkey/rxdb) | The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-in - https://rxdb.info/ | pubkey | 23473 |
-| 346 |  [sequelize](https://github.com/sequelize/sequelize) | Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Server, Snowflake, Oracle DB, DB2 and DB2 for IBM i. | sequelize | 30397 |
+| 345 |  [rxdb](https://github.com/pubkey/rxdb) | The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-in - https://rxdb.info/ | pubkey | 23474 |
+| 346 |  [sequelize](https://github.com/sequelize/sequelize) | Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Server, Snowflake, Oracle DB, DB2 and DB2 for IBM i. | sequelize | 30384 |
 | 347 |  [node-twitter](https://github.com/vinitkumar/node-twitter) | A Twitter clone built with Node.js and TypeScript. | vinitkumar | 307 |
 | 348 |  [bacon.js](https://github.com/baconjs/bacon.js) | Functional reactive programming library for TypeScript and JavaScript | baconjs | 6447 |
-| 349 |  [github-pages-deploy-action](https://github.com/JamesIves/github-pages-deploy-action) | 🚀 Automatically deploy your project to GitHub Pages using GitHub Actions. This action can be configured to push your production-ready code into any branch you&#39;d like. | JamesIves | 4607 |
-| 350 |  [realworld](https://github.com/realworld-apps/realworld) | &#34;The mother of all demo apps&#34; — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more | realworld-apps | 84464 |
+| 349 |  [github-pages-deploy-action](https://github.com/JamesIves/github-pages-deploy-action) | 🚀 Automatically deploy your project to GitHub Pages using GitHub Actions. This action can be configured to push your production-ready code into any branch you&#39;d like. | JamesIves | 4608 |
+| 350 |  [realworld](https://github.com/realworld-apps/realworld) | &#34;The mother of all demo apps&#34; — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more | realworld-apps | 84468 |
 | 351 |  [takenote](https://github.com/taniarascia/takenote) | 📝  ‎ A web-based notes app for developers. | taniarascia | 7117 |
-| 352 |  [fabric.js](https://github.com/fabricjs/fabric.js) | Javascript Canvas Library, SVG-to-Canvas (&amp; canvas-to-SVG) Parser | fabricjs | 31607 |
-| 353 |  [discord.js](https://github.com/discordjs/discord.js) | A powerful JavaScript library for interacting with the Discord API | discordjs | 26864 |
-| 354 |  [node-cron](https://github.com/node-cron/node-cron) | Job scheduling for Node.js with overlap prevention, distributed coordination, and background tasks. Zero dependencies. | node-cron | 3291 |
+| 352 |  [fabric.js](https://github.com/fabricjs/fabric.js) | Javascript Canvas Library, SVG-to-Canvas (&amp; canvas-to-SVG) Parser | fabricjs | 31608 |
+| 353 |  [discord.js](https://github.com/discordjs/discord.js) | A powerful JavaScript library for interacting with the Discord API | discordjs | 26865 |
+| 354 |  [node-cron](https://github.com/node-cron/node-cron) | Job scheduling for Node.js with overlap prevention, distributed coordination, and background tasks. Zero dependencies. | node-cron | 3290 |
 | 355 |  [ts](https://github.com/nikivdev/ts) | TS tools, libraries | nikivdev | 815 |
-| 356 |  [docz](https://github.com/pedronauck/docz) | ✍ It has never been so easy to document your things! | pedronauck | 23547 |
+| 356 |  [docz](https://github.com/pedronauck/docz) | ✍ It has never been so easy to document your things! | pedronauck | 23546 |
 | 357 |  [nsfwjs](https://github.com/infinitered/nsfwjs) | NSFW detection on the client-side via TensorFlow.js | infinitered | 9056 |
 | 358 |  [kutt-vscode](https://github.com/mehrad77/kutt-vscode) | Shorten your links in VS Code | mehrad77 | 10 |
 | 359 |  [gatsby-gh-pages-action](https://github.com/enriikke/gatsby-gh-pages-action) | GitHub Action to build and deploy your Gatsby site to GitHub Pages ❤️🎩 | enriikke | 294 |
-| 360 |  [zuck.js](https://github.com/ramonszo/zuck.js) | A javascript library that lets you add stories EVERYWHERE. | ramonszo | 3733 |
-| 361 |  [react-native-webview](https://github.com/react-native-webview/react-native-webview) | React Native Cross-Platform WebView | react-native-webview | 7205 |
+| 360 |  [zuck.js](https://github.com/ramonszo/zuck.js) | A javascript library that lets you add stories EVERYWHERE. | ramonszo | 3734 |
+| 361 |  [react-native-webview](https://github.com/react-native-webview/react-native-webview) | React Native Cross-Platform WebView | react-native-webview | 7204 |
 | 362 |  [docs](https://github.com/logux/docs) | Guide, recipes, and protocol specifications for Logux | logux | 358 |
 | 363 |  [react-chaos](https://github.com/jchiatt/react-chaos) | Chaos Engineering for your React apps. | jchiatt | 622 |
-| 364 |  [yup](https://github.com/jquense/yup) | Dead simple Object schema validation | jquense | 23644 |
+| 364 |  [yup](https://github.com/jquense/yup) | Dead simple Object schema validation | jquense | 23645 |
 | 365 |  [graphql-playground](https://github.com/graphql/graphql-playground) | 🎮  GraphQL IDE for better development workflows (GraphQL Subscriptions, interactive docs &amp; collaboration) | graphql | 8806 |
-| 366 |  [motion](https://github.com/motiondivision/motion) | A modern animation library for React and JavaScript | motiondivision | 37600 |
+| 366 |  [motion](https://github.com/motiondivision/motion) | A modern animation library for React and JavaScript | motiondivision | 37760 |
 | 367 |  [telegraf](https://github.com/telegraf/telegraf) | Modern Telegram Bot Framework for Node.js | telegraf | 9226 |
-| 368 |  [postcss](https://github.com/postcss/postcss) | Transforming styles with JS plugins | postcss | 29015 |
+| 368 |  [postcss](https://github.com/postcss/postcss) | Transforming styles with JS plugins | postcss | 29008 |
 | 369 |  [uppy](https://github.com/transloadit/uppy) | The next open source file uploader for web browsers :dog: | transloadit | 31140 |
 | 370 |  [react-kawaii](https://github.com/elizabetdev/react-kawaii) | Cute SVG React Components | elizabetdev | 2965 |
 | 371 |  [recyclerlistview](https://github.com/Flipkart/recyclerlistview) | High performance listview for React Native and web! | Flipkart | 5426 |
@@ -2661,18 +2661,18 @@
 | 373 |  [can-it-be-done-in-react-native](https://github.com/wcandillon/can-it-be-done-in-react-native) | ⚛️ 📺 Projects from the “Can it be done in React Native?” YouTube series | wcandillon | 4188 |
 | 374 |  [tfjs-models](https://github.com/tensorflow/tfjs-models) | Pretrained models for TensorFlow.js | tensorflow | 14817 |
 | 375 |  [template](https://github.com/fabiospampinato/template) | A super-simple way to create new projects based on templates. | fabiospampinato | 150 |
-| 376 |  [ink](https://github.com/vadimdemedes/ink) | 🌈 React for interactive command-line apps | vadimdemedes | 40430 |
+| 376 |  [ink](https://github.com/vadimdemedes/ink) | 🌈 React for interactive command-line apps | vadimdemedes | 40433 |
 | 377 |  [truffle](https://github.com/ConsenSys-archive/truffle) | :warning: The Truffle Suite is being sunset. For information on ongoing support, migration options and FAQs, visit the Consensys blog. Thank you for all the support over the years. | ConsenSys-archive | 13885 |
 | 378 |  [newsletter-cli](https://github.com/JustComments/newsletter-cli) | Write newsletters in Markdown and send to many recipients from your machine using AWS SES | JustComments | 90 |
-| 379 |  [floating-ui](https://github.com/floating-ui/floating-ui) | A JavaScript library to position floating elements and create interactions for them. | floating-ui | 33162 |
-| 380 |  [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia | hoppscotch | 81238 |
+| 379 |  [floating-ui](https://github.com/floating-ui/floating-ui) | A JavaScript library to position floating elements and create interactions for them. | floating-ui | 33171 |
+| 380 |  [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia | hoppscotch | 81251 |
 | 381 |  [vscode-wakatime](https://github.com/wakatime/vscode-wakatime) | Visual Studio Code plugin for automatic time tracking and metrics generated from your programming activity. | wakatime | 1517 |
 | 382 |  [got](https://github.com/sindresorhus/got) | 🌐 Human-friendly and powerful HTTP request library for Node.js | sindresorhus | 14965 |
-| 383 |  [npkill](https://github.com/voidcosmos/npkill) | Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹 | voidcosmos | 9861 |
+| 383 |  [npkill](https://github.com/voidcosmos/npkill) | Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹 | voidcosmos | 9866 |
 | 384 |  [cli](https://github.com/snyk/cli) | Snyk CLI scans and monitors your projects for security vulnerabilities. | snyk | 5736 |
 | 385 |  [stimulus](https://github.com/hotwired/stimulus) | A modest JavaScript framework for the HTML you already have | hotwired | 13103 |
 | 386 |  [react-nodegui](https://github.com/nodegui/react-nodegui) | Build performant, native and cross-platform desktop applications with native React + powerful CSS like styling.🚀 | nodegui | 6170 |
-| 387 |  [commitlint](https://github.com/conventional-changelog/commitlint) | 📓 Lint commit messages | conventional-changelog | 18884 |
+| 387 |  [commitlint](https://github.com/conventional-changelog/commitlint) | 📓 Lint commit messages | conventional-changelog | 18886 |
 | 388 |  [react](https://github.com/primer/react) | An implementation of GitHub&#39;s Primer Design System using React | primer | 3964 |
 | 389 |  [octicons](https://github.com/primer/octicons) | A scalable set of icons handcrafted with ❤️ by GitHub | primer | 8810 |
 | 390 |  [effector](https://github.com/effector/effector) | Business logic with ease ☄️ | effector | 4850 |
@@ -2680,9 +2680,9 @@
 | 392 |  [react-live](https://github.com/FormidableLabs/react-live) | A flexible playground for live editing React components | FormidableLabs | 4610 |
 | 393 |  [react-spaces](https://github.com/aeagle/react-spaces) | React components that allow you to divide a page or container into nestable anchored, scrollable and resizable spaces. | aeagle | 1311 |
 | 394 |  [svgr](https://github.com/gregberge/svgr) | Transform SVGs into React components 🦁 | gregberge | 11060 |
-| 395 |  [feathers](https://github.com/feathersjs/feathers) | The API and real-time application framework | feathersjs | 15267 |
+| 395 |  [feathers](https://github.com/feathersjs/feathers) | The API and real-time application framework | feathersjs | 15268 |
 | 396 |  [reactxp](https://github.com/microsoft/reactxp) | Library for cross-platform app development. | microsoft | 8196 |
-| 397 |  [intro.js](https://github.com/usablica/intro.js) | Lightweight, user-friendly onboarding tour library | usablica | 23464 |
+| 397 |  [intro.js](https://github.com/usablica/intro.js) | Lightweight, user-friendly onboarding tour library | usablica | 23466 |
 | 398 |  [react-toastify](https://github.com/fkhadra/react-toastify) | React notification made easy 🚀 ! | fkhadra | 13426 |
 | 399 |  [ohmyform](https://github.com/ohmyform/ohmyform) | ✏️ Free open source alternative to TypeForm, TellForm, or Google Forms ⛺ | ohmyform | 2879 |
 | 400 |  [next-with-apollo](https://github.com/lfades/next-with-apollo) | Apollo HOC for Next.js | lfades | 760 |
@@ -2690,110 +2690,110 @@
 | 402 |  [react-useragent](https://github.com/quentin-sommer/react-useragent) | Integrate user-agent detection in an idiomatic React way | quentin-sommer | 163 |
 | 403 |  [fx_cast](https://github.com/hensm/fx_cast) | Chromecast Web Sender SDK implementation for Firefox | hensm | 2063 |
 | 404 |  [prisma-client-js](https://github.com/prisma/prisma-client-js) | Type-safe database client for TypeScript &amp; Node.js (ORM replacement) | prisma | 1461 |
-| 405 |  [ignite](https://github.com/infinitered/ignite) | Infinite Red&#39;s battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting. | infinitered | 19965 |
+| 405 |  [ignite](https://github.com/infinitered/ignite) | Infinite Red&#39;s battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting. | infinitered | 19964 |
 | 406 |  [react-ripples](https://github.com/rwu823/react-ripples) | :swimmer: Material ripple effect. Ripples everything | rwu823 | 205 |
 | 407 |  [quilt](https://github.com/Shopify/quilt) | [⚠️ Deprecated] A loosely related set of packages for JavaScript/TypeScript projects at Shopify | Shopify | 1679 |
 | 408 |  [react-axe](https://github.com/dequelabs/react-axe) | [DEPRECATED] Accessibility auditing for React.js applications | dequelabs | 1142 |
-| 409 |  [babel](https://github.com/babel/babel) | 🐠 Babel is a compiler for writing next generation JavaScript. | babel | 44118 |
-| 410 |  [ant-design-mobile](https://github.com/ant-design/ant-design-mobile) | Essential UI blocks for building mobile web apps. | ant-design | 12145 |
+| 409 |  [babel](https://github.com/babel/babel) | 🐠 Babel is a compiler for writing next generation JavaScript. | babel | 44109 |
+| 410 |  [ant-design-mobile](https://github.com/ant-design/ant-design-mobile) | Essential UI blocks for building mobile web apps. | ant-design | 12146 |
 | 411 |  [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) | 🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance &amp; great developer experience.  The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment. | graphql-hive | 8539 |
 | 412 |  [browser-addon](https://github.com/kee-org/browser-addon) | Kee adds free, secure and easy password management features to your browser which save time and keep your private data more secure. | kee-org | 476 |
 | 413 |  [react-adopt](https://github.com/pedronauck/react-adopt) | :sunglasses: Compose render props components like a pro | pedronauck | 1664 |
 | 414 |  [react-native-web-hooks](https://github.com/EvanBacon/react-native-web-hooks) | Hooks for React Native web and Expo | EvanBacon | 198 |
 | 415 |  [next-redux-wrapper](https://github.com/kirill-konshin/next-redux-wrapper) | Redux wrapper for Next.js | kirill-konshin | 2670 |
-| 416 |  [githunt](https://github.com/nilbuild/githunt) | Hunt the most starred projects on any date on GitHub | nilbuild | 3245 |
-| 417 |  [micro](https://github.com/vercel/micro) | Asynchronous HTTP microservices | vercel | 10633 |
+| 416 |  [githunt](https://github.com/nilbuild/githunt) | Hunt the most starred projects on any date on GitHub | nilbuild | 3246 |
+| 417 |  [micro](https://github.com/vercel/micro) | Asynchronous HTTP microservices | vercel | 10634 |
 | 418 |  [lerna-yarn-workspaces-example](https://github.com/Quramy/lerna-yarn-workspaces-example) | How to build TypeScript mono-repo project with yarn and lerna | Quramy | 891 |
-| 419 |  [lerna](https://github.com/lerna/lerna) | Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository. | lerna | 36018 |
+| 419 |  [lerna](https://github.com/lerna/lerna) | Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository. | lerna | 36019 |
 | 420 |  [haul](https://github.com/callstack/haul) | Haul is a command line tool for developing React Native apps, powered by Webpack | callstack | 3666 |
-| 421 |  [styled-components](https://github.com/styled-components/styled-components) | Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API. | styled-components | 41006 |
+| 421 |  [styled-components](https://github.com/styled-components/styled-components) | Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API. | styled-components | 40995 |
 | 422 |  [Spearmint](https://github.com/open-source-labs/Spearmint) | Testing, simplified. \|\| An inclusive, accessibility-first GUI for generating clean, semantic Javascript tests in only a few clicks of a button. | open-source-labs | 1270 |
 | 423 |  [jscu](https://github.com/junkurihara/jscu) | JavaScript cryptographic utilities for crypto-suite compatibility including PEM/X509/JWK converter. | junkurihara | 162 |
 | 424 |  [react-firebase-hooks](https://github.com/CSFrequency/react-firebase-hooks) | React Hooks for Firebase. | CSFrequency | 3620 |
 | 425 |  [express-jwt](https://github.com/auth0/express-jwt) | connect/express middleware that validates a JsonWebToken (JWT) and set the req.user with the attributes | auth0 | 4505 |
-| 426 |  [jwt-decode](https://github.com/auth0/jwt-decode) | Decode JWT tokens; useful for browser applications. | auth0 | 3400 |
-| 427 |  [sentry-javascript](https://github.com/getsentry/sentry-javascript) | Official Sentry SDKs for JavaScript | getsentry | 8822 |
+| 426 |  [jwt-decode](https://github.com/auth0/jwt-decode) | Decode JWT tokens; useful for browser applications. | auth0 | 3401 |
+| 427 |  [sentry-javascript](https://github.com/getsentry/sentry-javascript) | Official Sentry SDKs for JavaScript | getsentry | 8823 |
 | 428 |  [node-rsa](https://github.com/rzcoder/node-rsa) | Node.js RSA library | rzcoder | 1380 |
 | 429 |  [uuid](https://github.com/uuidjs/uuid) | Generate RFC-compliant UUIDs in JavaScript | uuidjs | 15344 |
 | 430 |  [run-in-terminal](https://github.com/microsoft/run-in-terminal) |  | microsoft | 22 |
-| 431 |  [danger-js](https://github.com/danger/danger-js) | ⚠️ Stop saying &#34;you forgot to …&#34; in code review | danger | 5525 |
+| 431 |  [danger-js](https://github.com/danger/danger-js) | ⚠️ Stop saying &#34;you forgot to …&#34; in code review | danger | 5526 |
 | 432 |  [smtp-server](https://github.com/nodemailer/smtp-server) | Create custom SMTP servers on the fly | nodemailer | 918 |
 | 433 |  [couchnode](https://github.com/couchbase/couchnode) | Couchbase Node.js Client Library (Official) | couchbase | 460 |
 | 434 |  [buttercup-core](https://github.com/buttercup/buttercup-core) | :tophat: The mighty NodeJS password vault | buttercup | 476 |
 | 435 |  [gestalt](https://github.com/pinterest/gestalt) | A set of React UI components that supports Pinterest’s design language | pinterest | 4392 |
 | 436 |  [react-teleporter](https://github.com/gregberge/react-teleporter) | Teleport React components in the same React tree 📡 | gregberge | 1150 |
 | 437 |  [react-grid-gallery](https://github.com/benhowell/react-grid-gallery) | Justified image gallery component for React | benhowell | 1067 |
-| 438 |  [ionicons](https://github.com/ionic-team/ionicons) | Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywhere 🌎 | ionic-team | 18306 |
+| 438 |  [ionicons](https://github.com/ionic-team/ionicons) | Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywhere 🌎 | ionic-team | 18308 |
 | 439 |  [reselect](https://github.com/reduxjs/reselect) | Selector library for Redux | reduxjs | 18990 |
 | 440 |  [devhub](https://github.com/devhubapp/devhub) | TweetDeck for GitHub - Filter Issues, Activities &amp; Notifications - Web, Mobile &amp; Desktop with 99% code sharing between them | devhubapp | 10173 |
-| 441 |  [react-native-web](https://github.com/react/react-native-web) | React Native components and APIs for the web | react | 22201 |
+| 441 |  [react-native-web](https://github.com/react/react-native-web) | React Native components and APIs for the web | react | 22202 |
 | 442 |  [oclif](https://github.com/oclif/oclif) | CLI for generating, building, and releasing oclif CLIs. Built by Salesforce. | oclif | 9612 |
 | 443 |  [wired-elements](https://github.com/rough-stuff/wired-elements) | Collection of custom elements that appear hand drawn. Great for wireframes or a fun look. | rough-stuff | 10868 |
-| 444 |  [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons) | Customizable Icons for React Native with support for image source and full styling. | oblador | 17933 |
-| 445 |  [react-native-calendars](https://github.com/wix/react-native-calendars) | React Native Calendar Components 🗓️ 📆 | wix | 10328 |
+| 444 |  [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons) | Customizable Icons for React Native with support for image source and full styling. | oblador | 17932 |
+| 445 |  [react-native-calendars](https://github.com/wix/react-native-calendars) | React Native Calendar Components 🗓️ 📆 | wix | 10326 |
 | 446 |  [react-native-linear-gradient](https://github.com/react-native-linear-gradient/react-native-linear-gradient) | A &amp;lt;LinearGradient /&amp;gt; component for react-native | react-native-linear-gradient | 4948 |
-| 447 |  [linaria](https://github.com/callstack/linaria) | Zero-runtime CSS in JS library | callstack | 12363 |
+| 447 |  [linaria](https://github.com/callstack/linaria) | Zero-runtime CSS in JS library | callstack | 12364 |
 | 448 |  [react-virtualized](https://github.com/bvaughn/react-virtualized) | React components for efficiently rendering large lists and tabular data | bvaughn | 27076 |
-| 449 |  [probot](https://github.com/probot/probot) | 🤖 A framework for building GitHub Apps to automate and improve your workflow | probot | 9656 |
+| 449 |  [probot](https://github.com/probot/probot) | 🤖 A framework for building GitHub Apps to automate and improve your workflow | probot | 9655 |
 | 450 |  [octokit.js](https://github.com/octokit/octokit.js) | The all-batteries-included GitHub SDK for Browsers, Node.js, and Deno. | octokit | 7889 |
-| 451 |  [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | A collection of common interactive command line user interfaces. | SBoudrias | 21652 |
-| 452 |  [date-fns](https://github.com/date-fns/date-fns) | ⏳ Modern JavaScript date utility library ⌛️ | date-fns | 36673 |
+| 451 |  [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | A collection of common interactive command line user interfaces. | SBoudrias | 21651 |
+| 452 |  [date-fns](https://github.com/date-fns/date-fns) | ⏳ Modern JavaScript date utility library ⌛️ | date-fns | 36674 |
 | 453 |  [react-native-gifted-chat](https://github.com/FaridSafi/react-native-gifted-chat) | 💬 The most complete chat UI for React Native | FaridSafi | 14448 |
 | 454 |  [react-native-tab-view](https://github.com/satya164/react-native-tab-view) | A cross-platform Tab View component for React Native | satya164 | 5093 |
-| 455 |  [react-navigation](https://github.com/react-navigation/react-navigation) | Routing and navigation for React Native and Web apps | react-navigation | 24549 |
-| 456 |  [reactotron](https://github.com/infinitered/reactotron) | A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows. | infinitered | 15606 |
+| 455 |  [react-navigation](https://github.com/react-navigation/react-navigation) | Routing and navigation for React Native and Web apps | react-navigation | 24550 |
+| 456 |  [reactotron](https://github.com/infinitered/reactotron) | A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows. | infinitered | 15605 |
 | 457 |  [react-responsive-carousel](https://github.com/leandrowd/react-responsive-carousel) | React.js Responsive Carousel (with Swipe) | leandrowd | 2671 |
 | 458 |  [NativeBase](https://github.com/GeekyAnts/NativeBase) | Mobile-first, accessible components for React Native &amp; Web to build consistent UI across Android, iOS and Web. | GeekyAnts | 20360 |
-| 459 |  [strapi](https://github.com/strapi/strapi) | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. | strapi | 73669 |
+| 459 |  [strapi](https://github.com/strapi/strapi) | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. | strapi | 73662 |
 | 460 |  [node-redis](https://github.com/redis/node-redis) | Redis Node.js client | redis | 17602 |
-| 461 |  [react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 🇨🇭 A React renderer for Three.js | pmndrs | 34753 |
-| 462 |  [wouter](https://github.com/molefrog/wouter) | 🥢 A minimalist-friendly ~2.2KB routing for React and Preact | molefrog | 7930 |
-| 463 |  [hyper](https://github.com/vercel/hyper) | A terminal built on web technologies | vercel | 44706 |
-| 464 |  [code-server](https://github.com/coder/code-server) | VS Code in the browser | coder | 80139 |
-| 465 |  [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for Chrome and Firefox | puppeteer | 96011 |
+| 461 |  [react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 🇨🇭 A React renderer for Three.js | pmndrs | 34785 |
+| 462 |  [wouter](https://github.com/molefrog/wouter) | 🥢 A minimalist-friendly ~2.2KB routing for React and Preact | molefrog | 7929 |
+| 463 |  [hyper](https://github.com/vercel/hyper) | A terminal built on web technologies | vercel | 44703 |
+| 464 |  [code-server](https://github.com/coder/code-server) | VS Code in the browser | coder | 80143 |
+| 465 |  [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for Chrome and Firefox | puppeteer | 96012 |
 | 466 |  [react-image](https://github.com/mbrevda/react-image) | React.js &amp;lt;img&amp;gt; tag rendering with multiple fallback &amp; loader support via Suspense | mbrevda | 1230 |
-| 467 |  [NativeScript](https://github.com/NativeScript/NativeScript) | ⚡ Write Native with TypeScript ✨ | NativeScript | 25733 |
-| 468 |  [bit](https://github.com/teambit/bit) | AI-powered development workspaces with reusable components, architectural clarity and zero overhead. | teambit | 18504 |
-| 469 |  [mobx](https://github.com/mobxjs/mobx) | Simple, scalable state management. | mobxjs | 28203 |
-| 470 |  [overreacted.io](https://github.com/gaearon/overreacted.io) | Personal blog by Dan Abramov. | gaearon | 7274 |
+| 467 |  [NativeScript](https://github.com/NativeScript/NativeScript) | ⚡ Write Native with TypeScript ✨ | NativeScript | 25734 |
+| 468 |  [bit](https://github.com/teambit/bit) | AI-powered development workspaces with reusable components, architectural clarity and zero overhead. | teambit | 18502 |
+| 469 |  [mobx](https://github.com/mobxjs/mobx) | Simple, scalable state management. | mobxjs | 28201 |
+| 470 |  [overreacted.io](https://github.com/gaearon/overreacted.io) | Personal blog by Dan Abramov. | gaearon | 7275 |
 | 471 |  [rematch](https://github.com/rematch/rematch) | The Redux Framework | rematch | 8377 |
 | 472 |  [react-router](https://github.com/remix-run/react-router) | Declarative routing for React | remix-run | 56676 |
 | 473 |  [react-redux](https://github.com/reduxjs/react-redux) | Official React bindings for Redux | reduxjs | 23415 |
-| 474 |  [redux](https://github.com/reduxjs/redux) | A JS library for predictable global state management | reduxjs | 61415 |
-| 475 |  [redux-thunk](https://github.com/reduxjs/redux-thunk) | Thunk middleware for Redux | reduxjs | 17639 |
+| 474 |  [redux](https://github.com/reduxjs/redux) | A JS library for predictable global state management | reduxjs | 61410 |
+| 475 |  [redux-thunk](https://github.com/reduxjs/redux-thunk) | Thunk middleware for Redux | reduxjs | 17640 |
 | 476 |  [react-bootstrap](https://github.com/react-bootstrap/react-bootstrap) | Bootstrap components built with React | react-bootstrap | 22612 |
-| 477 |  [node-mysql2](https://github.com/sidorares/node-mysql2) | :zap: fast mysqljs/mysql compatible mysql driver for node.js | sidorares | 4400 |
-| 478 |  [keystone](https://github.com/keystonejs/keystone) | The superpowered headless CMS for Node.js — built with GraphQL and React | keystonejs | 10012 |
-| 479 |  [code-settings-sync](https://github.com/shanalikhan/code-settings-sync) | 🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴 | shanalikhan | 4093 |
-| 480 |  [refined-github](https://github.com/refined-github/refined-github) | :octocat: Browser extension that simplifies the GitHub interface and adds useful features | refined-github | 32692 |
+| 477 |  [node-mysql2](https://github.com/sidorares/node-mysql2) | :zap: fast mysqljs/mysql compatible mysql driver for node.js | sidorares | 4401 |
+| 478 |  [keystone](https://github.com/keystonejs/keystone) | The superpowered headless CMS for Node.js — built with GraphQL and React | keystonejs | 10013 |
+| 479 |  [code-settings-sync](https://github.com/shanalikhan/code-settings-sync) | 🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴 | shanalikhan | 4092 |
+| 480 |  [refined-github](https://github.com/refined-github/refined-github) | :octocat: Browser extension that simplifies the GitHub interface and adds useful features | refined-github | 32693 |
 | 481 |  [filepond](https://github.com/pqina/filepond) | 🌊 A flexible and fun JavaScript file upload library | pqina | 16405 |
-| 482 |  [brain.js](https://github.com/BrainJS/brain.js) | 🤖 GPU accelerated Neural networks in JavaScript for Browsers and Node.js | BrainJS | 14852 |
+| 482 |  [brain.js](https://github.com/BrainJS/brain.js) | 🤖 GPU accelerated Neural networks in JavaScript for Browsers and Node.js | BrainJS | 14854 |
 | 483 |  [simplebar](https://github.com/Grsmto/simplebar) | Custom scrollbars vanilla javascript library with native scroll, done simple, lightweight, easy to use and cross-browser. | Grsmto | 6403 |
-| 484 |  [daily](https://github.com/dailydotdev/daily) | daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source. | dailydotdev | 20203 |
-| 485 |  [grapesjs](https://github.com/GrapesJS/grapesjs) | Free and Open source Web Builder Framework. Next generation tool for building templates without coding | GrapesJS | 26553 |
+| 484 |  [daily](https://github.com/dailydotdev/daily) | daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source. | dailydotdev | 20205 |
+| 485 |  [grapesjs](https://github.com/GrapesJS/grapesjs) | Free and Open source Web Builder Framework. Next generation tool for building templates without coding | GrapesJS | 26552 |
 | 486 |  [billboard.js](https://github.com/naver/billboard.js) | 📊 Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support | naver | 6033 |
-| 487 |  [ueli](https://github.com/oliverschwendener/ueli) | Cross-Platform Keystroke Launcher | oliverschwendener | 4612 |
+| 487 |  [ueli](https://github.com/oliverschwendener/ueli) | Cross-Platform Keystroke Launcher | oliverschwendener | 4611 |
 | 488 |  [keycodes](https://github.com/toptal/keycodes) | Easy visualizer for JavaScript KeyCodes | toptal | 2153 |
-| 489 |  [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | nilbuild | 374736 |
+| 489 |  [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | nilbuild | 374783 |
 | 490 |  [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) | :package: Install C++ Build Tools for Windows using npm | felixrieseberg | 3398 |
-| 491 |  [cheerio](https://github.com/cheeriojs/cheerio) | The fast, flexible, and elegant library for parsing and manipulating HTML and XML. | cheeriojs | 30574 |
-| 492 |  [WebClients](https://github.com/ProtonMail/WebClients) | Monorepo hosting the proton web clients | ProtonMail | 5753 |
-| 493 |  [filepizza](https://github.com/kern/filepizza) | :pizza: Peer-to-peer file transfers in your browser | kern | 10327 |
-| 494 |  [upterm](https://github.com/railsware/upterm) | A terminal emulator for the 21st century. | railsware | 19023 |
-| 495 |  [vscode](https://github.com/microsoft/vscode) | Visual Studio Code | microsoft | 194832 |
-| 496 |  [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org&#39;s open-source codebase and curriculum. Learn math, programming, and computer science for free. | freeCodeCamp | 460680 |
+| 491 |  [cheerio](https://github.com/cheeriojs/cheerio) | The fast, flexible, and elegant library for parsing and manipulating HTML and XML. | cheeriojs | 30575 |
+| 492 |  [WebClients](https://github.com/ProtonMail/WebClients) | Monorepo hosting the proton web clients | ProtonMail | 5755 |
+| 493 |  [filepizza](https://github.com/kern/filepizza) | :pizza: Peer-to-peer file transfers in your browser | kern | 10330 |
+| 494 |  [upterm](https://github.com/railsware/upterm) | A terminal emulator for the 21st century. | railsware | 19022 |
+| 495 |  [vscode](https://github.com/microsoft/vscode) | Visual Studio Code | microsoft | 194860 |
+| 496 |  [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org&#39;s open-source codebase and curriculum. Learn math, programming, and computer science for free. | freeCodeCamp | 460708 |
 | 497 |  [nativefier](https://github.com/nativefier/nativefier) | Make any web page a desktop application | nativefier | 35151 |
 | 498 |  [gitalk](https://github.com/gitalk/gitalk) | Gitalk — a comment component based on GitHub Discussions (current, 2.x). The GitHub Issues based 1.x line is end-of-life. | gitalk | 7146 |
-| 499 |  [joplin](https://github.com/laurent22/joplin) | Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. | laurent22 | 57872 |
-| 500 |  [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source, secure collaboration for defense and government. | RocketChat | 46924 |
-| 501 |  [material-components-web](https://github.com/material-components/material-components-web) | Modular and customizable Material Design UI components for the web | material-components | 17013 |
+| 499 |  [joplin](https://github.com/laurent22/joplin) | Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. | laurent22 | 57880 |
+| 500 |  [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source, secure collaboration for defense and government. | RocketChat | 46921 |
+| 501 |  [material-components-web](https://github.com/material-components/material-components-web) | Modular and customizable Material Design UI components for the web | material-components | 17012 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## V
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [v](https://github.com/vlang/v) | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in &amp;lt;1s with zero library dependencies. Supports automatic C =&amp;gt; V translation. https://vlang.io | vlang | 38321 |
+| 1 |  [v](https://github.com/vlang/v) | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in &amp;lt;1s with zero library dependencies. Supports automatic C =&amp;gt; V translation. https://vlang.io | vlang | 38323 |
 
 **[⬆ Back to Index](#-contents)**
 
